@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:04,945
+Na aula passada, vimos que o repasse pode criar dois destinos para o mesmo mercado.
+
+2
+00:00:05,166 --> 00:00:07,836
+Isso pode acontecer com a regra brasileira de hoje?
+
+3
+00:00:08,433 --> 00:00:13,216
+A resposta depende de dois números, que vêm das regras tarifárias, e não do comportamento.
+
+4
+00:00:13,433 --> 00:00:15,720
+A base de incidência diz quem paga.
+
+5
+00:00:15,966 --> 00:00:18,253
+O escape diz quanto quem adere evita.
+
+6
+00:00:20,030 --> 00:00:25,022
+A base mede quanto os grupos de fora do mercado estudado contribuem para cobrir o acréscimo.
+
+7
+00:00:25,263 --> 00:00:27,492
+Ela não é uma contagem de pessoas.
+
+8
+00:00:27,730 --> 00:00:31,352
+O que conta é a receita que cada grupo gera quando a tarifa sobe.
+
+9
+00:00:31,930 --> 00:00:35,378
+Um grupo de fora pode pagar tudo, uma parte ou nada.
+
+10
+00:00:35,596 --> 00:00:38,290
+Confundir quem é elegível com quem paga é um erro comum.
+
+11
+00:00:40,060 --> 00:00:42,521
+O melhor exemplo é a Tarifa Social.
+
+12
+00:00:42,760 --> 00:00:46,382
+A família de baixa renda tem desconto, e não pode aderir à Branca.
+
+13
+00:00:46,626 --> 00:00:49,622
+Quando a tarifa sobe um real, ela paga só uma parte.
+
+14
+00:00:50,193 --> 00:00:55,475
+Mas o desconto é reembolsado à distribuidora por um fundo do setor, a CDE, à tarifa vigente.
+
+15
+00:00:55,693 --> 00:00:57,701
+Então o reembolso sobe também.
+
+16
+00:00:57,926 --> 00:01:01,688
+Somando as duas partes, a distribuidora recebe o real inteiro.
+
+17
+00:01:02,260 --> 00:01:05,499
+Para a receita da empresa, essa família conta por inteiro.
+
+18
+00:01:05,726 --> 00:01:09,929
+Quem arca com a outra parte são os que financiam o fundo, no país todo.
+
+19
+00:01:11,730 --> 00:01:16,466
+Na regra de hoje, o déficit entra num fator único, que atinge todos os subgrupos.
+
+20
+00:01:16,696 --> 00:01:18,310
+Então a base é larga.
+
+21
+00:01:18,896 --> 00:01:23,006
+Na Cosern, em dois mil e vinte e cinco, ela depende de quem entra na conta.
+
+22
+00:01:23,230 --> 00:01:26,538
+Só com as famílias que pagam a tarifa cheia, é zero.
+
+23
+00:01:26,763 --> 00:01:29,898
+Com a Tarifa Social, zero vírgula quarenta e dois.
+
+24
+00:01:30,130 --> 00:01:33,183
+Com todo o grupo B, zero vírgula noventa e seis.
+
+25
+00:01:33,430 --> 00:01:37,806
+Com todos os subgrupos, que é a regra vigente, um vírgula sessenta e seis.
+
+26
+00:01:40,100 --> 00:01:41,667
+Agora, o escape.
+
+27
+00:01:41,900 --> 00:01:44,883
+A Branca é um múltiplo da Convencional em cada posto.
+
+28
+00:01:45,133 --> 00:01:49,823
+Se a Convencional sobe um real, a ponta da Branca sobe três e vinte e cinco.
+
+29
+00:01:50,066 --> 00:01:52,493
+O intermediário, um e noventa e cinco.
+
+30
+00:01:52,733 --> 00:01:55,670
+O fora de ponta, sessenta e cinco centavos.
+
+31
+00:01:56,266 --> 00:02:00,806
+Com o perfil de quem já aderiu, a média é de noventa e seis centavos e meio.
+
+32
+00:02:01,033 --> 00:02:03,541
+O escape é de três e meio por cento.
+
+33
+00:02:04,133 --> 00:02:09,671
+Para quem consome muito na ponta, o escape pode até ser negativo: aderir aumenta a parte que ele paga.
+
+34
+00:02:11,470 --> 00:02:12,781
+Junte os dois.
+
+35
+00:02:13,003 --> 00:02:20,909
+Para que a regra vigente criasse dois destinos, o déficit por aderente teria de ser setenta e cinco vezes maior que o maior custo de troca da população.
+
+36
+00:02:21,503 --> 00:02:22,548
+Um exemplo.
+
+37
+00:02:22,770 --> 00:02:29,387
+Se cada aderente causasse dez reais de déficit por mês, ninguém poderia ter custo de troca acima de treze centavos.
+
+38
+00:02:29,636 --> 00:02:34,327
+Não medimos essa intensidade, mas a ordem de grandeza torna o caso pouco plausível.
+
+39
+00:02:36,100 --> 00:02:37,980
+A lição prática é um alerta.
+
+40
+00:02:38,200 --> 00:02:42,588
+Imagine um projeto-piloto com uma tarifa nova, desatrelada da Convencional.
+
+41
+00:02:42,833 --> 00:02:45,375
+Quem adere escapa de quase todo o repasse.
+
+42
+00:02:45,966 --> 00:02:49,530
+O número que era setenta e cinco cai para menos de dois.
+
+43
+00:02:49,766 --> 00:02:52,889
+O piloto pode criar um risco que a regra atual não tem.
+
+44
+00:02:54,670 --> 00:02:56,550
+Falta saber quando se paga.
+
+45
+00:02:56,770 --> 00:03:04,037
+Pela nossa leitura das fórmulas, entre as revisões a perda fica com a distribuidora, e, da revisão em diante, vai para as tarifas.
+
+46
+00:03:04,636 --> 00:03:11,091
+Por isso, dentro do ciclo, a empresa só quer oferecer a tarifa se a economia de rede que ela retém superar o desconto.
+
+47
+00:03:11,336 --> 00:03:14,401
+E uma adesão perto da revisão custa menos a ela.
+
+48
+00:03:14,970 --> 00:03:16,665
+A medida tem limites.
+
+49
+00:03:16,903 --> 00:03:21,048
+Usa só o Fio B, uma concessão, um ano, e o perfil de quem já aderiu.
+
+50
+00:03:22,840 --> 00:03:24,384
+Ficam três ideias.
+
+51
+00:03:24,606 --> 00:03:28,159
+A base soma contribuições à receita, e não pessoas.
+
+52
+00:03:28,406 --> 00:03:34,025
+Sob a regra vigente, o escape é de três e meio por cento, e a realimentação é fraca.
+
+53
+00:03:34,273 --> 00:03:36,374
+E desatrelar a tarifa muda isso.
+
+54
+00:03:36,973 --> 00:03:41,478
+Para pensar: por que dizer que a norma fixa teta em zero ou em um seria exagero?
+
+55
+00:03:41,706 --> 00:03:47,848
+Na próxima aula, a pergunta é outra: que preços um regulador deveria escolher, e o que muda se ele for capturado?

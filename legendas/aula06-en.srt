@@ -1,0 +1,239 @@
+1
+00:00:00,000 --> 00:00:06,976
+In the video about the one hundred and twenty-five households, we saw that the same rule can sustain more than one outcome.
+
+2
+00:00:07,200 --> 00:00:09,162
+Today, we will prove when that happens.
+
+3
+00:00:09,733 --> 00:00:12,890
+We will build the adoption map with general parameters.
+
+4
+00:00:13,133 --> 00:00:15,650
+Then, find the two thresholds of the pass-through.
+
+5
+00:00:15,900 --> 00:00:18,630
+And finally, ask whether full adoption is good.
+
+6
+00:00:20,400 --> 00:00:23,877
+Joining is worth the base benefit plus the avoided charge.
+
+7
+00:00:24,100 --> 00:00:29,134
+The fraction that joins tomorrow is this value, divided by the highest switching cost.
+
+8
+00:00:29,366 --> 00:00:30,369
+That is the map.
+
+9
+00:00:30,966 --> 00:00:40,161
+Five numbers summarize the market: spontaneous adoption, the intensity of the shortfall, the captive base, the escape, and the pass-through, theta.
+
+10
+00:00:40,400 --> 00:00:42,789
+The map never goes above one hundred percent.
+
+11
+00:00:43,366 --> 00:00:46,780
+An equilibrium is a point where the map meets the diagonal.
+
+12
+00:00:47,000 --> 00:00:48,557
+There is always at least one.
+
+13
+00:00:50,330 --> 00:00:53,530
+Where the curve is above the diagonal, adoption rises.
+
+14
+00:00:53,763 --> 00:00:55,811
+Where it is below, adoption falls.
+
+15
+00:00:56,030 --> 00:00:59,144
+So all we need is the sign of the difference between the two.
+
+16
+00:00:59,730 --> 00:01:04,914
+Multiplying this difference by the base that pays, which is positive, we get a parabola.
+
+17
+00:01:05,163 --> 00:01:12,096
+The equilibrium problem became a problem of signs: the roots of the parabola are the interior equilibria.
+
+18
+00:01:12,696 --> 00:01:13,656
+One is missing.
+
+19
+00:01:13,896 --> 00:01:18,952
+Full adoption comes from the cut at one hundred percent, and the parabola does not see it.
+
+20
+00:01:19,196 --> 00:01:21,138
+The corner has to be checked separately.
+
+21
+00:01:22,930 --> 00:01:24,999
+Now raise the pass-through little by little.
+
+22
+00:01:25,230 --> 00:01:30,712
+With a low theta, there is a single equilibrium, with low adoption, and it attracts everything.
+
+23
+00:01:31,296 --> 00:01:36,352
+At the first threshold, theta b, an unstable equilibrium comes in through the corner.
+
+24
+00:01:36,596 --> 00:01:41,332
+From there on, there are three: the low one, the full one, and, between them, a watershed.
+
+25
+00:01:41,930 --> 00:01:47,647
+At the second threshold, theta s, the low equilibrium and the unstable one meet and vanish.
+
+26
+00:01:47,896 --> 00:01:50,328
+After that, only full adoption is left.
+
+27
+00:01:52,100 --> 00:01:54,446
+This chart summarizes Proposition one.
+
+28
+00:01:54,666 --> 00:01:56,928
+On the horizontal axis, the pass-through.
+
+29
+00:01:57,166 --> 00:01:59,876
+On the vertical axis, equilibrium adoption.
+
+30
+00:02:00,466 --> 00:02:06,525
+In the paper's example, the thresholds are zero point two two five and zero point six four three.
+
+31
+00:02:06,766 --> 00:02:08,537
+Between them, history decides.
+
+32
+00:02:08,766 --> 00:02:13,886
+With theta equal to zero point four, those who start at twenty percent fall to sixteen.
+
+33
+00:02:14,133 --> 00:02:16,906
+Those who start at eighty-five rise to one hundred.
+
+34
+00:02:18,700 --> 00:02:20,300
+There is one more consequence.
+
+35
+00:02:20,533 --> 00:02:23,093
+Raise theta slowly, starting from zero.
+
+36
+00:02:23,333 --> 00:02:28,752
+Adoption rises a little, up to the second threshold, and then it jumps to one hundred percent.
+
+37
+00:02:29,633 --> 00:02:31,169
+Now go back the other way.
+
+38
+00:02:31,400 --> 00:02:35,240
+Adoption stays at one hundred, even below the point where it jumped.
+
+39
+00:02:35,466 --> 00:02:38,645
+It only falls when theta goes below the first threshold.
+
+40
+00:02:38,866 --> 00:02:40,658
+The way back is not the way there.
+
+41
+00:02:40,900 --> 00:02:42,457
+This is called hysteresis.
+
+42
+00:02:44,230 --> 00:02:45,851
+What changes these thresholds?
+
+43
+00:02:46,096 --> 00:02:49,318
+A smaller escape pushes the first threshold far away.
+
+44
+00:02:49,563 --> 00:02:53,339
+If joining does not protect you from the charge, there is no feedback.
+
+45
+00:02:53,563 --> 00:02:57,638
+A larger captive base dilutes the charge, and also pushes it away.
+
+46
+00:02:57,863 --> 00:03:00,210
+A more intense shortfall brings both closer.
+
+47
+00:03:00,796 --> 00:03:03,932
+And what if not everyone reviews the decision every month?
+
+48
+00:03:04,163 --> 00:03:07,384
+The speed changes, but the destination is the same.
+
+49
+00:03:09,160 --> 00:03:15,410
+With fixed consumption, the discount and the charge are transfers, and they drop out of the welfare calculation.
+
+50
+00:03:15,660 --> 00:03:21,889
+Three real things are left: what the grid saves, the discomfort of those who join, and the switching costs.
+
+51
+00:03:22,460 --> 00:03:27,793
+The social gain is a parabola in adoption, with its maximum at a point we call G.
+
+52
+00:03:28,026 --> 00:03:34,597
+Moving from the low equilibrium to full adoption is good only if G is above the midpoint between the two.
+
+53
+00:03:35,193 --> 00:03:37,838
+The pass-through does not appear in this calculation.
+
+54
+00:03:38,060 --> 00:03:40,150
+It only chooses where the system stops.
+
+55
+00:03:41,930 --> 00:03:43,380
+Three ideas to keep.
+
+56
+00:03:43,630 --> 00:03:48,131
+An equilibrium is a fixed point, and the sign of a parabola gives the basins.
+
+57
+00:03:48,363 --> 00:03:51,904
+Between the two thresholds, there are two possible destinations.
+
+58
+00:03:52,130 --> 00:03:57,186
+And full adoption is good only if the real benefit per switcher is large enough.
+
+59
+00:03:57,763 --> 00:04:03,758
+Something to think about: does a curve with a slope greater than one guarantee more than one equilibrium?
+
+60
+00:04:03,996 --> 00:04:10,076
+In the next lecture, we will measure, with Cosern's data, two of these parameters: the base and the escape.

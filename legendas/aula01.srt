@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:01,962
+Esta é a primeira aula do curso.
+
+2
+00:00:02,200 --> 00:00:07,412
+Ela parte de uma escolha simples, entre duas tarifas de energia, e chega à pergunta da tese.
+
+3
+00:00:08,000 --> 00:00:10,043
+Vamos passar por três ideias.
+
+4
+00:00:10,266 --> 00:00:12,925
+Primeiro, quando vale a pena mudar de tarifa.
+
+5
+00:00:13,166 --> 00:00:16,858
+Depois, por que a decisão de uma família muda a conta das outras.
+
+6
+00:00:17,100 --> 00:00:19,572
+E, por fim, quem controla esse processo.
+
+7
+00:00:21,270 --> 00:00:24,567
+Uma família em Natal pode pagar a energia de dois jeitos.
+
+8
+00:00:24,803 --> 00:00:32,640
+Na tarifa Convencional, o preço é o mesmo a qualquer hora: cerca de setecentos e quarenta e quatro reais por megawatt-hora, sem tributos.
+
+9
+00:00:33,236 --> 00:00:36,127
+Na tarifa Branca, o preço depende do horário.
+
+10
+00:00:36,370 --> 00:00:39,411
+Fora de ponta, cai para seiscentos e vinte e quatro.
+
+11
+00:00:39,636 --> 00:00:42,550
+No horário intermediário, sobe para mil e onze.
+
+12
+00:00:42,770 --> 00:00:46,926
+E na ponta, quando a rede está mais carregada, chega a mil quinhentos e noventa.
+
+13
+00:00:47,503 --> 00:00:50,568
+A energia fora de ponta fica um pouco mais barata.
+
+14
+00:00:50,803 --> 00:00:52,962
+A da ponta custa mais que o dobro.
+
+15
+00:00:53,203 --> 00:00:55,304
+Então, quem ganha com a mudança?
+
+16
+00:00:55,536 --> 00:00:57,638
+Depende de quando a família consome.
+
+17
+00:00:59,640 --> 00:01:02,646
+Para simplificar, suponha que não há consumo no intermediário.
+
+18
+00:01:02,873 --> 00:01:10,117
+O preço médio na Branca é uma reta: começa em seiscentos e vinte e quatro e sobe conforme cresce a fração do consumo na ponta.
+
+19
+00:01:10,706 --> 00:01:12,993
+A Convencional é uma linha horizontal.
+
+20
+00:01:13,240 --> 00:01:16,351
+As duas se cruzam em doze vírgula quatro por cento.
+
+21
+00:01:16,573 --> 00:01:19,684
+À esquerda desse ponto, a Branca sai mais barata.
+
+22
+00:01:19,906 --> 00:01:21,950
+À direita, sai mais cara.
+
+23
+00:01:22,540 --> 00:01:25,674
+O limite é baixo porque as diferenças são desiguais.
+
+24
+00:01:25,906 --> 00:01:29,668
+Cada megawatt-hora fora de ponta economiza cento e vinte reais.
+
+25
+00:01:29,906 --> 00:01:33,436
+Cada um na ponta custa oitocentos e quarenta e cinco a mais.
+
+26
+00:01:33,673 --> 00:01:37,423
+Um único megawatt-hora na ponta anula a economia de sete fora dela.
+
+27
+00:01:39,110 --> 00:01:40,340
+E quem já aderiu?
+
+28
+00:01:40,576 --> 00:01:47,832
+Na área da Cosern, essas famílias consomem, em média, oito vírgula sete por cento na ponta e seis vírgula nove no intermediário.
+
+29
+00:01:48,076 --> 00:01:53,289
+Com esse perfil, uma casa de duzentos quilowatts-hora por mês economiza menos de dois reais.
+
+30
+00:01:53,876 --> 00:01:58,880
+Para ganhar isso, é preciso saber que a opção existe, pedir a mudança e vigiar o relógio.
+
+31
+00:01:59,110 --> 00:02:02,534
+Chamamos esse esforço, medido em reais, de custo de troca.
+
+32
+00:02:02,776 --> 00:02:05,261
+A família adere quando o ganho supera o custo.
+
+33
+00:02:06,343 --> 00:02:12,879
+A adesão é mesmo muito baixa: a Branca responde por menos de zero vírgula um por cento da energia residencial da Cosern.
+
+34
+00:02:13,110 --> 00:02:14,305
+Mas cuidado.
+
+35
+00:02:14,543 --> 00:02:17,294
+Esse número, sozinho, não diz o motivo.
+
+36
+00:02:17,543 --> 00:02:22,361
+Pode ser ganho pequeno, custo de troca alto, falta de informação ou medo de errar.
+
+37
+00:02:23,343 --> 00:02:25,943
+Até aqui, cada família decidiu sozinha.
+
+38
+00:02:26,176 --> 00:02:28,359
+Agora vamos ligar as decisões.
+
+39
+00:02:30,740 --> 00:02:33,944
+Uma família troca de tarifa e passa a pagar menos.
+
+40
+00:02:34,173 --> 00:02:37,435
+O consumo dela não mudou, e o custo da rede também não.
+
+41
+00:02:37,673 --> 00:02:39,171
+Quem paga a diferença?
+
+42
+00:02:39,740 --> 00:02:45,719
+Se a resposta for "os outros consumidores", a decisão de cada família passa a depender da decisão das demais.
+
+43
+00:02:45,940 --> 00:02:49,852
+Vamos ver até onde isso leva, com cento e vinte e cinco famílias.
+
+44
+00:02:51,640 --> 00:02:54,229
+Cem famílias podem aderir à nova tarifa.
+
+45
+00:02:54,473 --> 00:02:57,271
+Vinte e cinco não podem: são as cativas.
+
+46
+00:02:57,506 --> 00:03:00,200
+Todas consomem o mesmo, e o consumo é fixo.
+
+47
+00:03:00,773 --> 00:03:03,815
+Quem adere paga quatro reais a menos por mês.
+
+48
+00:03:04,040 --> 00:03:08,231
+Mas trocar tem um custo: informar-se, pedir a mudança, vigiar o horário.
+
+49
+00:03:08,473 --> 00:03:13,674
+Esse custo varia entre as famílias, com distribuição uniforme de zero a vinte reais por mês.
+
+50
+00:03:14,273 --> 00:03:20,647
+Por fim, a regra: toda a receita perdida é cobrada, em partes iguais, de quem ficou na tarifa antiga.
+
+51
+00:03:20,873 --> 00:03:23,415
+É um exemplo inventado para isolar o mecanismo.
+
+52
+00:03:23,640 --> 00:03:25,915
+Não é a regra brasileira vigente.
+
+53
+00:03:28,510 --> 00:03:33,931
+Na primeira rodada, adere quem tem custo de troca abaixo de quatro reais: vinte famílias.
+
+54
+00:03:34,176 --> 00:03:36,440
+A receita cai oitenta reais.
+
+55
+00:03:37,010 --> 00:03:40,852
+Esses oitenta reais são divididos entre as cento e cinco que ficaram.
+
+56
+00:03:41,076 --> 00:03:43,921
+Dá setenta e seis centavos para cada uma.
+
+57
+00:03:44,143 --> 00:03:46,604
+Só que quem adere escapa desse repasse.
+
+58
+00:03:46,843 --> 00:03:52,067
+Então aderir deixou de valer quatro reais e passou a valer quatro e setenta e seis.
+
+59
+00:03:52,643 --> 00:03:54,779
+Com isso, mais famílias aderem.
+
+60
+00:03:55,010 --> 00:03:59,328
+O déficit cresce, a base que paga encolhe, e o repasse sobe de novo.
+
+61
+00:04:00,776 --> 00:04:05,432
+Mas cada passo é menor que o anterior, e a adesão para em vinte e cinco por cento.
+
+62
+00:04:06,010 --> 00:04:12,267
+Os números quebrados não são um erro: tratamos as famílias como um contínuo, e cada número é uma fração da população.
+
+63
+00:04:14,740 --> 00:04:16,678
+Vamos escrever isso como um mapa.
+
+64
+00:04:16,906 --> 00:04:19,286
+Seja a a fração das elegíveis que aderiu.
+
+65
+00:04:19,506 --> 00:04:21,933
+O déficit é proporcional a quatro a.
+
+66
+00:04:22,173 --> 00:04:25,075
+A base que paga é um vírgula vinte e cinco menos a.
+
+67
+00:04:25,306 --> 00:04:30,925
+A soma do desconto com o repasse evitado, dividida por vinte, é a fração que adere na rodada seguinte.
+
+68
+00:04:31,506 --> 00:04:37,950
+Os equilíbrios são os pontos em que a curva encontra a diagonal: a adesão que as famílias esperam é a que de fato acontece.
+
+69
+00:04:41,240 --> 00:04:48,368
+A curva é convexa, porque a aparece duas vezes: aumenta o numerador, que é o déficit, e diminui o denominador, que é a base.
+
+70
+00:04:48,606 --> 00:04:51,497
+É essa convexidade que permite mais de um cruzamento.
+
+71
+00:04:53,470 --> 00:05:00,273
+Igualando a curva à diagonal, chegamos a uma equação do segundo grau, com duas raízes: vinte e cinco por cento e cem por cento.
+
+72
+00:05:01,670 --> 00:05:02,993
+Confira a segunda.
+
+73
+00:05:03,236 --> 00:05:10,492
+Se todas as cem aderem, o déficit de quatrocentos reais cai sobre as vinte e cinco cativas: dezesseis reais para cada uma.
+
+74
+00:05:10,736 --> 00:05:15,995
+Aderir vale quatro mais dezesseis, vinte reais, exatamente o maior custo de troca.
+
+75
+00:05:16,236 --> 00:05:18,848
+Todos aderirem é, sim, um equilíbrio.
+
+76
+00:05:19,436 --> 00:05:22,002
+Mas existir não é o mesmo que ser estável.
+
+77
+00:05:22,236 --> 00:05:28,053
+Em vinte e cinco por cento, a inclinação da curva é um quarto: um desvio pequeno encolhe a cada rodada.
+
+78
+00:05:28,270 --> 00:05:33,099
+Em cem por cento, a inclinação pela esquerda é quatro: o desvio quadruplica no começo.
+
+79
+00:05:33,836 --> 00:05:38,422
+Basta começar em noventa e nove por cento para o sistema voltar até vinte e cinco.
+
+80
+00:05:41,000 --> 00:05:46,143
+Agora, uma mudança pequena: em vez de vinte e cinco famílias cativas, vinte.
+
+81
+00:05:46,366 --> 00:05:48,015
+O resto fica igual.
+
+82
+00:05:48,600 --> 00:05:54,625
+Com todas as elegíveis dentro, aderir passa a valer vinte e quatro reais, com folga sobre o maior custo de troca.
+
+83
+00:05:54,866 --> 00:05:56,875
+A adesão plena ficou estável.
+
+84
+00:05:57,100 --> 00:06:01,000
+O equilíbrio baixo continua lá, em cerca de vinte e cinco por cento.
+
+85
+00:06:01,233 --> 00:06:07,328
+E entre os dois surgiu um terceiro, instável, perto de noventa e cinco: noventa e quatro vírgula seis.
+
+86
+00:06:07,900 --> 00:06:10,059
+Esse ponto é um divisor de águas.
+
+87
+00:06:10,700 --> 00:06:14,833
+Quem começa em noventa e quatro por cento desce até vinte e cinco.
+
+88
+00:06:15,066 --> 00:06:17,945
+Quem começa em noventa e cinco sobe até cem.
+
+89
+00:06:18,166 --> 00:06:20,929
+As famílias são as mesmas, e a regra é a mesma.
+
+90
+00:06:21,166 --> 00:06:23,070
+Só mudou o ponto de partida.
+
+91
+00:06:23,666 --> 00:06:29,610
+O caso anterior, com vinte e cinco cativas, era exatamente a fronteira em que essa segunda bacia nasce.
+
+92
+00:06:31,600 --> 00:06:35,210
+O regulador pode mudar a fração do déficit que é repassada.
+
+93
+00:06:35,433 --> 00:06:37,465
+Chamamos essa fração de teta.
+
+94
+00:06:37,700 --> 00:06:39,894
+Até aqui, teta era igual a um.
+
+95
+00:06:40,466 --> 00:06:44,437
+Diminuindo teta, a realimentação enfraquece e a curva desce.
+
+96
+00:06:44,666 --> 00:06:49,449
+Neste exemplo, abaixo de zero vírgula oito, a adesão plena deixa de se sustentar.
+
+97
+00:06:50,866 --> 00:06:56,799
+Com teta igual a meio, sobra um único equilíbrio, em vinte e dois por cento, qualquer que seja o ponto de partida.
+
+98
+00:06:57,366 --> 00:07:03,241
+Isso não sai de graça: o que não é repassado aos consumidores fica com a distribuidora, e muda o que ela quer.
+
+99
+00:07:03,466 --> 00:07:06,044
+Esse conflito é o assunto de outro vídeo.
+
+100
+00:07:07,730 --> 00:07:15,531
+O que o exemplo mostra: quando quem adere escapa do repasse, as decisões se reforçam, e a mesma regra pode sustentar mais de um resultado.
+
+101
+00:07:16,130 --> 00:07:20,797
+O que ele não mostra: que isso acontece no Brasil, ou que uma adesão maior é melhor ou pior.
+
+102
+00:07:21,030 --> 00:07:23,061
+O desconto é uma transferência.
+
+103
+00:07:23,296 --> 00:07:28,300
+Para falar de bem-estar, é preciso contar o custo de rede evitado e os custos de troca.
+
+104
+00:07:28,530 --> 00:07:31,896
+Também supusemos que as famílias olham só para a rodada anterior.
+
+105
+00:07:32,130 --> 00:07:37,424
+Expectativas diferentes não mudam os equilíbrios, mas podem mudar qual deles é alcançado.
+
+106
+00:07:37,996 --> 00:07:42,698
+Para pensar: se quem adere também pagasse o repasse, quantos equilíbrios restariam?
+
+107
+00:07:46,400 --> 00:07:48,547
+No exemplo, a regra veio pronta.
+
+108
+00:07:48,766 --> 00:07:51,286
+Na vida real, três agentes participam.
+
+109
+00:07:51,533 --> 00:07:54,435
+O consumidor decide se adere e quando consome.
+
+110
+00:07:54,666 --> 00:07:57,685
+Ele quer pagar menos, sem susto e sem trabalho.
+
+111
+00:07:58,266 --> 00:08:03,607
+A distribuidora escolhe, dentro do autorizado, que tarifas oferecer e a quem divulgar.
+
+112
+00:08:03,833 --> 00:08:05,040
+Ela quer lucro.
+
+113
+00:08:05,266 --> 00:08:10,723
+O regulador escolhe a regra: quem paga o déficit, quem conduz o teste e quem decide no fim.
+
+114
+00:08:10,966 --> 00:08:13,613
+Em princípio, ele quer o bem-estar social.
+
+115
+00:08:14,200 --> 00:08:15,569
+A ordem importa.
+
+116
+00:08:15,800 --> 00:08:18,133
+Primeiro, o regulador fixa a regra.
+
+117
+00:08:18,366 --> 00:08:23,010
+Depois, durante alguns meses, alguém testa tarifas com grupos de consumidores.
+
+118
+00:08:23,233 --> 00:08:25,543
+Os resultados ensinam alguma coisa.
+
+119
+00:08:25,766 --> 00:08:29,702
+No fim, escolhe-se o cardápio definitivo, que vale para todos.
+
+120
+00:08:30,300 --> 00:08:36,998
+E aqui está a dificuldade: quem conduz o teste pode querer outra coisa, e o próprio teste muda a adesão que ele deveria medir.
+
+121
+00:08:38,670 --> 00:08:40,701
+Isso leva à pergunta da tese.
+
+122
+00:08:40,936 --> 00:08:50,340
+Quanto custa à sociedade deixar que a distribuidora conduza o teste de novas tarifas, quando a adesão muda durante o próprio teste e o regulador só controla a regra de repasse?
+
+123
+00:08:50,936 --> 00:08:54,419
+O que já temos são quatro resultados, em modelos simples.
+
+124
+00:08:54,636 --> 00:08:56,935
+Quando o repasse cria mais de um equilíbrio.
+
+125
+00:08:57,170 --> 00:08:59,782
+Quanto custa delegar, se a adesão não muda.
+
+126
+00:09:00,003 --> 00:09:04,542
+Por que um único repasse nem sempre alinha a distribuidora e mantém o equilíbrio único.
+
+127
+00:09:04,770 --> 00:09:08,020
+E como um piloto pode mudar a adesão de forma permanente.
+
+128
+00:09:08,603 --> 00:09:12,132
+Os dois primeiros usam ideias conhecidas e servem de base.
+
+129
+00:09:12,370 --> 00:09:19,022
+Os dois últimos são resultados próprios, mas a originalidade deles ainda depende de uma busca sistemática na literatura.
+
+130
+00:09:19,603 --> 00:09:25,036
+Continua em aberto o problema central: o que fazer quando ninguém conhece os parâmetros e a adesão se move.
+
+131
+00:09:25,270 --> 00:09:27,023
+É para lá que o curso caminha.
+
+132
+00:09:27,270 --> 00:09:31,983
+Na próxima aula, vamos abrir a conta de luz e ver de onde vem cada parte da tarifa.

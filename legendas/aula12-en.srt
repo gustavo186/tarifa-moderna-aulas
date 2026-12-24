@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:01,408
+A pilot costs money.
+
+2
+00:00:01,633 --> 00:00:02,614
+What does it buy?
+
+3
+00:00:03,466 --> 00:00:08,672
+It buys information, and information is only worth something if it can change the decision.
+
+4
+00:00:08,900 --> 00:00:10,990
+Today, we will calculate that value.
+
+5
+00:00:11,233 --> 00:00:13,196
+Then, the right size for a pilot.
+
+6
+00:00:13,433 --> 00:00:16,889
+Finally, a case in which information makes the policy worse.
+
+7
+00:00:18,670 --> 00:00:20,291
+Here is a made-up example.
+
+8
+00:00:20,536 --> 00:00:26,723
+The new tariff is worth plus four, with a thirty percent chance, and minus two, with a seventy percent chance.
+
+9
+00:00:26,970 --> 00:00:32,047
+On average, it is worth minus zero point two: without data, it is not adopted.
+
+10
+00:00:32,636 --> 00:00:36,327
+With perfect information, it is adopted only in the good state.
+
+11
+00:00:36,570 --> 00:00:38,767
+The expected gain is one point two.
+
+12
+00:00:39,003 --> 00:00:42,139
+That is the ceiling: no pilot is worth more than this.
+
+13
+00:00:43,940 --> 00:00:47,396
+Now a real pilot, which is right eighty percent of the time.
+
+14
+00:00:47,640 --> 00:00:54,424
+In one hundred cases, it gives a positive signal in thirty-eight: twenty-four good ones and fourteen bad ones.
+
+15
+00:00:55,006 --> 00:00:59,806
+Adopting after a positive signal yields, on average, zero point six eight.
+
+16
+00:01:00,040 --> 00:01:02,749
+After a negative signal, there is no adoption.
+
+17
+00:01:02,973 --> 00:01:06,301
+The value of the pilot lies between zero and the ceiling.
+
+18
+00:01:08,070 --> 00:01:10,971
+With continuous values, the idea is the same.
+
+19
+00:01:11,203 --> 00:01:13,358
+Before the pilot, the belief is wide.
+
+20
+00:01:13,603 --> 00:01:18,190
+The data pull it toward the observed average, with a weight that grows with the sample.
+
+21
+00:01:18,770 --> 00:01:21,138
+What matters is how far the belief can move.
+
+22
+00:01:21,370 --> 00:01:26,106
+If it does not move, the decision does not change, and the pilot is worth nothing.
+
+23
+00:01:27,900 --> 00:01:31,889
+Here is the value per household, per month, in an illustrative case.
+
+24
+00:01:32,133 --> 00:01:34,970
+With five households in each arm, thirty-five cents.
+
+25
+00:01:35,200 --> 00:01:37,098
+With twenty, sixty-seven cents.
+
+26
+00:01:37,333 --> 00:01:39,018
+With one hundred, ninety cents.
+
+27
+00:01:39,600 --> 00:01:41,434
+The ceiling is ninety-nine cents.
+
+28
+00:01:41,666 --> 00:01:46,061
+Beyond a certain point, each extra household teaches less than the one before.
+
+29
+00:01:47,830 --> 00:01:49,387
+Now compare it with the cost.
+
+30
+00:01:49,630 --> 00:01:57,096
+The decision applies to ten thousand households, for twelve months, and each household in the pilot costs three hundred reais.
+
+31
+00:01:57,696 --> 00:02:01,430
+With five per arm, the net gain is thirty-nine thousand reais.
+
+32
+00:02:01,663 --> 00:02:03,711
+With twenty, sixty-eight thousand.
+
+33
+00:02:03,930 --> 00:02:06,767
+With one hundred, it falls to forty-eight thousand.
+
+34
+00:02:06,996 --> 00:02:08,767
+The best is thirty-three per arm.
+
+35
+00:02:09,363 --> 00:02:11,603
+The largest pilot is not the best one.
+
+36
+00:02:13,400 --> 00:02:15,853
+So far, whoever decides wants welfare.
+
+37
+00:02:16,100 --> 00:02:20,260
+And what if the regulator is captured, and adds profit to the calculation?
+
+38
+00:02:20,833 --> 00:02:24,076
+Menu B takes away one unit of welfare in any case.
+
+39
+00:02:24,300 --> 00:02:28,012
+Its profit is plus three or minus four, with equal chances.
+
+40
+00:02:28,233 --> 00:02:32,564
+Without information, the regulator does not take the risk, and stays with A.
+
+41
+00:02:32,800 --> 00:02:35,872
+With information, it chooses B when profit is high.
+
+42
+00:02:36,466 --> 00:02:39,880
+Expected welfare falls from zero to minus one half.
+
+43
+00:02:40,100 --> 00:02:41,956
+Doubt was protecting society.
+
+44
+00:02:43,730 --> 00:02:46,972
+When the utility runs the pilot, there are two different losses.
+
+45
+00:02:47,196 --> 00:02:50,695
+The first is about authority: who chooses, with the same data.
+
+46
+00:02:50,930 --> 00:02:54,556
+The second is about the filter: what the regulator is able to see.
+
+47
+00:02:55,130 --> 00:02:57,370
+Opening the data addresses the filter.
+
+48
+00:02:57,596 --> 00:03:00,178
+But a meter measures energy, and not welfare.
+
+49
+00:03:00,396 --> 00:03:06,434
+Open data guarantee that someone else can redo the calculation, and not that the calculation is right.
+
+50
+00:03:08,230 --> 00:03:09,680
+Three ideas to keep.
+
+51
+00:03:09,930 --> 00:03:13,087
+Information has value because it changes decisions.
+
+52
+00:03:13,330 --> 00:03:15,570
+The largest pilot is not the best one.
+
+53
+00:03:15,796 --> 00:03:19,978
+And, for someone deciding with another goal, information can make things worse.
+
+54
+00:03:20,563 --> 00:03:26,622
+Something to think about: an entire neighborhood in the same heat wave counts as how many observations?
+
+55
+00:03:26,863 --> 00:03:30,447
+In the next lecture, the test leaves a mark on adoption itself.

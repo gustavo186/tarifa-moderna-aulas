@@ -1,0 +1,275 @@
+1
+00:00:00,000 --> 00:00:03,041
+Na aula passada, tomamos as tarifas como dadas.
+
+2
+00:00:03,266 --> 00:00:05,321
+Hoje vamos ver de onde elas vêm.
+
+3
+00:00:05,900 --> 00:00:07,281
+São dois passos.
+
+4
+00:00:07,500 --> 00:00:10,506
+Primeiro, quanto a distribuidora precisa receber.
+
+5
+00:00:10,733 --> 00:00:13,879
+Depois, de quem, e em que horário, ela recebe.
+
+6
+00:00:15,670 --> 00:00:21,591
+A rede de distribuição é um monopólio natural: fazer duas redes na mesma rua custa mais do que fazer uma.
+
+7
+00:00:21,836 --> 00:00:25,528
+Por isso, a ANEEL fixa a receita que a empresa pode arrecadar.
+
+8
+00:00:26,603 --> 00:00:28,832
+Essa receita tem duas partes.
+
+9
+00:00:29,070 --> 00:00:32,982
+A Parcela A é a compra de energia, a transmissão e os encargos.
+
+10
+00:00:33,203 --> 00:00:36,767
+A distribuidora não controla esses custos, e só os repassa.
+
+11
+00:00:37,003 --> 00:00:42,413
+A Parcela B paga a rede da própria empresa: operação, remuneração do capital e depreciação.
+
+12
+00:00:43,003 --> 00:00:48,053
+Na revisão da Cosern de dois mil e vinte e três, a Parcela A foi sessenta e dois por cento do total.
+
+13
+00:00:48,303 --> 00:00:50,602
+A Parcela B, trinta e oito.
+
+14
+00:00:50,836 --> 00:00:55,817
+A receita requerida ficou três vírgula dois por cento acima da que as tarifas antigas arrecadariam.
+
+15
+00:00:56,036 --> 00:00:57,708
+Esse foi o aumento médio.
+
+16
+00:00:59,500 --> 00:01:03,064
+De tempos em tempos, a revisão recalcula todos os custos.
+
+17
+00:01:03,300 --> 00:01:05,738
+Nos anos do meio, há só um reajuste.
+
+18
+00:01:05,966 --> 00:01:10,320
+E o reajuste tem um detalhe importante: a Parcela B não é recalculada.
+
+19
+00:01:10,566 --> 00:01:14,386
+Ela é o que sobra da receita, depois de descontada a Parcela A.
+
+20
+00:01:14,966 --> 00:01:16,208
+Veja um exemplo.
+
+21
+00:01:16,433 --> 00:01:19,660
+A receita seria mil, e a Parcela A, seiscentos.
+
+22
+00:01:19,900 --> 00:01:22,326
+Sobram quatrocentos para a Parcela B.
+
+23
+00:01:22,566 --> 00:01:26,386
+Agora, a adesão a uma tarifa mais barata tira dez da receita.
+
+24
+00:01:26,633 --> 00:01:29,466
+A Parcela A não muda, e sobram trezentos e noventa.
+
+25
+00:01:30,033 --> 00:01:32,204
+A perda ficou com a distribuidora.
+
+26
+00:01:32,433 --> 00:01:36,044
+E ela se repete, ano após ano, até a próxima revisão.
+
+27
+00:01:37,830 --> 00:01:41,997
+Na linguagem da tese, a fração da perda que vai para as tarifas é teta.
+
+28
+00:01:42,230 --> 00:01:46,293
+Entre as revisões, teta é zero: a empresa absorve a perda.
+
+29
+00:01:46,530 --> 00:01:52,265
+Na revisão, os custos são recalculados, e a perda dali em diante passa às tarifas: teta vira um.
+
+30
+00:01:52,496 --> 00:01:54,423
+O que já se perdeu não volta.
+
+31
+00:01:54,996 --> 00:01:58,340
+Essa leitura é uma inferência nossa, a partir das fórmulas.
+
+32
+00:01:58,563 --> 00:02:01,222
+A norma não trata da Tarifa Branca nesse ponto.
+
+33
+00:02:03,000 --> 00:02:04,857
+Agora, o segundo passo.
+
+34
+00:02:05,100 --> 00:02:09,732
+A tarifa soma duas partes: a TUSD, pelo uso da rede, e a TE, pela energia.
+
+35
+00:02:10,300 --> 00:02:13,527
+Dentro da TUSD, cada componente recupera um custo.
+
+36
+00:02:13,766 --> 00:02:19,931
+O maior é o Fio B, que paga a rede da própria distribuidora: duzentos e sessenta e dois reais por megawatt-hora.
+
+37
+00:02:20,166 --> 00:02:24,334
+Depois vêm os encargos, as perdas e o Fio A, que é a transmissão.
+
+38
+00:02:24,933 --> 00:02:28,741
+É no Fio B que se concentra a diferença entre a Convencional e a Branca.
+
+39
+00:02:28,966 --> 00:02:31,346
+Por isso, o projeto trabalha com ele.
+
+40
+00:02:33,130 --> 00:02:35,533
+Como repartir um custo entre os grupos?
+
+41
+00:02:35,763 --> 00:02:39,931
+A regra parte de tarifas de referência, que só fixam as proporções.
+
+42
+00:02:40,163 --> 00:02:44,528
+Depois, um único fator multiplica todas elas, até a conta fechar.
+
+43
+00:02:45,096 --> 00:02:47,116
+Isso tem uma consequência forte.
+
+44
+00:02:47,363 --> 00:02:53,644
+Se o custo sobe dez por cento, com o mesmo mercado, todas as tarifas daquele componente sobem dez por cento.
+
+45
+00:02:53,863 --> 00:02:55,535
+As proporções não mudam.
+
+46
+00:02:56,130 --> 00:03:00,553
+Logo, um déficit na Branca não é cobrado só de quem ficou na Convencional.
+
+47
+00:03:00,796 --> 00:03:06,032
+Ele entra no fator, e atinge todos os grupos sujeitos ao rateio, inclusive quem aderiu.
+
+48
+00:03:07,830 --> 00:03:10,198
+Nos dias úteis, há três postos.
+
+49
+00:03:10,430 --> 00:03:12,543
+A ponta são três horas seguidas.
+
+50
+00:03:12,763 --> 00:03:16,037
+O intermediário é uma hora antes e uma hora depois.
+
+51
+00:03:16,263 --> 00:03:17,981
+O resto é fora de ponta.
+
+52
+00:03:18,563 --> 00:03:21,454
+No Fio B, a Branca é amarrada à Convencional.
+
+53
+00:03:21,696 --> 00:03:24,784
+Fora de ponta, vale sessenta e cinco por cento dela.
+
+54
+00:03:25,030 --> 00:03:27,572
+O intermediário é três vezes esse valor.
+
+55
+00:03:27,796 --> 00:03:29,793
+E a ponta, cinco vezes.
+
+56
+00:03:31,560 --> 00:03:33,313
+Junte as duas peças.
+
+57
+00:03:33,560 --> 00:03:37,995
+Se o Fio B da Convencional sobe um real, quanto sobe para quem está na Branca?
+
+58
+00:03:38,593 --> 00:03:44,038
+Com o perfil médio de quem já aderiu na Cosern, a resposta é noventa e seis centavos e meio.
+
+59
+00:03:44,260 --> 00:03:47,905
+Quem adere escapa de só três e meio por cento do repasse.
+
+60
+00:03:48,493 --> 00:03:51,767
+Lembre do exemplo das cento e vinte e cinco famílias.
+
+61
+00:03:51,993 --> 00:03:55,766
+Lá, quem aderia escapava de tudo, e isso alimentava a adesão.
+
+62
+00:03:55,993 --> 00:03:59,464
+Sob a regra vigente, essa realimentação é muito fraca.
+
+63
+00:04:01,260 --> 00:04:02,838
+Ficam quatro ideias.
+
+64
+00:04:03,060 --> 00:04:07,936
+A receita requerida soma as parcelas A e B, e só a B é da distribuidora.
+
+65
+00:04:08,160 --> 00:04:11,248
+A tarifa é uma referência vezes um fator único.
+
+66
+00:04:11,493 --> 00:04:13,722
+A Branca é um múltiplo da Convencional.
+
+67
+00:04:13,960 --> 00:04:18,429
+E a perda de Fio B fica com a empresa até a revisão, e depois passa às tarifas.
+
+68
+00:04:19,026 --> 00:04:24,378
+Para pensar: em que ano do ciclo a adesão custa mais à distribuidora, no primeiro ou no último?
+
+69
+00:04:24,626 --> 00:04:30,269
+Na próxima aula, vamos medir, em reais, quanto o consumidor ganha ou perde quando o preço muda.

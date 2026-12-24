@@ -1,0 +1,259 @@
+1
+00:00:00,000 --> 00:00:03,239
+Quando o preço muda, quanto o consumidor ganha ou perde?
+
+2
+00:00:03,466 --> 00:00:05,997
+A conta de luz é só parte da resposta.
+
+3
+00:00:06,566 --> 00:00:08,900
+Hoje vamos medir esse ganho em reais.
+
+4
+00:00:09,133 --> 00:00:11,815
+Depois, vamos separar o consumo por horário.
+
+5
+00:00:12,033 --> 00:00:15,168
+E, no fim, vamos achar um piso para o ganho de aderir.
+
+6
+00:00:16,970 --> 00:00:19,013
+Ninguém quer eletricidade em si.
+
+7
+00:00:19,236 --> 00:00:23,694
+As pessoas querem o serviço que ela presta: banho quente, luz, geladeira.
+
+8
+00:00:23,936 --> 00:00:26,084
+Chamamos esse serviço de xis.
+
+9
+00:00:26,670 --> 00:00:30,745
+O consumidor escolhe xis para maximizar a utilidade menos o que paga.
+
+10
+00:00:30,970 --> 00:00:33,001
+O pagamento entra de forma linear.
+
+11
+00:00:33,236 --> 00:00:38,298
+É a hipótese quase-linear: ela permite medir bem-estar em reais e somar pessoas.
+
+12
+00:00:38,536 --> 00:00:42,902
+O preço dessa conveniência é ignorar que um real vale mais para quem tem pouco.
+
+13
+00:00:43,470 --> 00:00:45,710
+A solução é uma demanda simples.
+
+14
+00:00:45,936 --> 00:00:50,139
+Se o preço do serviço sobe um por cento, a quantidade cai eta por cento.
+
+15
+00:00:50,370 --> 00:00:52,088
+Eta é a elasticidade.
+
+16
+00:00:53,870 --> 00:00:56,633
+O ganho líquido do consumidor é o excedente.
+
+17
+00:00:56,870 --> 00:01:00,898
+No gráfico, é a área à esquerda da curva de demanda, acima do preço.
+
+18
+00:01:01,470 --> 00:01:05,603
+Se o preço sobe de um nível a outro, a perda é a faixa entre os dois.
+
+19
+00:01:05,836 --> 00:01:09,993
+Para um aumento pequeno, a perda é o aumento vezes a quantidade consumida.
+
+20
+00:01:10,236 --> 00:01:15,716
+Não é preciso saber como a pessoa se ajusta: no ótimo, o ajuste tem efeito de segunda ordem.
+
+21
+00:01:16,303 --> 00:01:20,529
+Esse resultado é o teorema do envelope, e vai voltar muitas vezes no curso.
+
+22
+00:01:22,300 --> 00:01:24,018
+Agora, os horários.
+
+23
+00:01:24,266 --> 00:01:29,990
+O quilowatt-hora da ponta e o da madrugada não são iguais, mas um pode substituir o outro em parte.
+
+24
+00:01:30,566 --> 00:01:36,487
+O agregador CES representa isso com um número, sigma: a facilidade de trocar um horário por outro.
+
+25
+00:01:36,733 --> 00:01:41,690
+Com sigma perto de zero, as proporções são fixas, e a curva é quase um ângulo reto.
+
+26
+00:01:41,933 --> 00:01:46,020
+Com sigma maior, a curva se abre, e é mais fácil deslocar consumo.
+
+27
+00:01:46,600 --> 00:01:48,852
+O problema se separa em dois.
+
+28
+00:01:49,100 --> 00:01:51,990
+Primeiro, a combinação mais barata de horários.
+
+29
+00:01:52,233 --> 00:01:54,416
+Depois, quanto serviço consumir.
+
+30
+00:01:56,200 --> 00:01:59,067
+Quando só a ponta encarece, há duas forças.
+
+31
+00:01:59,300 --> 00:02:04,385
+A primeira é a substituição: o consumo migra para os outros horários, e quem manda é sigma.
+
+32
+00:02:04,633 --> 00:02:10,043
+A segunda é a escala: o serviço todo ficou mais caro, e o consumo cai em todos os horários.
+
+33
+00:02:10,266 --> 00:02:11,764
+Aí quem manda é eta.
+
+34
+00:02:12,333 --> 00:02:16,257
+Por isso, a elasticidade da ponta é uma média entre sigma e eta.
+
+35
+00:02:16,500 --> 00:02:19,437
+E o efeito nos outros horários depende da diferença.
+
+36
+00:02:19,666 --> 00:02:23,602
+Se sigma é maior que eta, encarecer a ponta aumenta o consumo fora dela.
+
+37
+00:02:23,833 --> 00:02:26,724
+Se é menor, o consumo cai em todos os horários.
+
+38
+00:02:28,500 --> 00:02:29,962
+Vamos pôr números.
+
+39
+00:02:30,200 --> 00:02:37,618
+Suponha sigma igual a dez centésimos, eta igual a sete centésimos e meio, e a ponta com vinte por cento do gasto.
+
+40
+00:02:38,200 --> 00:02:42,890
+Se só a ponta encarece dez por cento, o consumo na ponta cai menos de um por cento.
+
+41
+00:02:43,133 --> 00:02:46,395
+Nos outros horários, sobe cinco centésimos de um por cento.
+
+42
+00:02:46,633 --> 00:02:48,223
+A resposta é pequena.
+
+43
+00:02:48,800 --> 00:02:55,011
+A elasticidade de sete centésimos e meio é a média de nove estudos citada em um trabalho recente.
+
+44
+00:02:55,233 --> 00:02:58,182
+Já o valor de sigma é uma suposição nossa.
+
+45
+00:02:59,970 --> 00:03:02,106
+Agora, a pergunta da adesão.
+
+46
+00:03:02,336 --> 00:03:05,204
+Quanto uma família ganha ao passar para a Tarifa Branca?
+
+47
+00:03:05,803 --> 00:03:09,890
+Há um piso fácil de calcular: a economia que ela teria sem mudar nada.
+
+48
+00:03:10,136 --> 00:03:14,652
+A razão é simples: na tarifa nova, ela sempre pode repetir o consumo antigo.
+
+49
+00:03:14,870 --> 00:03:16,994
+Se mudar, é porque fica melhor.
+
+50
+00:03:17,570 --> 00:03:21,285
+Veja uma casa de duzentos quilowatts-hora, com dez por cento na ponta.
+
+51
+00:03:21,503 --> 00:03:24,336
+O piso é de oitenta e cinco centavos por mês.
+
+52
+00:03:24,570 --> 00:03:29,121
+Se ela substitui pouco, o ganho vai a dois reais e sessenta e seis.
+
+53
+00:03:29,370 --> 00:03:32,191
+Se substitui muito, a sete e vinte e um.
+
+54
+00:03:33,970 --> 00:03:35,293
+Dois cuidados.
+
+55
+00:03:35,536 --> 00:03:38,450
+Primeiro: sigma não é a elasticidade-preço.
+
+56
+00:03:38,670 --> 00:03:40,655
+Ela mistura sigma e eta.
+
+57
+00:03:41,236 --> 00:03:43,999
+Segundo: a queda da conta não mede o ganho.
+
+58
+00:03:44,236 --> 00:03:50,053
+No nosso modelo, quem ganha com a tarifa nova também usa mais serviço, e o ganho é maior do que a queda da conta.
+
+59
+00:03:50,270 --> 00:03:55,134
+Já o desconforto de quem passa a tomar banho frio fica fora do modelo, e entra à parte.
+
+60
+00:03:56,900 --> 00:03:58,513
+Ficam três ideias.
+
+61
+00:03:58,733 --> 00:04:02,251
+Um aumento pequeno de preço custa o aumento vezes a quantidade.
+
+62
+00:04:02,500 --> 00:04:05,948
+Sigma governa a troca entre horários, e eta, a escala.
+
+63
+00:04:06,166 --> 00:04:09,881
+E o ganho de aderir é, no mínimo, a economia com o consumo antigo.
+
+64
+00:04:10,466 --> 00:04:16,318
+Para pensar: uma família cuja conta subiria com o consumo antigo pode, mesmo assim, ganhar com a adesão?
+
+65
+00:04:16,566 --> 00:04:20,397
+Na próxima aula, o custo de troca e o risco entram na decisão.

@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:02,275
+Que preços um regulador deveria escolher?
+
+2
+00:00:02,500 --> 00:00:05,553
+E o que muda se ele der peso demais ao lucro da empresa?
+
+3
+00:00:06,133 --> 00:00:08,141
+Primeiro, a regra de Ramsey.
+
+4
+00:00:08,366 --> 00:00:12,139
+Depois, um lema curto: a captura funciona como um custo inflado.
+
+5
+00:00:12,366 --> 00:00:14,619
+E, por fim, os limites desse lema.
+
+6
+00:00:16,400 --> 00:00:21,067
+Cobrar o custo marginal seria eficiente, mas não paga os custos fixos da rede.
+
+7
+00:00:21,300 --> 00:00:27,987
+Uma parcela fixa por cliente cobriria a diferença, mas pesaria igual para quem consome muito e para quem consome pouco.
+
+8
+00:00:28,233 --> 00:00:32,006
+Se é o preço por quilowatt-hora que tem de subir, sobe mais para quem?
+
+9
+00:00:32,600 --> 00:00:36,001
+A resposta de Ramsey é: mais para quem reage menos.
+
+10
+00:00:36,233 --> 00:00:40,180
+Se um consumidor quase não muda o consumo, a margem distorce pouco.
+
+11
+00:00:40,400 --> 00:00:43,941
+Se ele reage muito, a mesma margem destrói mais consumo.
+
+12
+00:00:44,533 --> 00:00:47,250
+Essa é a regra clássica, que fixa o lucro.
+
+13
+00:00:47,500 --> 00:00:56,126
+Aqui, como na regra brasileira, o que se fixa é a receita, e a fórmula muda: onde a elasticidade passa de um, a margem pode até ficar negativa.
+
+14
+00:00:57,900 --> 00:00:59,745
+Agora, o nosso regulador.
+
+15
+00:00:59,966 --> 00:01:03,484
+Ele soma o excedente dos consumidores e o lucro da empresa.
+
+16
+00:01:03,733 --> 00:01:06,287
+O lucro recebe um peso extra, lambda.
+
+17
+00:01:06,533 --> 00:01:10,492
+Com lambda zero, um real de lucro vale o mesmo que um real de excedente.
+
+18
+00:01:10,733 --> 00:01:13,949
+Com lambda positivo, vale mais: isso é captura.
+
+19
+00:01:14,533 --> 00:01:18,155
+Há uma restrição: a receita tem de ser exatamente a requerida.
+
+20
+00:01:19,930 --> 00:01:21,775
+A receita está travada.
+
+21
+00:01:21,996 --> 00:01:25,270
+Então só há uma forma de aumentar o lucro: cortar custo.
+
+22
+00:01:25,863 --> 00:01:31,598
+Por isso, o regulador capturado escolhe como se o custo fosse maior, multiplicado por um mais lambda.
+
+23
+00:01:31,830 --> 00:01:33,571
+Esse é o Lema dois da nota.
+
+24
+00:01:33,796 --> 00:01:40,634
+A prova cabe em uma linha: nos preços admissíveis, a parte da receita é uma constante, e uma constante não muda a escolha.
+
+25
+00:01:42,430 --> 00:01:45,436
+A captura achata a diferença entre a ponta e o resto?
+
+26
+00:01:45,663 --> 00:01:47,671
+Depende de quem reage mais.
+
+27
+00:01:48,263 --> 00:01:51,827
+No exemplo, o custo da ponta é três vezes o custo fora dela.
+
+28
+00:01:52,063 --> 00:01:58,541
+Se a ponta é a mais elástica, a razão entre os preços sobe de dois vírgula quatro para seis quando lambda vai de zero a três.
+
+29
+00:01:58,763 --> 00:02:02,385
+Se é a menos elástica, cai de três vírgula oito para um e meio.
+
+30
+00:02:02,630 --> 00:02:05,706
+Com elasticidades iguais, fica em três, sempre.
+
+31
+00:02:06,296 --> 00:02:10,186
+A versão antiga do projeto dizia que a captura sempre achata a tarifa.
+
+32
+00:02:10,430 --> 00:02:11,753
+Isso era falso.
+
+33
+00:02:13,530 --> 00:02:15,399
+Há um caso ainda mais forte.
+
+34
+00:02:15,630 --> 00:02:21,063
+Suponha que todos combinem os horários do mesmo jeito, com a demanda CES da aula três.
+
+35
+00:02:21,663 --> 00:02:25,413
+A receita fixa trava o índice de preços, e com ele o excedente.
+
+36
+00:02:25,663 --> 00:02:30,040
+Só resta minimizar o custo, e isso pede preços proporcionais ao custo.
+
+37
+00:02:30,263 --> 00:02:35,952
+O fator de captura multiplica um custo que já é mínimo, e não muda nada: nem a razão, nem o nível.
+
+38
+00:02:37,730 --> 00:02:41,212
+O lema usa uma única coisa: a receita é constante.
+
+39
+00:02:41,430 --> 00:02:43,287
+Quando ela não é, o lema cai.
+
+40
+00:02:43,863 --> 00:02:46,185
+Cai com um teto de receita com folga.
+
+41
+00:02:46,430 --> 00:02:48,461
+Cai se o que está fixo é o lucro.
+
+42
+00:02:48,696 --> 00:02:52,911
+E cai quando a adesão é endógena, porque aí a receita varia com quem adere.
+
+43
+00:02:53,130 --> 00:02:56,496
+Esse último caso é justamente o que interessa à tese.
+
+44
+00:02:58,300 --> 00:03:00,122
+Então a captura não importa?
+
+45
+00:03:00,366 --> 00:03:01,411
+Importa.
+
+46
+00:03:01,633 --> 00:03:05,592
+Ela não altera os preços nesse caso de referência, com receita fixa.
+
+47
+00:03:06,166 --> 00:03:09,545
+Mas altera a escolha do cardápio e o que se faz com a informação.
+
+48
+00:03:09,766 --> 00:03:12,193
+É disso que tratam as próximas aulas.
+
+49
+00:03:13,970 --> 00:03:15,560
+Ficam três ideias.
+
+50
+00:03:15,803 --> 00:03:18,879
+Com receita fixa, captura equivale a custo inflado.
+
+51
+00:03:19,103 --> 00:03:22,574
+O efeito sobre a ponta depende de qual horário reage mais.
+
+52
+00:03:22,803 --> 00:03:26,541
+E, quando a adesão muda a receita, a equivalência deixa de valer.
+
+53
+00:03:27,136 --> 00:03:32,523
+Para pensar: por que um limite sobre o lucro daria uma regra diferente de um limite sobre a receita?
+
+54
+00:03:32,770 --> 00:03:37,866
+Na próxima aula, ninguém conhece as respostas de antemão, e é preciso aprender testando.

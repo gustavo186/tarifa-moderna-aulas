@@ -1,0 +1,143 @@
+1
+00:00:00,800 --> 00:00:02,042
+Fim de tarde.
+
+2
+00:00:02,500 --> 00:00:05,808
+Numa rua como tantas outras, uma família volta para casa.
+
+3
+00:00:09,599 --> 00:00:11,620
+As crianças ainda jogam bola.
+
+4
+00:00:12,199 --> 00:00:14,336
+Os vizinhos conversam na calçada.
+
+5
+00:00:16,600 --> 00:00:18,736
+Em casa espera uma escolha pequena.
+
+6
+00:00:20,899 --> 00:00:25,091
+Ficar na tarifa de sempre, ou mudar para uma tarifa que cobra conforme a hora.
+
+7
+00:00:28,000 --> 00:00:31,378
+Quando anoitece, as casas acendem quase ao mesmo tempo.
+
+8
+00:00:36,399 --> 00:00:38,942
+É quando a rede costuma ficar mais carregada.
+
+9
+00:00:39,500 --> 00:00:42,298
+E atender a todos nessa hora custa mais.
+
+10
+00:00:44,600 --> 00:00:47,200
+A tarifa nova mostra esse custo no preço.
+
+11
+00:00:47,899 --> 00:00:51,615
+Quem consegue usar menos energia nessa hora pode pagar menos.
+
+12
+00:00:54,000 --> 00:00:57,111
+Então uma casa muda de tarifa, e a conta dela cai.
+
+13
+00:01:00,600 --> 00:01:04,965
+Mas os postes e os fios continuam ali, e alguém precisa pagar por eles.
+
+14
+00:01:07,000 --> 00:01:12,189
+Se a conta caiu mais do que o custo, parte da diferença pode voltar na conta dos vizinhos.
+
+15
+00:01:14,599 --> 00:01:17,003
+E cada vizinho refaz a própria conta.
+
+16
+00:01:20,799 --> 00:01:24,747
+Agora, duas ruas gêmeas: as mesmas casas, a mesma tarifa.
+
+17
+00:01:25,299 --> 00:01:30,002
+A única diferença são duas casas, que já aderiram em uma rua e ainda não na outra.
+
+18
+00:01:30,599 --> 00:01:33,374
+Quando alguém adere, a conta dos vizinhos muda.
+
+19
+00:01:33,700 --> 00:01:35,476
+E cada um decide de novo.
+
+20
+00:01:36,400 --> 00:01:38,454
+Uma rua para em poucas casas.
+
+21
+00:01:39,000 --> 00:01:40,625
+A outra adere inteira.
+
+22
+00:01:43,599 --> 00:01:46,618
+Com a mesma regra, o começo pode decidir o fim.
+
+23
+00:01:50,799 --> 00:01:52,727
+Só que ninguém vê isso de antemão.
+
+24
+00:01:53,099 --> 00:01:55,375
+Antes de tentar, a rua é só névoa.
+
+25
+00:01:57,799 --> 00:02:00,284
+Testar uma tarifa é acender uma lanterna.
+
+26
+00:02:00,799 --> 00:02:04,236
+Ela mostra um trecho da rua, e o resto continua escondido.
+
+27
+00:02:08,199 --> 00:02:11,253
+E, enquanto se testa, a rua já está mudando.
+
+28
+00:02:15,800 --> 00:02:18,632
+E quem segura a lanterna também escolhe para onde ir.
+
+29
+00:02:20,000 --> 00:02:23,099
+A distribuidora conhece a rede e tem os dados.
+
+30
+00:02:23,500 --> 00:02:26,007
+Mas pode procurar a tarifa que convém a ela.
+
+31
+00:02:27,199 --> 00:02:29,777
+O regulador procura a que convém à sociedade.
+
+32
+00:02:30,199 --> 00:02:32,092
+Mas pode enxergar menos.
+
+33
+00:02:37,599 --> 00:02:40,421
+Duas lanternas podem levar a caminhos diferentes.
+
+34
+00:02:43,800 --> 00:02:45,483
+Quem deve conduzir o teste?
+
+35
+00:02:45,900 --> 00:02:47,200
+E com que regra?
+
+36
+00:02:48,400 --> 00:02:52,800
+É essa pergunta que vamos construir juntos, do zero, em dezesseis aulas.

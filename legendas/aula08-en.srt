@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:02,048
+Which prices should a regulator choose?
+
+2
+00:00:02,266 --> 00:00:06,554
+And what changes if the regulator gives too much weight to the company's profit?
+
+3
+00:00:07,133 --> 00:00:08,605
+First, the Ramsey rule.
+
+4
+00:00:08,833 --> 00:00:12,310
+Then, a short lemma: capture works like an inflated cost.
+
+5
+00:00:12,533 --> 00:00:14,666
+And finally, the limits of this lemma.
+
+6
+00:00:16,430 --> 00:00:21,934
+Charging the marginal cost would be efficient, but it does not pay for the fixed costs of the grid.
+
+7
+00:00:22,163 --> 00:00:29,758
+A fixed fee per customer would cover the difference, but it would weigh the same on those who consume a lot and on those who consume little.
+
+8
+00:00:29,996 --> 00:00:34,604
+If it is the price per kilowatt-hour that has to rise, for whom should it rise more?
+
+9
+00:00:35,196 --> 00:00:38,738
+Ramsey's answer is: charge more to those who react less.
+
+10
+00:00:38,963 --> 00:00:43,208
+If a consumer barely changes their consumption, the markup distorts little.
+
+11
+00:00:43,430 --> 00:00:47,270
+If they react a lot, the same markup destroys more consumption.
+
+12
+00:00:47,863 --> 00:00:50,530
+This is the classic rule, which fixes profit.
+
+13
+00:00:50,763 --> 00:01:00,598
+Here, as in the Brazilian rule, what is fixed is revenue, and the formula changes: where the elasticity exceeds one, the markup may even turn negative.
+
+14
+00:01:02,400 --> 00:01:03,829
+Now, our regulator.
+
+15
+00:01:04,066 --> 00:01:07,373
+It adds up the consumers' surplus and the company's profit.
+
+16
+00:01:07,600 --> 00:01:09,733
+Profit gets an extra weight, lambda.
+
+17
+00:01:09,966 --> 00:01:15,833
+With lambda equal to zero, one real of profit is worth the same as one real of surplus.
+
+18
+00:01:16,066 --> 00:01:19,330
+With a positive lambda, it is worth more: that is capture.
+
+19
+00:01:19,900 --> 00:01:24,145
+There is one constraint: revenue has to be exactly the required one.
+
+20
+00:01:25,930 --> 00:01:27,167
+Revenue is locked.
+
+21
+00:01:27,430 --> 00:01:30,971
+So there is only one way to increase profit: cutting costs.
+
+22
+00:01:31,563 --> 00:01:37,600
+That is why the captured regulator chooses as if the cost were higher, multiplied by one plus lambda.
+
+23
+00:01:37,830 --> 00:01:39,472
+This is Lemma two in the paper.
+
+24
+00:01:39,696 --> 00:01:47,312
+The proof fits on one line: at admissible prices, the revenue part is a constant, and a constant does not change the choice.
+
+25
+00:01:49,100 --> 00:01:52,108
+Does capture flatten the difference between the peak and the rest?
+
+26
+00:01:52,333 --> 00:01:54,061
+It depends on who reacts more.
+
+27
+00:01:54,633 --> 00:01:58,430
+In the example, the peak cost is three times the off-peak cost.
+
+28
+00:01:58,666 --> 00:02:06,261
+If the peak is the more elastic one, the price ratio rises from two point four to six when lambda goes from zero to three.
+
+29
+00:02:06,500 --> 00:02:11,513
+If it is the less elastic one, the ratio falls from three point eight to one and a half.
+
+30
+00:02:11,733 --> 00:02:14,912
+With equal elasticities, it stays at three, always.
+
+31
+00:02:15,500 --> 00:02:19,788
+The old version of the project said that capture always flattens the tariff.
+
+32
+00:02:20,033 --> 00:02:21,014
+That was false.
+
+33
+00:02:23,070 --> 00:02:24,691
+There is an even stronger case.
+
+34
+00:02:24,936 --> 00:02:31,507
+Suppose everyone combines the time periods in the same way, with the CES demand from lecture three.
+
+35
+00:02:32,103 --> 00:02:35,644
+Fixed revenue locks the price index, and with it the surplus.
+
+36
+00:02:35,870 --> 00:02:41,011
+All that is left is minimizing cost, and that calls for prices proportional to cost.
+
+37
+00:02:41,236 --> 00:02:48,724
+The capture factor multiplies a cost that is already at its minimum, and changes nothing: neither the ratio, nor the level.
+
+38
+00:02:50,500 --> 00:02:53,593
+The lemma uses a single thing: revenue is constant.
+
+39
+00:02:53,833 --> 00:02:55,625
+When it is not, the lemma falls.
+
+40
+00:02:56,200 --> 00:02:58,482
+It falls with a revenue cap that has slack.
+
+41
+00:02:58,700 --> 00:03:00,769
+It falls if what is fixed is profit.
+
+42
+00:03:01,000 --> 00:03:05,970
+And it falls when adoption is endogenous, because then revenue varies with who switches.
+
+43
+00:03:06,200 --> 00:03:09,656
+This last case is exactly the one the thesis cares about.
+
+44
+00:03:11,430 --> 00:03:12,987
+So capture does not matter?
+
+45
+00:03:13,230 --> 00:03:14,062
+It does.
+
+46
+00:03:14,296 --> 00:03:18,264
+It does not change prices in this benchmark case, with fixed revenue.
+
+47
+00:03:18,863 --> 00:03:22,788
+But it changes the choice of the menu, and what is done with information.
+
+48
+00:03:23,030 --> 00:03:25,227
+That is what the next lectures are about.
+
+49
+00:03:27,000 --> 00:03:28,450
+Three ideas to keep.
+
+50
+00:03:28,700 --> 00:03:32,348
+With fixed revenue, capture is equivalent to an inflated cost.
+
+51
+00:03:32,566 --> 00:03:36,129
+The effect on the peak depends on which period reacts more.
+
+52
+00:03:36,366 --> 00:03:40,441
+And when adoption changes revenue, the equivalence no longer holds.
+
+53
+00:03:41,033 --> 00:03:46,473
+Something to think about: why would a limit on profit give a different rule from a limit on revenue?
+
+54
+00:03:46,700 --> 00:03:51,926
+In the next lecture, no one knows the answers in advance, and we have to learn by testing.

@@ -1,0 +1,275 @@
+1
+00:00:00,000 --> 00:00:02,773
+In the last lecture, we took the tariffs as given.
+
+2
+00:00:03,000 --> 00:00:04,962
+Today, we will see where they come from.
+
+3
+00:00:05,533 --> 00:00:06,685
+There are two steps.
+
+4
+00:00:06,933 --> 00:00:09,450
+First, how much the utility needs to receive.
+
+5
+00:00:09,700 --> 00:00:12,857
+Then, from whom, and at what time of day, it receives it.
+
+6
+00:00:14,630 --> 00:00:21,222
+The distribution grid is a natural monopoly: building two grids on the same street costs more than building one.
+
+7
+00:00:21,463 --> 00:00:26,455
+That is why ANEEL, the Brazilian regulator, sets the revenue the company may collect.
+
+8
+00:00:27,530 --> 00:00:29,215
+This revenue has two parts.
+
+9
+00:00:29,463 --> 00:00:33,687
+Parcel A is energy purchases, transmission, and sector charges.
+
+10
+00:00:33,930 --> 00:00:37,812
+The utility does not control these costs, and simply passes them on.
+
+11
+00:00:38,030 --> 00:00:44,152
+Parcel B pays for the company's own grid: operation, return on capital, and depreciation.
+
+12
+00:00:44,730 --> 00:00:50,106
+In Cosern's 2023 tariff review, Parcel A was sixty-two percent of the total.
+
+13
+00:00:50,330 --> 00:00:51,887
+Parcel B was thirty-eight.
+
+14
+00:00:52,130 --> 00:00:57,762
+The required revenue came out three point two percent above what the old tariffs would have collected.
+
+15
+00:00:57,996 --> 00:00:59,575
+That was the average increase.
+
+16
+00:01:01,360 --> 00:01:04,858
+Every few years, a tariff review recalculates all costs.
+
+17
+00:01:05,093 --> 00:01:08,549
+In the years in between, there is only an annual adjustment.
+
+18
+00:01:08,793 --> 00:01:13,742
+And the adjustment has an important detail: Parcel B is not recalculated.
+
+19
+00:01:13,960 --> 00:01:18,184
+It is whatever is left of the revenue, after Parcel A is subtracted.
+
+20
+00:01:18,760 --> 00:01:19,997
+Here is an example.
+
+21
+00:01:20,226 --> 00:01:23,597
+Revenue would be one thousand, and Parcel A, six hundred.
+
+22
+00:01:23,826 --> 00:01:25,938
+That leaves four hundred for Parcel B.
+
+23
+00:01:26,160 --> 00:01:29,658
+Now, adoption of a cheaper tariff takes ten away from revenue.
+
+24
+00:01:29,893 --> 00:01:33,456
+Parcel A does not change, and three hundred and ninety is left.
+
+25
+00:01:34,026 --> 00:01:35,754
+The loss stayed with the utility.
+
+26
+00:01:35,993 --> 00:01:39,001
+And it repeats, year after year, until the next review.
+
+27
+00:01:40,790 --> 00:01:45,739
+In the language of the thesis, the fraction of the loss that goes into tariffs is theta.
+
+28
+00:01:45,956 --> 00:01:49,882
+Between reviews, theta is zero: the company absorbs the loss.
+
+29
+00:01:50,123 --> 00:01:56,395
+At the review, costs are recalculated, and the loss from then on moves into tariffs: theta becomes one.
+
+30
+00:01:56,623 --> 00:01:58,927
+What has already been lost does not come back.
+
+31
+00:01:59,523 --> 00:02:02,318
+This reading is our own inference from the formulas.
+
+32
+00:02:02,556 --> 00:02:05,266
+The rules do not address the White tariff on this point.
+
+33
+00:02:07,060 --> 00:02:08,425
+Now, the second step.
+
+34
+00:02:08,660 --> 00:02:14,377
+The tariff adds two parts: the TUSD, for the use of the grid, and the TE, for the energy itself.
+
+35
+00:02:14,960 --> 00:02:18,074
+Inside the TUSD, each component recovers one cost.
+
+36
+00:02:18,293 --> 00:02:25,525
+The largest is Fio B, the wires of the utility itself: two hundred and sixty-two reais per megawatt-hour.
+
+37
+00:02:25,760 --> 00:02:30,218
+Then come the sector charges, the losses, and Fio A, which is transmission.
+
+38
+00:02:30,793 --> 00:02:36,425
+It is in Fio B that the difference between the Conventional and the White tariffs is concentrated.
+
+39
+00:02:36,660 --> 00:02:38,622
+That is why the project works with it.
+
+40
+00:02:40,390 --> 00:02:42,224
+How is a cost split among groups?
+
+41
+00:02:42,456 --> 00:02:46,360
+The rule starts from reference tariffs, which only set the proportions.
+
+42
+00:02:46,590 --> 00:02:50,792
+Then, a single factor multiplies all of them, until the total adds up.
+
+43
+00:02:51,390 --> 00:02:53,032
+This has a strong consequence.
+
+44
+00:02:53,256 --> 00:03:00,168
+If the cost rises by ten percent, with the same market, every tariff in that component rises by ten percent.
+
+45
+00:03:00,390 --> 00:03:02,032
+The proportions do not change.
+
+46
+00:03:02,623 --> 00:03:08,426
+So, a shortfall on the White tariff is not charged only to those who stayed on the Conventional one.
+
+47
+00:03:08,656 --> 00:03:14,118
+It enters the factor, and reaches every group that shares the cost, including those who switched.
+
+48
+00:03:15,890 --> 00:03:18,023
+On weekdays, there are three periods.
+
+49
+00:03:18,256 --> 00:03:20,432
+The peak is three consecutive hours.
+
+50
+00:03:20,656 --> 00:03:24,496
+The intermediate period is one hour before and one hour after.
+
+51
+00:03:24,723 --> 00:03:26,067
+The rest is off-peak.
+
+52
+00:03:26,656 --> 00:03:30,304
+In Fio B, the White tariff is tied to the Conventional one.
+
+53
+00:03:30,523 --> 00:03:32,742
+Off-peak, it is sixty-five percent of it.
+
+54
+00:03:32,990 --> 00:03:35,870
+The intermediate price is three times that value.
+
+55
+00:03:36,090 --> 00:03:37,711
+And the peak, five times.
+
+56
+00:03:39,490 --> 00:03:41,026
+Put the two pieces together.
+
+57
+00:03:41,256 --> 00:03:47,358
+If the Conventional Fio B rises by one real, how much does it rise for someone on the White tariff?
+
+58
+00:03:47,956 --> 00:03:54,186
+With the average profile of those who have already switched at Cosern, the answer is ninety-six and a half cents.
+
+59
+00:03:54,423 --> 00:03:58,071
+Those who switch escape only three and a half percent of the pass-through.
+
+60
+00:03:58,656 --> 00:04:02,390
+Remember the example with one hundred and twenty-five households.
+
+61
+00:04:02,623 --> 00:04:06,335
+There, those who joined escaped everything, and that fed adoption.
+
+62
+00:04:06,556 --> 00:04:09,330
+Under the current rule, this feedback is very weak.
+
+63
+00:04:11,120 --> 00:04:12,464
+Four ideas to keep.
+
+64
+00:04:12,686 --> 00:04:17,636
+The required revenue adds parcels A and B, and only B belongs to the utility.
+
+65
+00:04:17,853 --> 00:04:20,690
+The tariff is a reference times a single factor.
+
+66
+00:04:20,920 --> 00:04:23,949
+The White tariff is a multiple of the Conventional one.
+
+67
+00:04:24,186 --> 00:04:29,498
+And the loss in Fio B stays with the company until the review, and then moves into tariffs.
+
+68
+00:04:30,086 --> 00:04:36,486
+Something to think about: in which year of the cycle does adoption cost the utility more, the first or the last?
+
+69
+00:04:36,720 --> 00:04:43,248
+In the next lecture, we will measure, in reais, how much a consumer gains or loses when the price changes.

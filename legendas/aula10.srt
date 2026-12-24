@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:03,424
+Quem deve conduzir o piloto: o regulador ou a distribuidora?
+
+2
+00:00:03,666 --> 00:00:06,313
+A distribuidora tem os dados e a rede.
+
+3
+00:00:06,533 --> 00:00:08,924
+Mas ela aprende o cardápio que convém a ela.
+
+4
+00:00:09,500 --> 00:00:13,006
+Hoje vamos medir, em reais, quanto custa essa delegação.
+
+5
+00:00:14,800 --> 00:00:17,435
+Veja um exemplo hipotético, com dois cardápios.
+
+6
+00:00:17,666 --> 00:00:20,882
+O cardápio A gera cem de bem-estar e dez de lucro.
+
+7
+00:00:21,100 --> 00:00:24,768
+O B gera noventa e seis de bem-estar e treze de lucro.
+
+8
+00:00:25,366 --> 00:00:27,061
+O regulador prefere A.
+
+9
+00:00:27,300 --> 00:00:29,169
+A distribuidora prefere B.
+
+10
+00:00:29,400 --> 00:00:33,022
+Cada um, ao aprender, vai concentrar o piloto no seu preferido.
+
+11
+00:00:33,266 --> 00:00:37,144
+A sociedade perde quatro por rodada com a escolha da distribuidora.
+
+12
+00:00:38,930 --> 00:00:44,212
+O preço da delegação é a diferença entre o bem-estar acumulado com um operador e com o outro.
+
+13
+00:00:44,430 --> 00:00:47,692
+A Proposição quatro separa essa diferença em duas partes.
+
+14
+00:00:48,263 --> 00:00:52,930
+A primeira é o desalinhamento: quatro por rodada, vezes o número de rodadas.
+
+15
+00:00:53,163 --> 00:00:57,714
+A segunda é o aprendizado: o que cada um perde, ou ganha, enquanto experimenta.
+
+16
+00:00:58,296 --> 00:01:01,698
+É só contabilidade: a soma vale para qualquer algoritmo.
+
+17
+00:01:03,500 --> 00:01:06,100
+Vamos fazer a conta com sessenta rodadas.
+
+18
+00:01:06,333 --> 00:01:09,526
+O regulador usa A em quarenta e cinco, e B em quinze.
+
+19
+00:01:09,766 --> 00:01:13,412
+A distribuidora usa A em dezoito, e B em quarenta e duas.
+
+20
+00:01:14,000 --> 00:01:20,106
+O bem-estar é de cinco mil novecentos e quarenta com um, e de cinco mil oitocentos e trinta e dois com o outro.
+
+21
+00:01:20,333 --> 00:01:23,015
+O preço da delegação é cento e oito.
+
+22
+00:01:23,233 --> 00:01:26,135
+O desalinhamento sozinho daria duzentos e quarenta.
+
+23
+00:01:26,733 --> 00:01:33,060
+A diferença vem do aprendizado: ao testar A, a distribuidora faz, sem querer, o que é melhor para a sociedade.
+
+24
+00:01:34,830 --> 00:01:36,443
+Agora aumente o horizonte.
+
+25
+00:01:36,663 --> 00:01:38,996
+O desalinhamento cresce em linha reta.
+
+26
+00:01:39,230 --> 00:01:41,644
+O aprendizado cresce como um logaritmo.
+
+27
+00:01:42,230 --> 00:01:46,351
+Em sessenta rodadas, o aprendizado corta mais da metade do termo linear.
+
+28
+00:01:46,596 --> 00:01:48,802
+Em três mil, menos de um décimo.
+
+29
+00:01:49,030 --> 00:01:53,871
+A lição é dura: um operador que aprende perfeitamente a coisa errada custa para sempre.
+
+30
+00:01:55,660 --> 00:01:58,318
+Existe um protocolo simples: o rodízio.
+
+31
+00:01:58,560 --> 00:02:02,112
+Metade das rodadas para cada cardápio, sem escolha de ninguém.
+
+32
+00:02:02,360 --> 00:02:05,274
+Durante o piloto, o preço da delegação é zero.
+
+33
+00:02:05,860 --> 00:02:07,520
+Mas ele não resolve o fim.
+
+34
+00:02:07,760 --> 00:02:12,032
+Com os mesmos dados, a distribuidora recomenda B, e o regulador, A.
+
+35
+00:02:12,260 --> 00:02:15,650
+O rodízio alinha as aplicações, e não as recomendações.
+
+36
+00:02:17,430 --> 00:02:19,473
+E se o regulador for capturado?
+
+37
+00:02:19,696 --> 00:02:23,748
+Com peso extra no lucro acima de quatro terços, ele também prefere B.
+
+38
+00:02:23,996 --> 00:02:26,817
+Aí o termo linear do preço da delegação some.
+
+39
+00:02:27,396 --> 00:02:29,138
+Isso não é boa notícia.
+
+40
+00:02:29,363 --> 00:02:33,206
+Delegar não custa nada porque o regulador faria a mesma escolha ruim.
+
+41
+00:02:33,430 --> 00:02:36,460
+A perda contra o ideal continua em quatro por rodada.
+
+42
+00:02:38,230 --> 00:02:42,386
+A Proposição quatro é um ponto de referência, e não uma contribuição teórica.
+
+43
+00:02:42,630 --> 00:02:46,705
+A identidade é soma e subtração, e o logaritmo vem da aula nove.
+
+44
+00:02:47,296 --> 00:02:50,001
+Ela supõe médias que não dependem do passado.
+
+45
+00:02:50,230 --> 00:02:55,721
+E o resultado em pilotos curtos depende do algoritmo e da escala usada para medir a recompensa.
+
+46
+00:02:55,963 --> 00:02:58,772
+Os quatro reais do exemplo são inventados.
+
+47
+00:03:00,560 --> 00:03:02,115
+Ficam três ideias.
+
+48
+00:03:02,360 --> 00:03:05,842
+O preço da delegação é desalinhamento mais aprendizado.
+
+49
+00:03:06,060 --> 00:03:08,289
+O primeiro não some com mais dados.
+
+50
+00:03:08,526 --> 00:03:11,080
+E um preço zero pode ser sinal de captura.
+
+51
+00:03:11,660 --> 00:03:15,665
+Para pensar: se o rodízio zera o preço durante o piloto, o que ele custa?
+
+52
+00:03:15,893 --> 00:03:20,606
+Na próxima aula, o regulador tenta alinhar a distribuidora só com a regra de repasse.

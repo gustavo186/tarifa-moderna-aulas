@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:01,671
+Chegamos à última aula.
+
+2
+00:00:01,900 --> 00:00:06,102
+O objetivo agora é contar a tese, e saber onde cada afirmação termina.
+
+3
+00:00:06,700 --> 00:00:08,104
+Vamos juntar tudo.
+
+4
+00:00:08,333 --> 00:00:10,411
+Primeiro, a tese em um minuto.
+
+5
+00:00:10,633 --> 00:00:13,454
+Depois, o que está provado e o que não está.
+
+6
+00:00:13,700 --> 00:00:15,824
+Por fim, como responder à banca.
+
+7
+00:00:17,600 --> 00:00:23,103
+Tarifas que variam com a hora podem reduzir o custo da rede, mas a adesão é voluntária e baixa.
+
+8
+00:00:23,333 --> 00:00:28,581
+Quando alguém adere, a distribuidora perde receita, e uma regra decide quem cobre a perda.
+
+9
+00:00:29,166 --> 00:00:37,305
+Essa regra faz duas coisas ao mesmo tempo: decide se a distribuidora quer oferecer a tarifa, e decide quantos equilíbrios de adesão existem.
+
+10
+00:00:37,533 --> 00:00:40,726
+Há casos em que nenhum valor da regra serve às duas.
+
+11
+00:00:41,300 --> 00:00:46,013
+E, se a adesão tem memória, um piloto curto pode mudar o resultado de longo prazo.
+
+12
+00:00:46,233 --> 00:00:49,774
+Falta resolver o caso em que se aprende enquanto a adesão se move.
+
+13
+00:00:50,000 --> 00:00:51,927
+Essa é a pesquisa proposta.
+
+14
+00:00:53,700 --> 00:00:57,519
+Dois resultados são próprios, demonstrados em um modelo pequeno.
+
+15
+00:00:57,766 --> 00:01:03,118
+A Proposição seis: há casos em que nenhum repasse alinha a empresa e garante um destino único.
+
+16
+00:01:03,366 --> 00:01:07,047
+A Proposição sete: um piloto curto pode trocar o equilíbrio.
+
+17
+00:01:07,633 --> 00:01:11,801
+As proposições um e quatro são pontos de referência, e não novidade.
+
+18
+00:01:12,033 --> 00:01:15,435
+Próprio, aqui, quer dizer sem fonte conhecida por nós.
+
+19
+00:01:15,666 --> 00:01:18,778
+A busca sistemática de literatura ainda está por fazer.
+
+20
+00:01:20,570 --> 00:01:23,333
+O trabalho conversa com quatro literaturas.
+
+21
+00:01:23,570 --> 00:01:26,960
+A da realimentação tarifária, com a chamada espiral da morte.
+
+22
+00:01:27,203 --> 00:01:30,256
+A das tarifas opcionais, com o peso da opção padrão.
+
+23
+00:01:30,503 --> 00:01:34,740
+A da experimentação delegada, com contratos para quem testa em nome de outro.
+
+24
+00:01:34,970 --> 00:01:37,141
+E a do aprendizado e da informação.
+
+25
+00:01:37,736 --> 00:01:42,102
+A diferença, em uma frase: aqui, o que se testa muda o estado do mundo.
+
+26
+00:01:43,870 --> 00:01:46,226
+Os limites, em ordem de gravidade.
+
+27
+00:01:46,470 --> 00:01:50,823
+O resultado central, aprender enquanto a adesão se move, não está provado.
+
+28
+00:01:51,070 --> 00:01:53,926
+Quatro parâmetros importantes não foram medidos.
+
+29
+00:01:54,170 --> 00:01:57,165
+No modelo das proposições, todos consomem igual.
+
+30
+00:01:57,403 --> 00:02:00,387
+E o bem-estar depende de um modelo: ninguém o observa.
+
+31
+00:02:00,970 --> 00:02:03,942
+Dizer isso antes que perguntem é parte da defesa.
+
+32
+00:02:05,740 --> 00:02:07,992
+Para responder, quatro passos.
+
+33
+00:02:08,240 --> 00:02:10,712
+Repita a pergunta com as suas palavras.
+
+34
+00:02:10,940 --> 00:02:12,518
+Responda em uma frase.
+
+35
+00:02:12,740 --> 00:02:15,863
+Dê o motivo: uma hipótese, um número ou um exemplo.
+
+36
+00:02:16,106 --> 00:02:17,824
+Diga o limite, e pare.
+
+37
+00:02:19,610 --> 00:02:23,650
+Veja a mesma pergunta, com duas respostas: isso acontece no Brasil?
+
+38
+00:02:24,243 --> 00:02:28,887
+A fraca: nosso modelo é geral, e pode ser adaptado à realidade brasileira.
+
+39
+00:02:29,110 --> 00:02:32,198
+A boa: na regra atual, provavelmente não.
+
+40
+00:02:32,443 --> 00:02:36,889
+Quem adere evita só três e meio por cento do repasse de Fio B, na Cosern.
+
+41
+00:02:37,110 --> 00:02:40,627
+O risco aparece em um piloto que solte a tarifa nova da antiga.
+
+42
+00:02:41,210 --> 00:02:44,716
+E não sei também é resposta, se vier com o que falta para saber.
+
+43
+00:02:46,510 --> 00:02:48,239
+E se a banca achar um erro?
+
+44
+00:02:48,476 --> 00:02:50,276
+Não defenda por reflexo.
+
+45
+00:02:50,510 --> 00:02:52,414
+Refaça o passo em voz alta.
+
+46
+00:02:52,643 --> 00:02:55,859
+Se o erro é real, diga que é, e diga o que sobrevive.
+
+47
+00:02:56,443 --> 00:03:01,273
+Foi assim aqui: um parecer achou erros reais na Proposição seis e em um corolário.
+
+48
+00:03:01,510 --> 00:03:03,530
+A versão corrigida é mais forte.
+
+49
+00:03:05,310 --> 00:03:07,527
+Ficam três ideias do curso inteiro.
+
+50
+00:03:07,776 --> 00:03:10,609
+Quem paga a diferença é parte do desenho da tarifa.
+
+51
+00:03:10,843 --> 00:03:13,130
+Um teste pode mudar aquilo que mede.
+
+52
+00:03:13,376 --> 00:03:16,348
+E uma boa defesa sabe onde cada afirmação termina.
+
+53
+00:03:16,943 --> 00:03:21,645
+Para terminar, grave a sua versão de um minuto, e corte tudo o que precisar de símbolo.
+
+54
+00:03:21,876 --> 00:03:23,850
+Obrigado por acompanhar até aqui.

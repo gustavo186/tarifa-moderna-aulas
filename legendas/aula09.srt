@@ -1,0 +1,203 @@
+1
+00:00:00,000 --> 00:00:03,320
+Um piloto testa tarifas sem saber qual é a melhor.
+
+2
+00:00:03,566 --> 00:00:06,829
+Como aprender rápido, sem gastar tempo demais com as ruins?
+
+3
+00:00:07,400 --> 00:00:09,396
+Primeiro, a medida da perda.
+
+4
+00:00:09,633 --> 00:00:12,442
+Depois, uma regra que explora na dose certa.
+
+5
+00:00:12,666 --> 00:00:15,871
+E, por fim, as hipóteses que o caso da tarifa quebra.
+
+6
+00:00:17,670 --> 00:00:19,875
+Esse problema tem nome: bandit.
+
+7
+00:00:20,103 --> 00:00:22,587
+Imagine uma máquina com várias alavancas.
+
+8
+00:00:22,836 --> 00:00:25,541
+Cada uma paga um valor médio que ninguém conhece.
+
+9
+00:00:25,770 --> 00:00:29,729
+A cada rodada, você escolhe uma, vê o resultado e decide a próxima.
+
+10
+00:00:30,403 --> 00:00:33,445
+No piloto, cada alavanca é um cardápio de tarifas.
+
+11
+00:00:35,240 --> 00:00:37,585
+A perda por não saber se chama regret.
+
+12
+00:00:37,806 --> 00:00:41,579
+É a diferença entre o que a melhor alavanca renderia e o que você obteve.
+
+13
+00:00:42,173 --> 00:00:48,280
+A conta é simples: para cada alavanca ruim, a distância até a melhor vezes o número de vezes que você a usou.
+
+14
+00:00:48,506 --> 00:00:52,860
+Então, para controlar a perda, basta contar os usos das alavancas ruins.
+
+15
+00:00:53,440 --> 00:00:57,410
+Se a perda cresce em linha reta, o custo por rodada nunca some.
+
+16
+00:00:57,640 --> 00:01:01,157
+Se cresce como um logaritmo, a perda por rodada tende a zero.
+
+17
+00:01:02,940 --> 00:01:06,121
+Para aprender, é preciso saber quanto uma média pode errar.
+
+18
+00:01:06,340 --> 00:01:12,237
+A desigualdade de Hoeffding responde: a chance de um erro grande cai exponencialmente com o número de observações.
+
+19
+00:01:12,806 --> 00:01:19,018
+Para errar menos de um décimo, com noventa e cinco por cento de confiança, bastam cento e cinquenta observações.
+
+20
+00:01:19,240 --> 00:01:22,409
+Para um erro dez vezes menor, são cem vezes mais.
+
+21
+00:01:22,640 --> 00:01:24,776
+Diferenças pequenas custam caro.
+
+22
+00:01:26,570 --> 00:01:28,996
+A regra UCB1 usa essa conta.
+
+23
+00:01:29,236 --> 00:01:33,416
+Para cada alavanca, ela soma a média observada e um bônus de incerteza.
+
+24
+00:01:33,636 --> 00:01:38,002
+O bônus é grande quando a alavanca foi pouco testada, e encolhe a cada uso.
+
+25
+00:01:38,570 --> 00:01:40,485
+A regra escolhe a maior soma.
+
+26
+00:01:41,070 --> 00:01:45,957
+Você usa uma alavanca por dois motivos: porque ela parece boa, ou porque ainda não sabe.
+
+27
+00:01:46,203 --> 00:01:49,605
+Nos dois casos, ganha algo: recompensa ou informação.
+
+28
+00:01:51,400 --> 00:01:57,820
+Com isso, prova-se que cada alavanca ruim é usada, no máximo, um número de vezes que cresce como o logaritmo do tempo.
+
+29
+00:01:58,066 --> 00:02:04,185
+A prova usa três eventos: a melhor foi subestimada, a ruim foi superestimada, ou o bônus ainda é grande.
+
+30
+00:02:04,433 --> 00:02:07,010
+Os dois primeiros são raros, por Hoeffding.
+
+31
+00:02:07,233 --> 00:02:10,251
+O terceiro acaba depois de testes suficientes.
+
+32
+00:02:10,833 --> 00:02:15,384
+Alavancas parecidas exigem mais testes, mas cada erro com elas custa pouco.
+
+33
+00:02:17,170 --> 00:02:19,677
+Compare três regras em uma simulação.
+
+34
+00:02:19,903 --> 00:02:23,386
+A gulosa testa ao acaso em uma fração fixa das rodadas.
+
+35
+00:02:23,603 --> 00:02:27,272
+Ela nunca para de explorar, e a sua perda cresce em linha reta.
+
+36
+00:02:27,503 --> 00:02:30,626
+A regra de Thompson sorteia conforme a própria dúvida.
+
+37
+00:02:31,203 --> 00:02:34,338
+Em três mil rodadas, a gulosa ainda está na frente.
+
+38
+00:02:34,570 --> 00:02:36,845
+A melhor regra depende do horizonte.
+
+39
+00:02:37,070 --> 00:02:40,529
+No longo prazo, a linha reta perde para qualquer logaritmo.
+
+40
+00:02:41,103 --> 00:02:49,880
+E a garantia teórica é folgada: em mil rodadas, ela promete perda de até quinhentos e cinquenta e três, e a observada foi de vinte e cinco.
+
+41
+00:02:51,670 --> 00:02:54,990
+O teorema supõe médias que não mudam com o que você fez antes.
+
+42
+00:02:55,236 --> 00:02:57,523
+Com adesão que tem memória, elas mudam.
+
+43
+00:02:57,770 --> 00:03:00,591
+A estação do ano também altera as médias.
+
+44
+00:03:01,170 --> 00:03:04,409
+E há um ponto mais sutil: o algoritmo aprende o que lhe pagam.
+
+45
+00:03:04,636 --> 00:03:10,023
+Se a recompensa é o lucro, ele aprende o cardápio mais lucrativo, e não o melhor para a sociedade.
+
+46
+00:03:11,800 --> 00:03:13,344
+Ficam três ideias.
+
+47
+00:03:13,566 --> 00:03:16,213
+O regret conta os usos das opções ruins.
+
+48
+00:03:16,433 --> 00:03:20,833
+O bônus de incerteza transforma dúvida em exploração, com perda logarítmica.
+
+49
+00:03:21,066 --> 00:03:23,725
+E o regret é medido no objetivo de quem opera.
+
+50
+00:03:24,300 --> 00:03:28,735
+Para pensar: um operador com regret quase zero pode ser ruim para a sociedade?
+
+51
+00:03:28,966 --> 00:03:32,310
+Essa é a pergunta da próxima aula: o preço de delegar.

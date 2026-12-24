@@ -1,0 +1,143 @@
+1
+00:00:00,800 --> 00:00:01,930
+Late afternoon.
+
+2
+00:00:02,500 --> 00:00:05,721
+On a street like so many others, a family is coming home.
+
+3
+00:00:09,599 --> 00:00:11,327
+The children are still playing ball.
+
+4
+00:00:12,199 --> 00:00:13,885
+The neighbors chat on the sidewalk.
+
+5
+00:00:16,600 --> 00:00:18,583
+At home, a small choice is waiting.
+
+6
+00:00:20,899 --> 00:00:24,846
+Stay on the usual tariff, or switch to one that charges by the hour.
+
+7
+00:00:28,000 --> 00:00:31,114
+When night falls, the houses light up almost all at once.
+
+8
+00:00:36,399 --> 00:00:38,746
+That is when the grid is usually busiest.
+
+9
+00:00:39,500 --> 00:00:41,931
+And serving everyone at that hour costs more.
+
+10
+00:00:44,600 --> 00:00:46,797
+The new tariff shows that cost in the price.
+
+11
+00:00:47,899 --> 00:00:51,078
+Those who can use less energy at that hour may pay less.
+
+12
+00:00:54,000 --> 00:00:57,093
+Then one house switches tariffs, and its bill goes down.
+
+13
+00:01:00,600 --> 00:01:04,567
+But the poles and the wires are still there, and someone has to pay for them.
+
+14
+00:01:07,000 --> 00:01:12,183
+If the bill fell by more than the cost did, part of the difference may come back on the neighbors' bills.
+
+15
+00:01:14,599 --> 00:01:16,519
+And each neighbor does the math again.
+
+16
+00:01:20,799 --> 00:01:24,149
+Now, two twin streets: the same houses, the same tariff.
+
+17
+00:01:25,299 --> 00:01:29,843
+Only two houses differ: on one street they have switched, on the other not yet.
+
+18
+00:01:30,599 --> 00:01:33,202
+When someone switches, the neighbors' bills change.
+
+19
+00:01:33,700 --> 00:01:35,342
+And each one decides again.
+
+20
+00:01:36,400 --> 00:01:38,362
+One street stops at a few houses.
+
+21
+00:01:39,000 --> 00:01:40,685
+The other switches entirely.
+
+22
+00:01:43,599 --> 00:01:46,415
+Under the same rule, the start can decide the end.
+
+23
+00:01:50,799 --> 00:01:52,591
+But no one sees this in advance.
+
+24
+00:01:53,099 --> 00:01:55,361
+Before trying, the street is only fog.
+
+25
+00:01:57,799 --> 00:02:00,253
+Testing a tariff is like lighting a lantern.
+
+26
+00:02:00,799 --> 00:02:03,935
+It shows one stretch of the street, and the rest stays hidden.
+
+27
+00:02:08,199 --> 00:02:11,229
+And while the trial runs, the street is already changing.
+
+28
+00:02:15,800 --> 00:02:18,850
+And whoever holds the lantern also chooses where to go.
+
+29
+00:02:20,000 --> 00:02:22,581
+The utility knows the grid and has the data.
+
+30
+00:02:23,500 --> 00:02:25,867
+But it may look for the tariff that suits itself.
+
+31
+00:02:27,199 --> 00:02:29,823
+The regulator looks for the one that suits society.
+
+32
+00:02:30,199 --> 00:02:31,415
+But it may see less.
+
+33
+00:02:37,599 --> 00:02:39,903
+Two lanterns can lead down different paths.
+
+34
+00:02:43,800 --> 00:02:45,101
+Who should run the trial?
+
+35
+00:02:45,900 --> 00:02:47,030
+And under what rule?
+
+36
+00:02:48,400 --> 00:02:52,751
+That is the question we will build together, from scratch, in sixteen lectures.

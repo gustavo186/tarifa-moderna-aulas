@@ -1,0 +1,231 @@
+1
+00:00:00,000 --> 00:00:03,239
+Quando alguém adere e paga menos, falta receita.
+
+2
+00:00:03,466 --> 00:00:06,218
+Hoje vamos escrever a regra que cobre essa falta.
+
+3
+00:00:06,800 --> 00:00:09,354
+Primeiro, a conta com consumo fixo.
+
+4
+00:00:09,600 --> 00:00:12,432
+Depois, o que acontece com um teto de preço.
+
+5
+00:00:12,666 --> 00:00:15,511
+E, no fim, o que muda quando o consumo reage.
+
+6
+00:00:17,300 --> 00:00:20,910
+O déficit é a receita requerida menos a receita que entrou.
+
+7
+00:00:21,133 --> 00:00:24,836
+A regra diz que as tarifas repõem uma fração teta desse déficit.
+
+8
+00:00:25,066 --> 00:00:27,226
+O resto fica com a distribuidora.
+
+9
+00:00:27,800 --> 00:00:30,284
+A incógnita é o novo preço da Convencional.
+
+10
+00:00:30,533 --> 00:00:34,097
+Ele precisa subir até arrecadar exatamente o que a regra manda.
+
+11
+00:00:35,870 --> 00:00:38,551
+Para fazer a conta, conte quem paga o acréscimo.
+
+12
+00:00:38,770 --> 00:00:41,916
+Os cativos, que não podem aderir, pagam por inteiro.
+
+13
+00:00:42,136 --> 00:00:44,365
+Quem podia aderir e não aderiu também.
+
+14
+00:00:44,936 --> 00:00:46,097
+E quem aderiu?
+
+15
+00:00:46,436 --> 00:00:47,481
+Depende.
+
+16
+00:00:47,703 --> 00:00:52,033
+Na aula dois, vimos que a tarifa alternativa pode estar amarrada à Convencional.
+
+17
+00:00:52,270 --> 00:00:55,137
+Então quem adere evita só uma fração do acréscimo.
+
+18
+00:00:55,370 --> 00:00:57,448
+Chamamos essa fração de escape.
+
+19
+00:00:58,036 --> 00:01:00,567
+Com escape igual a um, ele evita tudo.
+
+20
+00:01:00,803 --> 00:01:03,206
+Com escape zero, paga como todo mundo.
+
+21
+00:01:05,000 --> 00:01:08,134
+Juntando as peças, o acréscimo é uma fração.
+
+22
+00:01:08,366 --> 00:01:10,619
+Em cima, o déficit repassado.
+
+23
+00:01:10,866 --> 00:01:12,863
+Embaixo, a base que paga.
+
+24
+00:01:13,433 --> 00:01:17,299
+Quando a adesão cresce, o numerador sobe e o denominador encolhe.
+
+25
+00:01:17,533 --> 00:01:21,979
+Por isso, a curva é convexa: cada aderente a mais pesa mais do que o anterior.
+
+26
+00:01:22,200 --> 00:01:26,484
+É essa curvatura que vai permitir, na próxima aula, mais de um equilíbrio.
+
+27
+00:01:28,270 --> 00:01:32,182
+Volte às cento e vinte e cinco famílias, com vinte por cento de adesão.
+
+28
+00:01:32,403 --> 00:01:40,495
+Se quem adere escapa de tudo, o acréscimo é de setenta e seis centavos, e aderir passa a valer setenta e seis centavos a mais.
+
+29
+00:01:41,070 --> 00:01:44,912
+Agora use o escape da regra vigente, de três e meio por cento.
+
+30
+00:01:45,136 --> 00:01:48,817
+O acréscimo é parecido: sessenta e quatro centavos.
+
+31
+00:01:49,036 --> 00:01:52,194
+Mas o ganho extra de aderir é de só dois centavos.
+
+32
+00:01:52,436 --> 00:01:54,619
+A realimentação praticamente some.
+
+33
+00:01:56,400 --> 00:01:58,687
+A regra nem sempre tem solução.
+
+34
+00:01:58,933 --> 00:02:02,578
+Imagine que não há cativos, que o escape é total e que todos aderiram.
+
+35
+00:02:02,800 --> 00:02:04,669
+Não sobrou ninguém para pagar.
+
+36
+00:02:04,900 --> 00:02:06,374
+Nenhum preço resolve.
+
+37
+00:02:07,833 --> 00:02:10,747
+Com um teto de preço, o problema aparece antes.
+
+38
+00:02:10,966 --> 00:02:18,385
+Nas cento e vinte e cinco famílias, com um teto de dois reais para o acréscimo, a regra só fecha até quarenta e dois por cento de adesão.
+
+39
+00:02:18,633 --> 00:02:23,857
+Acima disso, uma parte do déficit fica sem dono, e alguém precisa decidir quem a absorve.
+
+40
+00:02:25,630 --> 00:02:27,824
+Até aqui, o consumo era fixo.
+
+41
+00:02:28,063 --> 00:02:31,174
+Se ele reage ao preço, a receita vira uma curva.
+
+42
+00:02:31,396 --> 00:02:36,714
+Com um tipo de consumidor pouco sensível e outro muito sensível, ela desce e depois sobe.
+
+43
+00:02:37,296 --> 00:02:40,791
+Uma mesma receita pode vir de dois preços diferentes.
+
+44
+00:02:41,030 --> 00:02:45,499
+E há receitas impossíveis: abaixo do mínimo da curva, nenhum preço serve.
+
+45
+00:02:45,730 --> 00:02:51,639
+Repare também que, no preço de partida, subir a tarifa reduz a receita, porque o consumidor sensível foge.
+
+46
+00:02:52,230 --> 00:02:56,026
+Para energia, a literatura sugere elasticidades abaixo de um.
+
+47
+00:02:56,263 --> 00:02:59,409
+Nesse caso, a curva só sobe, e o preço é único.
+
+48
+00:03:01,200 --> 00:03:02,755
+Um cuidado importante.
+
+49
+00:03:03,000 --> 00:03:06,726
+Tudo isso descreve quando uma regra de preço deixa de ter solução.
+
+50
+00:03:06,966 --> 00:03:08,801
+Não prova que a empresa quebra.
+
+51
+00:03:09,400 --> 00:03:15,518
+Para isso, faltariam os custos, as outras receitas, uma medida de solvência e a reação do regulador.
+
+52
+00:03:15,766 --> 00:03:18,773
+Por isso, o projeto não fala em espiral da morte.
+
+53
+00:03:20,570 --> 00:03:22,160
+Ficam três ideias.
+
+54
+00:03:22,403 --> 00:03:26,199
+O acréscimo é o déficit repassado dividido pela base que paga.
+
+55
+00:03:26,436 --> 00:03:28,236
+Ele é convexo na adesão.
+
+56
+00:03:28,470 --> 00:03:32,115
+E, com teto ou sem base, a regra pode não ter solução.
+
+57
+00:03:32,703 --> 00:03:37,765
+Para pensar: se um teto protege quem ficou na Convencional, quem paga por essa proteção?
+
+58
+00:03:38,003 --> 00:03:43,390
+Na próxima aula, juntamos a decisão das famílias com esta regra, e procuramos os equilíbrios.

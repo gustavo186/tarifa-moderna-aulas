@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:01,648
+De onde saiu esse número?
+
+2
+00:00:01,866 --> 00:00:04,676
+Toda tese deveria responder com o nome de um arquivo.
+
+3
+00:00:05,266 --> 00:00:07,391
+Neste projeto, essa é a regra.
+
+4
+00:00:07,633 --> 00:00:10,233
+Primeiro, o caminho do dado até o texto.
+
+5
+00:00:10,466 --> 00:00:12,521
+Depois, que teste pega que erro.
+
+6
+00:00:12,766 --> 00:00:15,100
+Por fim, três defeitos reais.
+
+7
+00:00:16,900 --> 00:00:18,850
+O caminho tem três passos.
+
+8
+00:00:19,100 --> 00:00:21,038
+O dado bruto entra em um programa.
+
+9
+00:00:21,266 --> 00:00:24,134
+O programa calcula, e grava o número em um arquivo.
+
+10
+00:00:24,366 --> 00:00:27,501
+O texto lê esse arquivo: ninguém digita resultado à mão.
+
+11
+00:00:28,100 --> 00:00:30,050
+Um teste recalcula e compara.
+
+12
+00:00:30,300 --> 00:00:34,189
+Se o modelo muda e alguém esquece de atualizar, o teste falha.
+
+13
+00:00:35,970 --> 00:00:37,409
+Que teste pega que erro?
+
+14
+00:00:37,636 --> 00:00:40,666
+Uma identidade confere se as partes somam o todo.
+
+15
+00:00:40,903 --> 00:00:44,490
+Duas rotas calculam o mesmo resultado por caminhos diferentes.
+
+16
+00:00:44,736 --> 00:00:47,557
+Um contraexemplo impede a volta de um erro conhecido.
+
+17
+00:00:47,803 --> 00:00:51,576
+A fronteira confere os casos extremos, onde as provas mais falham.
+
+18
+00:00:52,170 --> 00:00:54,642
+E um teste que nunca falhou não prova nada.
+
+19
+00:00:54,870 --> 00:00:58,004
+Estrague o código de propósito, e veja o teste falhar.
+
+20
+00:00:59,800 --> 00:01:02,238
+Primeiro defeito: a raiz tangente.
+
+21
+00:01:02,466 --> 00:01:06,599
+O programa procurava onde a receita cruza o alvo, pela troca de sinal.
+
+22
+00:01:07,166 --> 00:01:09,651
+Mas às vezes a curva só encosta no alvo.
+
+23
+00:01:09,900 --> 00:01:13,452
+Não há troca de sinal, e o programa dizia que não havia solução.
+
+24
+00:01:13,700 --> 00:01:17,821
+A correção foi achar o mínimo da curva, e procurar uma raiz de cada lado.
+
+25
+00:01:18,066 --> 00:01:21,096
+A lição: um algoritmo tem hipóteses, como um teorema.
+
+26
+00:01:22,870 --> 00:01:27,432
+Segundo defeito: um resultado guardado não era refeito quando um parâmetro mudava.
+
+27
+00:01:27,670 --> 00:01:30,084
+O número saía plausível, e errado.
+
+28
+00:01:30,303 --> 00:01:33,577
+Velocidade que ninguém mediu como necessária é risco sem ganho.
+
+29
+00:01:34,170 --> 00:01:38,291
+Terceiro: um teste pulava os pontos difíceis, por tolerância numérica.
+
+30
+00:01:38,536 --> 00:01:41,404
+Era justamente ali que um enunciado estava errado.
+
+31
+00:01:41,636 --> 00:01:44,550
+O ponto que o teste evita é o primeiro que a banca olha.
+
+32
+00:01:46,340 --> 00:01:49,486
+O computador guarda cerca de dezesseis algarismos.
+
+33
+00:01:49,706 --> 00:01:56,730
+Ao calcular uma derivada com um passo muito pequeno, subtraímos números quase iguais, e os algarismos que importam somem.
+
+34
+00:01:57,306 --> 00:01:59,651
+Veja o erro conforme o passo diminui.
+
+35
+00:01:59,873 --> 00:02:01,487
+Primeiro, ele cai.
+
+36
+00:02:01,973 --> 00:02:05,827
+Perto de um centésimo de milésimo, ele para de cair, e volta a subir.
+
+37
+00:02:06,073 --> 00:02:07,849
+Passo menor não é conta melhor.
+
+38
+00:02:09,640 --> 00:02:13,006
+Uma média simulada sem erro-padrão não é um resultado.
+
+39
+00:02:13,240 --> 00:02:17,048
+E, para ganhar um algarismo, são precisas cem vezes mais réplicas.
+
+40
+00:02:17,640 --> 00:02:22,063
+Há um truque honesto: usar os mesmos sorteios nos dois lados da comparação.
+
+41
+00:02:22,306 --> 00:02:26,079
+Se um mês quente eleva os dois resultados, a diferença não o enxerga.
+
+42
+00:02:26,306 --> 00:02:31,357
+No exemplo, a variância cai de vinte e seis para dois: treze vezes menos réplicas.
+
+43
+00:02:33,140 --> 00:02:35,020
+Três coisas que não se fazem.
+
+44
+00:02:35,240 --> 00:02:37,770
+Aumentar a tolerância até o teste passar.
+
+45
+00:02:38,006 --> 00:02:41,385
+Escolher um parâmetro depois de ver o resultado, e não dizer.
+
+46
+00:02:41,606 --> 00:02:43,917
+Trocar a semente até o resultado agradar.
+
+47
+00:02:44,506 --> 00:02:49,928
+Na aula dez, a faixa do exemplo foi escolhida depois de ver os números, e isso está escrito no texto.
+
+48
+00:02:50,173 --> 00:02:52,634
+Dizer custa pouco, e protege muito.
+
+49
+00:02:54,410 --> 00:02:55,988
+Ficam três ideias.
+
+50
+00:02:56,210 --> 00:02:58,334
+Todo número tem um arquivo de origem.
+
+51
+00:02:58,576 --> 00:03:00,236
+Teste bom olha a fronteira.
+
+52
+00:03:00,476 --> 00:03:03,007
+E toda média simulada vem com o seu erro.
+
+53
+00:03:03,576 --> 00:03:07,048
+Para pensar: que teste pegaria o erro que mais assusta você?
+
+54
+00:03:07,276 --> 00:03:10,074
+Na última aula, a síntese e a defesa.

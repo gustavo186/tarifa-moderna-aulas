@@ -1,0 +1,231 @@
+1
+00:00:00,000 --> 00:00:03,200
+When someone switches and pays less, revenue goes missing.
+
+2
+00:00:03,433 --> 00:00:06,420
+Today, we will write down the rule that covers this gap.
+
+3
+00:00:07,000 --> 00:00:09,645
+First, the calculation with fixed consumption.
+
+4
+00:00:09,866 --> 00:00:11,850
+Then, what happens with a price cap.
+
+5
+00:00:12,100 --> 00:00:15,385
+And at the end, what changes when consumption reacts.
+
+6
+00:00:17,170 --> 00:00:21,330
+The shortfall is the required revenue minus the revenue that came in.
+
+7
+00:00:21,570 --> 00:00:25,196
+The rule says that tariffs make up a fraction theta of this shortfall.
+
+8
+00:00:25,436 --> 00:00:27,207
+The rest stays with the utility.
+
+9
+00:00:27,803 --> 00:00:31,046
+The unknown is the new price of the Conventional tariff.
+
+10
+00:00:31,270 --> 00:00:34,982
+It has to rise until it collects exactly what the rule demands.
+
+11
+00:00:36,770 --> 00:00:39,756
+To do the calculation, count who pays the increase.
+
+12
+00:00:40,003 --> 00:00:43,054
+The captive consumers, who cannot switch, pay it in full.
+
+13
+00:00:43,303 --> 00:00:45,564
+So do those who could have switched and did not.
+
+14
+00:00:46,136 --> 00:00:47,416
+And those who switched?
+
+15
+00:00:47,636 --> 00:00:48,618
+It depends.
+
+16
+00:00:48,836 --> 00:00:53,807
+In lecture two, we saw that the alternative tariff may be tied to the Conventional one.
+
+17
+00:00:54,036 --> 00:00:57,450
+So those who switch avoid only a fraction of the increase.
+
+18
+00:00:57,670 --> 00:00:59,419
+We call this fraction the escape.
+
+19
+00:01:00,003 --> 00:01:02,883
+With an escape equal to one, they avoid everything.
+
+20
+00:01:03,103 --> 00:01:05,962
+With an escape of zero, they pay like everyone else.
+
+21
+00:01:07,740 --> 00:01:10,812
+Putting the pieces together, the increase is a fraction.
+
+22
+00:01:11,040 --> 00:01:12,917
+On top, the shortfall passed through.
+
+23
+00:01:13,140 --> 00:01:15,102
+At the bottom, the base that pays.
+
+24
+00:01:15,673 --> 00:01:19,620
+When adoption grows, the numerator rises and the denominator shrinks.
+
+25
+00:01:19,840 --> 00:01:24,874
+That is why the curve is convex: each additional switcher weighs more than the previous one.
+
+26
+00:01:25,106 --> 00:01:29,992
+It is this curvature that will allow, in the next lecture, more than one equilibrium.
+
+27
+00:01:31,770 --> 00:01:36,356
+Go back to the one hundred and twenty-five households, with twenty percent adoption.
+
+28
+00:01:36,603 --> 00:01:44,262
+If those who join escape everything, the increase is seventy-six cents, and joining becomes worth seventy-six cents more.
+
+29
+00:01:44,836 --> 00:01:48,612
+Now use the escape under the current rule, three and a half percent.
+
+30
+00:01:48,836 --> 00:01:51,482
+The increase is similar: sixty-four cents.
+
+31
+00:01:51,703 --> 00:01:54,711
+But the extra gain from joining is only two cents.
+
+32
+00:01:54,936 --> 00:01:56,963
+The feedback practically disappears.
+
+33
+00:01:58,740 --> 00:02:01,001
+The rule does not always have a solution.
+
+34
+00:02:01,240 --> 00:02:06,317
+Imagine there are no captive consumers, the escape is total, and everyone has switched.
+
+35
+00:02:06,540 --> 00:02:08,033
+No one is left to pay.
+
+36
+00:02:08,640 --> 00:02:09,941
+No price solves it.
+
+37
+00:02:11,573 --> 00:02:14,240
+With a price cap, the problem shows up earlier.
+
+38
+00:02:14,473 --> 00:02:22,665
+For the one hundred and twenty-five households, with the increase capped at two reais, the rule only works up to forty-two percent adoption.
+
+39
+00:02:22,906 --> 00:02:28,368
+Above that, part of the shortfall belongs to no one, and somebody has to decide who absorbs it.
+
+40
+00:02:30,140 --> 00:02:32,081
+So far, consumption was fixed.
+
+41
+00:02:32,306 --> 00:02:35,272
+If it reacts to the price, revenue becomes a curve.
+
+42
+00:02:35,506 --> 00:02:42,226
+With one type of consumer who is not very sensitive and another who is very sensitive, it goes down and then up.
+
+43
+00:02:42,806 --> 00:02:45,729
+The same revenue can come from two different prices.
+
+44
+00:02:45,973 --> 00:02:50,581
+And some revenues are impossible: below the minimum of the curve, no price works.
+
+45
+00:02:50,806 --> 00:02:58,038
+Notice also that, at the starting price, raising the tariff lowers revenue, because the sensitive consumer runs away.
+
+46
+00:02:58,606 --> 00:03:02,510
+For electricity, the literature suggests elasticities below one.
+
+47
+00:03:02,740 --> 00:03:06,132
+In that case, the curve only goes up, and the price is unique.
+
+48
+00:03:07,910 --> 00:03:09,211
+An important warning.
+
+49
+00:03:09,443 --> 00:03:13,048
+All of this describes when a price rule stops having a solution.
+
+50
+00:03:13,276 --> 00:03:15,815
+It does not prove that the company goes bankrupt.
+
+51
+00:03:16,410 --> 00:03:22,468
+For that, we would need the costs, the other revenues, a measure of solvency, and the regulator's reaction.
+
+52
+00:03:22,710 --> 00:03:25,760
+That is why the project does not talk about a death spiral.
+
+53
+00:03:27,540 --> 00:03:28,990
+Three ideas to keep.
+
+54
+00:03:29,240 --> 00:03:33,549
+The increase is the shortfall passed through, divided by the base that pays.
+
+55
+00:03:33,773 --> 00:03:35,373
+It is convex in adoption.
+
+56
+00:03:35,606 --> 00:03:39,169
+And with a cap, or without a base, the rule may have no solution.
+
+57
+00:03:39,740 --> 00:03:46,225
+Something to think about: if a cap protects those who stayed on the Conventional tariff, who pays for this protection?
+
+58
+00:03:46,473 --> 00:03:52,041
+In the next lecture, we put the households' decision together with this rule, and look for the equilibria.

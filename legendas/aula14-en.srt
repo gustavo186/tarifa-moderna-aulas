@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:02,858
+At Cosern, almost no one joined the White Tariff.
+
+2
+00:00:03,100 --> 00:00:03,782
+Why?
+
+3
+00:00:04,933 --> 00:00:10,138
+Each explanation recommends a different policy, and a single number does not choose among them.
+
+4
+00:00:10,366 --> 00:00:12,414
+First, what it means to identify.
+
+5
+00:00:12,633 --> 00:00:14,681
+Then, the set of possible stories.
+
+6
+00:00:14,900 --> 00:00:17,225
+Finally, a design for the coming years.
+
+7
+00:00:19,000 --> 00:00:21,176
+Identifying is not estimating.
+
+8
+00:00:21,400 --> 00:00:26,520
+A parameter is identified if only one value of it generates the observed data.
+
+9
+00:00:27,100 --> 00:00:31,900
+If two values generate exactly the same data, no sample can separate them.
+
+10
+00:00:32,633 --> 00:00:36,430
+More of the same data only narrows the error around the same set.
+
+11
+00:00:36,666 --> 00:00:39,376
+What is missing is the right kind of variation.
+
+12
+00:00:41,170 --> 00:00:46,055
+There is a quick test: nudge each parameter a little, and see whether the predictions change.
+
+13
+00:00:46,303 --> 00:00:51,188
+If every direction changes some prediction, the parameter is locally identified.
+
+14
+00:00:51,770 --> 00:00:59,215
+If some direction changes nothing, and the rank is the same all around the point, that proves there is no local identification.
+
+15
+00:00:59,436 --> 00:01:02,636
+If it happens only at that point, it is just a warning.
+
+16
+00:01:02,870 --> 00:01:07,712
+Look at the cube: at zero, the derivative is zero, but only zero gives zero.
+
+17
+00:01:07,936 --> 00:01:13,376
+The safest way to deny identification is to show two parameters with the same predictions.
+
+18
+00:01:15,170 --> 00:01:22,082
+In our model, one adoption rate is one equation with two unknowns: the base benefit and the highest switching cost.
+
+19
+00:01:22,303 --> 00:01:25,396
+With two rates, under different discounts, it can be solved.
+
+20
+00:01:25,636 --> 00:01:29,370
+But identification is weak: the two lines are almost parallel.
+
+21
+00:01:29,970 --> 00:01:37,564
+An error of one tenth of a percentage point in one rate changes the estimated cost from one to zero point eight two.
+
+22
+00:01:39,340 --> 00:01:41,324
+Suppose adoption is ten percent.
+
+23
+00:01:41,573 --> 00:01:46,074
+How much of it came from people's own will, and how much was pushed by the pass-through?
+
+24
+00:01:46,673 --> 00:01:48,230
+It may be all their own will.
+
+25
+00:01:48,473 --> 00:01:50,052
+It may be seventy and thirty.
+
+26
+00:01:50,273 --> 00:01:51,873
+It may be almost all push.
+
+27
+00:01:52,106 --> 00:01:55,520
+The three stories generate exactly the same adoption.
+
+28
+00:01:55,740 --> 00:01:57,937
+And they recommend opposite policies.
+
+29
+00:01:59,710 --> 00:02:01,608
+Each source informs one part.
+
+30
+00:02:01,843 --> 00:02:05,299
+Public data give adoption, tariffs and the base that pays.
+
+31
+00:02:05,876 --> 00:02:11,295
+The dates of entry and exit, which the utility has, would inform the memory of adoption.
+
+32
+00:02:11,543 --> 00:02:14,252
+Hourly metering would tell who changes consumption.
+
+33
+00:02:14,476 --> 00:02:20,428
+And, to separate fear of risk from switching costs, only a pilot that randomizes bill protection.
+
+34
+00:02:22,210 --> 00:02:25,132
+There is a promising design: the Hora Certa tariff.
+
+35
+00:02:25,376 --> 00:02:37,856
+According to the ANEEL news release, from April twenty twenty-eight, low-voltage consumers above one thousand eight hundred kilowatt-hours per month are automatically placed on the hourly tariff, and they can leave.
+
+36
+00:02:38,443 --> 00:02:47,510
+Those who consume one thousand seven hundred and ninety and those who consume one thousand eight hundred and ten are similar, but only the second group is enrolled.
+
+37
+00:02:47,743 --> 00:02:50,218
+The difference between them measures the effect.
+
+38
+00:02:50,810 --> 00:02:58,106
+In a made-up example, peak consumption falls by six kilowatt-hours at the cutoff, and sixty percent stay on the tariff.
+
+39
+00:02:58,343 --> 00:03:01,628
+The effect on those who stay because of the cutoff is ten.
+
+40
+00:03:03,410 --> 00:03:04,476
+What can go wrong?
+
+41
+00:03:04,710 --> 00:03:07,995
+Someone may lower consumption to stay just below the cutoff.
+
+42
+00:03:08,243 --> 00:03:10,440
+Another rule may use the same cutoff.
+
+43
+00:03:10,676 --> 00:03:13,407
+The notice, before the billing, may change behavior.
+
+44
+00:03:13,643 --> 00:03:17,440
+And the result holds for large consumers, and not for small ones.
+
+45
+00:03:18,010 --> 00:03:21,807
+None of this rules out the design, but each item must be addressed.
+
+46
+00:03:22,043 --> 00:03:24,710
+And the text of the resolution still has to be checked.
+
+47
+00:03:26,480 --> 00:03:27,930
+Three ideas to keep.
+
+48
+00:03:28,180 --> 00:03:30,996
+More data of the same kind do not identify.
+
+49
+00:03:31,213 --> 00:03:33,688
+One adoption rate leaves a set of stories.
+
+50
+00:03:33,913 --> 00:03:36,985
+And separating risk from switching costs calls for a pilot.
+
+51
+00:03:37,580 --> 00:03:44,833
+Something to think about: why is a comparison between those who joined and those who did not a poor measure of the tariff's effect?
+
+52
+00:03:45,080 --> 00:03:47,789
+In the next lecture, the code behind the numbers.

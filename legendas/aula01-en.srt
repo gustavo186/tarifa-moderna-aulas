@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:02,090
+This is the first lecture of the course.
+
+2
+00:00:02,333 --> 00:00:07,816
+It starts with a simple choice between two electricity tariffs, and it ends at the thesis question.
+
+3
+00:00:08,400 --> 00:00:10,128
+We will go through three ideas.
+
+4
+00:00:10,366 --> 00:00:12,436
+First, when it pays to switch tariffs.
+
+5
+00:00:12,666 --> 00:00:16,848
+Then, why one household's decision changes everyone else's bill.
+
+6
+00:00:17,066 --> 00:00:19,477
+And finally, who controls this process.
+
+7
+00:00:21,170 --> 00:00:26,460
+A household in Natal, in the northeast of Brazil, can pay for electricity in two ways.
+
+8
+00:00:26,703 --> 00:00:35,620
+Under the Conventional tariff, the price is the same at any hour: about seven hundred and forty-four reais per megawatt-hour, before taxes.
+
+9
+00:00:36,203 --> 00:00:39,382
+Under the White tariff, the price depends on the time of day.
+
+10
+00:00:39,603 --> 00:00:42,334
+Off-peak, it falls to six hundred and twenty-four.
+
+11
+00:00:42,570 --> 00:00:46,495
+In the intermediate hours, it rises to one thousand and eleven.
+
+12
+00:00:46,736 --> 00:00:52,219
+And at the peak, when the grid is most heavily loaded, it reaches one thousand five hundred and ninety.
+
+13
+00:00:52,803 --> 00:00:54,915
+Off-peak energy gets a little cheaper.
+
+14
+00:00:55,136 --> 00:00:57,590
+Peak energy costs more than twice as much.
+
+15
+00:00:57,836 --> 00:00:59,522
+So, who gains from switching?
+
+16
+00:00:59,770 --> 00:01:02,074
+It depends on when the household consumes.
+
+17
+00:01:04,070 --> 00:01:08,742
+To keep things simple, suppose there is no consumption in the intermediate hours.
+
+18
+00:01:08,970 --> 00:01:17,716
+The average price under the White tariff is a straight line: it starts at six hundred and twenty-four, and rises with the share of consumption at the peak.
+
+19
+00:01:18,303 --> 00:01:21,076
+The Conventional tariff is a horizontal line.
+
+20
+00:01:21,303 --> 00:01:23,522
+The two cross at twelve point four percent.
+
+21
+00:01:23,770 --> 00:01:26,543
+To the left of that point, the White tariff is cheaper.
+
+22
+00:01:26,770 --> 00:01:28,754
+To the right, it is more expensive.
+
+23
+00:01:29,336 --> 00:01:32,643
+The threshold is low because the price gaps are uneven.
+
+24
+00:01:32,870 --> 00:01:36,923
+Each megawatt-hour off-peak saves one hundred and twenty reais.
+
+25
+00:01:37,170 --> 00:01:40,540
+Each one at the peak costs eight hundred and forty-five more.
+
+26
+00:01:40,770 --> 00:01:45,228
+A single megawatt-hour at the peak wipes out the savings from seven off-peak.
+
+27
+00:01:46,900 --> 00:01:48,713
+What about those who have already switched?
+
+28
+00:01:48,933 --> 00:01:59,834
+In the area served by Cosern, the local utility, these households consume, on average, eight point seven percent at the peak, and six point nine in the intermediate hours.
+
+29
+00:02:00,066 --> 00:02:06,061
+With that profile, a home using two hundred kilowatt-hours a month saves less than two reais.
+
+30
+00:02:06,633 --> 00:02:12,436
+To earn that, a household has to know the option exists, ask for the change, and watch the clock.
+
+31
+00:02:12,666 --> 00:02:15,845
+We call this effort, measured in reais, the switching cost.
+
+32
+00:02:16,066 --> 00:02:18,733
+The household switches when the gain exceeds the cost.
+
+33
+00:02:19,800 --> 00:02:27,906
+Adoption is indeed very low: the White tariff accounts for less than zero point one percent of Cosern's residential energy.
+
+34
+00:02:28,133 --> 00:02:29,114
+But be careful.
+
+35
+00:02:29,333 --> 00:02:32,021
+This number, on its own, does not tell us why.
+
+36
+00:02:32,266 --> 00:02:38,090
+It could be a small gain, a high switching cost, a lack of information, or the fear of getting it wrong.
+
+37
+00:02:39,066 --> 00:02:42,053
+So far, each household has decided on its own.
+
+38
+00:02:42,300 --> 00:02:44,156
+Now, let's connect the decisions.
+
+39
+00:02:46,530 --> 00:02:49,666
+One household switches tariffs and starts paying less.
+
+40
+00:02:49,896 --> 00:02:53,587
+Its consumption has not changed, and neither has the cost of the grid.
+
+41
+00:02:53,830 --> 00:02:55,387
+So, who pays the difference?
+
+42
+00:02:55,963 --> 00:03:02,512
+If the answer is "the other consumers", then each household's decision depends on what everyone else decides.
+
+43
+00:03:02,730 --> 00:03:06,783
+Let's see how far that goes, with one hundred and twenty-five households.
+
+44
+00:03:08,560 --> 00:03:11,205
+One hundred households can join the new tariff.
+
+45
+00:03:11,426 --> 00:03:13,901
+Twenty-five cannot: they are the captive ones.
+
+46
+00:03:14,126 --> 00:03:17,604
+All of them consume the same amount, and consumption is fixed.
+
+47
+00:03:18,193 --> 00:03:20,646
+Those who join pay four reais less per month.
+
+48
+00:03:20,893 --> 00:03:25,714
+But switching has a cost: getting informed, asking for the change, watching the clock.
+
+49
+00:03:25,960 --> 00:03:32,274
+This cost varies across households, uniformly distributed between zero and twenty reais per month.
+
+50
+00:03:32,860 --> 00:03:39,750
+Finally, the rule: all of the lost revenue is charged, in equal shares, to those who stayed on the old tariff.
+
+51
+00:03:39,993 --> 00:03:43,662
+This is an invented example, meant to isolate the mechanism.
+
+52
+00:03:43,893 --> 00:03:46,581
+It is not the rule currently in force in Brazil.
+
+53
+00:03:49,160 --> 00:03:55,453
+In the first round, the ones who join are those with a switching cost below four reais: twenty households.
+
+54
+00:03:55,693 --> 00:03:57,656
+Revenue falls by eighty reais.
+
+55
+00:03:58,226 --> 00:04:01,917
+Those eighty reais are split among the one hundred and five who stayed.
+
+56
+00:04:02,160 --> 00:04:03,888
+That is seventy-six cents each.
+
+57
+00:04:04,126 --> 00:04:06,302
+But those who join escape this charge.
+
+58
+00:04:06,526 --> 00:04:12,436
+So joining is no longer worth four reais; it is now worth four reais and seventy-six cents.
+
+59
+00:04:13,026 --> 00:04:15,202
+As a result, more households join.
+
+60
+00:04:15,426 --> 00:04:19,608
+The shortfall grows, the paying base shrinks, and the charge rises again.
+
+61
+00:04:21,126 --> 00:04:25,926
+But each step is smaller than the one before, and adoption stops at twenty-five percent.
+
+62
+00:04:26,526 --> 00:04:33,886
+The fractional numbers are not a mistake: we treat households as a continuum, and each number is a share of the population.
+
+63
+00:04:36,360 --> 00:04:37,810
+Let's write this as a map.
+
+64
+00:04:38,060 --> 00:04:41,302
+Let a be the share of eligible households that have joined.
+
+65
+00:04:41,526 --> 00:04:43,873
+The shortfall is proportional to four a.
+
+66
+00:04:44,093 --> 00:04:46,888
+The paying base is one point two five minus a.
+
+67
+00:04:47,126 --> 00:04:53,292
+The discount plus the avoided charge, divided by twenty, is the share that joins in the next round.
+
+68
+00:04:53,860 --> 00:05:02,414
+The equilibria are the points where the curve meets the diagonal: the adoption that households expect is the adoption that actually happens.
+
+69
+00:05:05,693 --> 00:05:14,653
+The curve is convex, because a appears twice: it raises the numerator, which is the shortfall, and it lowers the denominator, which is the base.
+
+70
+00:05:14,893 --> 00:05:18,136
+It is this convexity that allows more than one crossing.
+
+71
+00:05:20,130 --> 00:05:27,767
+Setting the curve equal to the diagonal, we get a quadratic equation with two roots: twenty-five percent and one hundred percent.
+
+72
+00:05:29,163 --> 00:05:30,571
+Let's check the second one.
+
+73
+00:05:30,796 --> 00:05:38,860
+If all one hundred join, the shortfall of four hundred reais falls on the twenty-five captive households: sixteen reais each.
+
+74
+00:05:39,096 --> 00:05:44,643
+Joining is worth four plus sixteen, twenty reais, exactly the highest switching cost.
+
+75
+00:05:44,863 --> 00:05:47,807
+Everyone joining is, indeed, an equilibrium.
+
+76
+00:05:48,396 --> 00:05:51,170
+But existing is not the same as being stable.
+
+77
+00:05:51,396 --> 00:05:57,732
+At twenty-five percent, the slope of the curve is one quarter: a small deviation shrinks in every round.
+
+78
+00:05:57,963 --> 00:06:03,552
+At one hundred percent, the slope from the left is four: the deviation initially quadruples.
+
+79
+00:06:04,296 --> 00:06:09,800
+Starting at ninety-nine percent is enough for the system to go all the way back to twenty-five.
+
+80
+00:06:12,400 --> 00:06:16,645
+Now, a small change: instead of twenty-five captive households, twenty.
+
+81
+00:06:16,866 --> 00:06:18,445
+Everything else stays the same.
+
+82
+00:06:19,033 --> 00:06:26,478
+With all eligible households in, joining is now worth twenty-four reais, comfortably above the highest switching cost.
+
+83
+00:06:26,700 --> 00:06:28,726
+Full adoption has become stable.
+
+84
+00:06:28,966 --> 00:06:32,593
+The low equilibrium is still there, at about twenty-five percent.
+
+85
+00:06:32,833 --> 00:06:38,828
+And between the two, a third one has appeared, unstable, near ninety-five: ninety-four point six.
+
+86
+00:06:39,400 --> 00:06:40,978
+This point is a watershed.
+
+87
+00:06:41,600 --> 00:06:45,056
+Those who start at ninety-four percent go down to twenty-five.
+
+88
+00:06:45,300 --> 00:06:48,094
+Those who start at ninety-five go up to one hundred.
+
+89
+00:06:48,333 --> 00:06:51,149
+The households are the same, and the rule is the same.
+
+90
+00:06:51,366 --> 00:06:53,137
+Only the starting point changed.
+
+91
+00:06:53,733 --> 00:07:00,474
+The previous case, with twenty-five captive households, was exactly the boundary where this second basin is born.
+
+92
+00:07:02,470 --> 00:07:06,523
+The regulator can change the fraction of the shortfall that is passed through.
+
+93
+00:07:06,770 --> 00:07:08,391
+We call this fraction theta.
+
+94
+00:07:08,636 --> 00:07:10,834
+So far, theta was equal to one.
+
+95
+00:07:11,403 --> 00:07:15,051
+As theta falls, the feedback weakens and the curve comes down.
+
+96
+00:07:15,303 --> 00:07:20,530
+In this example, below zero point eight, full adoption can no longer sustain itself.
+
+97
+00:07:21,970 --> 00:07:28,604
+With theta equal to one half, a single equilibrium remains, at twenty-two percent, whatever the starting point.
+
+98
+00:07:29,203 --> 00:07:36,776
+This does not come for free: whatever is not passed on to consumers stays with the utility, and changes what the utility wants.
+
+99
+00:07:37,003 --> 00:07:39,819
+That conflict is the subject of another video.
+
+100
+00:07:41,500 --> 00:07:50,865
+What the example shows: when those who join escape the charge, decisions reinforce one another, and the same rule can sustain more than one outcome.
+
+101
+00:07:51,433 --> 00:07:56,894
+What it does not show: that this happens in Brazil, or that higher adoption is better or worse.
+
+102
+00:07:57,133 --> 00:07:58,776
+The discount is a transfer.
+
+103
+00:07:59,000 --> 00:08:03,778
+To talk about welfare, we need to count the avoided grid cost and the switching costs.
+
+104
+00:08:04,000 --> 00:08:07,861
+We also assumed that households look only at the previous round.
+
+105
+00:08:08,100 --> 00:08:13,604
+Different expectations do not change the equilibria, but they can change which one is reached.
+
+106
+00:08:14,200 --> 00:08:20,194
+Something to think about: if those who join also paid the charge, how many equilibria would remain?
+
+107
+00:08:23,870 --> 00:08:26,344
+In the example, the rule was simply given.
+
+108
+00:08:26,570 --> 00:08:28,980
+In real life, three agents take part.
+
+109
+00:08:29,203 --> 00:08:32,510
+The consumer decides whether to switch, and when to consume.
+
+110
+00:08:32,736 --> 00:08:36,043
+They want to pay less, with no surprises and no hassle.
+
+111
+00:08:36,636 --> 00:08:41,970
+The utility chooses, within what is authorized, which tariffs to offer and whom to tell about them.
+
+112
+00:08:42,203 --> 00:08:43,376
+It wants profit.
+
+113
+00:08:43,603 --> 00:08:49,939
+The regulator chooses the rule: who pays for the shortfall, who runs the trial, and who decides in the end.
+
+114
+00:08:50,170 --> 00:08:52,388
+In principle, it wants social welfare.
+
+115
+00:08:52,970 --> 00:08:54,100
+The order matters.
+
+116
+00:08:54,336 --> 00:08:56,406
+First, the regulator sets the rule.
+
+117
+00:08:56,636 --> 00:09:00,562
+Then, for a few months, someone tests tariffs on groups of consumers.
+
+118
+00:09:00,803 --> 00:09:02,403
+The results teach us something.
+
+119
+00:09:02,636 --> 00:09:06,562
+At the end, a final menu is chosen, and it applies to everyone.
+
+120
+00:09:07,136 --> 00:09:15,520
+And here is the difficulty: whoever runs the trial may want something else, and the trial itself changes the adoption it was supposed to measure.
+
+121
+00:09:17,200 --> 00:09:19,077
+This leads to the thesis question.
+
+122
+00:09:19,300 --> 00:09:30,222
+How much does it cost society to let the utility run the trial of new tariffs, when adoption changes during the trial itself, and the regulator controls only the pass-through rule?
+
+123
+00:09:30,800 --> 00:09:33,893
+What we already have are four results, in simple models.
+
+124
+00:09:34,133 --> 00:09:36,906
+When the pass-through creates more than one equilibrium.
+
+125
+00:09:37,133 --> 00:09:40,482
+How much delegation costs, if adoption does not change.
+
+126
+00:09:40,700 --> 00:09:46,310
+Why a single pass-through cannot always align the utility and keep the equilibrium unique.
+
+127
+00:09:46,533 --> 00:09:49,114
+And how a pilot can change adoption permanently.
+
+128
+00:09:49,700 --> 00:09:53,049
+The first two use known ideas, and serve as a foundation.
+
+129
+00:09:53,266 --> 00:09:59,688
+The last two are our own results, but their originality still depends on a systematic search of the literature.
+
+130
+00:10:00,266 --> 00:10:06,517
+The central problem remains open: what to do when no one knows the parameters, and adoption keeps moving.
+
+131
+00:10:06,766 --> 00:10:08,452
+That is where the course is heading.
+
+132
+00:10:08,700 --> 00:10:14,460
+In the next lecture, we will open up the electricity bill, and see where each part of the tariff comes from.

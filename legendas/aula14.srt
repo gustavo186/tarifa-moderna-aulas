@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:02,890
+Na Cosern, quase ninguém aderiu à Tarifa Branca.
+
+2
+00:00:03,133 --> 00:00:04,062
+Por quê?
+
+3
+00:00:04,966 --> 00:00:09,575
+Cada explicação recomenda uma política diferente, e um número só não escolhe entre elas.
+
+4
+00:00:09,800 --> 00:00:11,727
+Primeiro, o que é identificar.
+
+5
+00:00:11,966 --> 00:00:14,718
+Depois, o conjunto de histórias possíveis.
+
+6
+00:00:14,966 --> 00:00:17,578
+Por fim, um desenho para os próximos anos.
+
+7
+00:00:19,370 --> 00:00:21,099
+Identificar não é estimar.
+
+8
+00:00:21,336 --> 00:00:25,783
+Um parâmetro é identificado se só um valor dele gera os dados observados.
+
+9
+00:00:26,370 --> 00:00:30,723
+Se dois valores geram exatamente os mesmos dados, nenhuma amostra os separa.
+
+10
+00:00:31,470 --> 00:00:35,359
+Mais do mesmo dado só estreita o erro em torno do mesmo conjunto.
+
+11
+00:00:35,603 --> 00:00:38,029
+O que falta é o tipo certo de variação.
+
+12
+00:00:39,800 --> 00:00:44,583
+Há um teste rápido: mexa um pouco em cada parâmetro, e veja se as previsões mudam.
+
+13
+00:00:44,800 --> 00:00:49,084
+Se toda direção muda alguma previsão, o parâmetro é localmente identificado.
+
+14
+00:00:49,666 --> 00:00:55,529
+Se alguma direção não muda nada, e o posto é o mesmo em toda a volta, isso prova que não há identificação local.
+
+15
+00:00:55,766 --> 00:00:58,762
+Se só acontece naquele ponto, é apenas um alerta.
+
+16
+00:00:59,000 --> 00:01:03,191
+Veja o cubo: em zero, a derivada é nula, mas só o zero dá zero.
+
+17
+00:01:03,433 --> 00:01:08,866
+O modo mais seguro de negar a identificação é mostrar dois parâmetros com as mesmas previsões.
+
+18
+00:01:10,670 --> 00:01:17,310
+No nosso modelo, uma taxa de adesão é uma equação com duas incógnitas: o benefício base e o maior custo de troca.
+
+19
+00:01:17,536 --> 00:01:21,193
+Com duas taxas, sob descontos diferentes, dá para resolver.
+
+20
+00:01:21,436 --> 00:01:25,581
+Mas a identificação é fraca: as duas retas são quase paralelas.
+
+21
+00:01:26,170 --> 00:01:32,509
+Um erro de um décimo de ponto percentual em uma taxa muda o custo estimado de um para zero vírgula oitenta e dois.
+
+22
+00:01:34,300 --> 00:01:36,389
+Suponha dez por cento de adesão.
+
+23
+00:01:36,633 --> 00:01:40,778
+Que parte veio da vontade própria, e que parte foi empurrada pelo repasse?
+
+24
+00:01:41,366 --> 00:01:43,421
+Pode ser tudo vontade própria.
+
+25
+00:01:43,666 --> 00:01:45,489
+Pode ser setenta e trinta.
+
+26
+00:01:45,733 --> 00:01:47,590
+Pode ser quase tudo empurrão.
+
+27
+00:01:47,833 --> 00:01:50,863
+As três histórias geram exatamente a mesma adesão.
+
+28
+00:01:51,100 --> 00:01:53,282
+E recomendam políticas opostas.
+
+29
+00:01:55,070 --> 00:01:56,927
+Cada fonte informa uma parte.
+
+30
+00:01:57,170 --> 00:02:01,233
+Os dados públicos dão a adesão, as tarifas e a base que paga.
+
+31
+00:02:01,803 --> 00:02:06,934
+As datas de entrada e saída, que a distribuidora tem, informariam a memória da adesão.
+
+32
+00:02:07,170 --> 00:02:09,759
+A medição horária informaria quem muda o consumo.
+
+33
+00:02:10,003 --> 00:02:15,007
+E, para separar o medo de risco do custo de troca, só um piloto que sorteie proteção de fatura.
+
+34
+00:02:16,800 --> 00:02:19,447
+Há um desenho promissor: a Tarifa Hora Certa.
+
+35
+00:02:19,666 --> 00:02:30,208
+Segundo a notícia da ANEEL, a partir de abril de dois mil e vinte e oito, consumidores de baixa tensão acima de mil e oitocentos quilowatts-hora por mês entram automaticamente na tarifa horária, e podem sair.
+
+36
+00:02:30,800 --> 00:02:37,963
+Quem consome mil setecentos e noventa e quem consome mil oitocentos e dez são parecidos, mas só o segundo é enquadrado.
+
+37
+00:02:38,200 --> 00:02:40,487
+A diferença entre eles mede o efeito.
+
+38
+00:02:41,066 --> 00:02:47,707
+Em um exemplo inventado, o consumo na ponta cai seis quilowatts-hora no corte, e sessenta por cento permanecem na tarifa.
+
+39
+00:02:47,933 --> 00:02:51,218
+O efeito em quem permanece por causa do corte é de dez.
+
+40
+00:02:53,000 --> 00:02:54,590
+O que pode dar errado?
+
+41
+00:02:54,833 --> 00:02:58,223
+Alguém pode baixar o consumo para ficar logo abaixo do corte.
+
+42
+00:02:58,466 --> 00:03:00,893
+Outra regra pode usar o mesmo corte.
+
+43
+00:03:01,133 --> 00:03:04,581
+O aviso, antes da cobrança, pode mudar o comportamento.
+
+44
+00:03:04,800 --> 00:03:08,793
+E o resultado vale para consumidores grandes, e não para os pequenos.
+
+45
+00:03:09,366 --> 00:03:13,209
+Nada disso impede o desenho, mas cada item precisa ser enfrentado.
+
+46
+00:03:13,433 --> 00:03:16,544
+E o texto da resolução ainda precisa ser conferido.
+
+47
+00:03:18,330 --> 00:03:19,920
+Ficam três ideias.
+
+48
+00:03:20,163 --> 00:03:22,729
+Mais dados do mesmo tipo não identificam.
+
+49
+00:03:22,963 --> 00:03:25,947
+Uma taxa de adesão deixa um conjunto de histórias.
+
+50
+00:03:26,196 --> 00:03:29,273
+E separar risco de custo de troca pede um piloto.
+
+51
+00:03:29,863 --> 00:03:34,460
+Para pensar: por que comparar quem aderiu com quem não aderiu não mede o efeito da tarifa?
+
+52
+00:03:34,696 --> 00:03:37,715
+Na próxima aula, o código por trás dos números.

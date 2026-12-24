@@ -1,0 +1,167 @@
+1
+00:00:01,000 --> 00:00:03,623
+The same question, now across a whole city.
+
+2
+00:00:05,799 --> 00:00:07,677
+Here, each window is a family.
+
+3
+00:00:08,599 --> 00:00:10,541
+And each family does its own math.
+
+4
+00:00:13,000 --> 00:00:15,303
+After sixteen lectures, what do we know?
+
+5
+00:00:16,199 --> 00:00:17,522
+And what is still missing?
+
+6
+00:00:20,800 --> 00:00:24,960
+Two twin buildings: the same families, the same tariffs, the same start.
+
+7
+00:00:26,600 --> 00:00:31,975
+Only the rule changes: how much of what is missing to pay for the grid is passed on to the bills.
+
+8
+00:00:32,399 --> 00:00:35,215
+In one building, adoption stops at a few windows.
+
+9
+00:00:35,799 --> 00:00:37,655
+In the other, it goes all the way.
+
+10
+00:00:42,399 --> 00:00:44,447
+The rule can change the destination.
+
+11
+00:00:45,200 --> 00:00:47,567
+And more adoption is not always better.
+
+12
+00:00:50,799 --> 00:00:52,357
+Now, who runs the trial?
+
+13
+00:00:53,399 --> 00:00:55,085
+On one side, the utility.
+
+14
+00:00:55,899 --> 00:00:57,649
+On the other, the regulator.
+
+15
+00:00:58,899 --> 00:01:03,273
+If each one prefers a different tariff, society loses a little in every round.
+
+16
+00:01:04,799 --> 00:01:06,293
+And the loss keeps piling up.
+
+17
+00:01:07,299 --> 00:01:10,755
+Learning faster does not fix it, because the problem is the goal.
+
+18
+00:01:16,799 --> 00:01:18,442
+Can the rule alone fix this?
+
+19
+00:01:19,500 --> 00:01:22,507
+Imagine that the pass-through is a bus on this avenue.
+
+20
+00:01:24,200 --> 00:01:30,237
+On this first stretch, adoption has a single destination, and society gains from the new tariff.
+
+21
+00:01:31,400 --> 00:01:35,218
+But the utility only wants to offer the tariff on the stretch up ahead.
+
+22
+00:01:37,799 --> 00:01:40,530
+There are cases where the two stretches do not touch.
+
+23
+00:01:40,900 --> 00:01:42,371
+No stop serves both.
+
+24
+00:01:46,799 --> 00:01:48,719
+And testing also leaves marks.
+
+25
+00:01:49,299 --> 00:01:52,179
+Here, everyone in both buildings has already switched.
+
+26
+00:01:53,200 --> 00:01:55,247
+The offer is suspended for a while.
+
+27
+00:01:55,500 --> 00:01:57,441
+In one building, the pause is short.
+
+28
+00:01:57,799 --> 00:01:59,826
+In the other, only slightly longer.
+
+29
+00:02:01,200 --> 00:02:03,994
+When the offer returns, one building recovers.
+
+30
+00:02:04,299 --> 00:02:06,603
+The other went too far, and keeps falling.
+
+31
+00:02:08,800 --> 00:02:10,826
+A short trial can change the future.
+
+32
+00:02:13,800 --> 00:02:16,445
+In these calculations, we knew all the numbers.
+
+33
+00:02:17,300 --> 00:02:19,091
+In real life, no one does.
+
+34
+00:02:20,800 --> 00:02:22,997
+We have to learn while people are switching.
+
+35
+00:02:24,199 --> 00:02:27,741
+And each trial changes the city we are trying to understand.
+
+36
+00:02:28,400 --> 00:02:30,405
+How do we test well inside this fog?
+
+37
+00:02:30,900 --> 00:02:32,606
+That is still an open question.
+
+38
+00:02:37,800 --> 00:02:38,760
+Morning comes.
+
+39
+00:02:39,199 --> 00:02:43,189
+The windows are just windows again, and the families head out for another day.
+
+40
+00:02:45,400 --> 00:02:47,618
+Who should run the trial, and under what rule?
+
+41
+00:02:50,199 --> 00:02:52,141
+That is the research that starts now.
+
+42
+00:02:52,900 --> 00:02:54,500
+Thank you for coming this far.

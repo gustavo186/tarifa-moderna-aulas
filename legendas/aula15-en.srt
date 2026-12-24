@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:01,450
+Where did that number come from?
+
+2
+00:00:01,700 --> 00:00:04,302
+Every thesis should answer with the name of a file.
+
+3
+00:00:04,900 --> 00:00:06,756
+In this project, that is the rule.
+
+4
+00:00:07,000 --> 00:00:09,325
+First, the path from the data to the text.
+
+5
+00:00:09,566 --> 00:00:11,550
+Then, which test catches which error.
+
+6
+00:00:11,800 --> 00:00:13,762
+Finally, three real defects.
+
+7
+00:00:15,530 --> 00:00:16,916
+The path has three steps.
+
+8
+00:00:17,163 --> 00:00:19,147
+The raw data go into a program.
+
+9
+00:00:19,396 --> 00:00:22,468
+The program calculates, and writes the number to a file.
+
+10
+00:00:22,696 --> 00:00:26,238
+The text reads that file: no one types a result by hand.
+
+11
+00:00:26,830 --> 00:00:28,878
+A test recalculates and compares.
+
+12
+00:00:29,096 --> 00:00:33,086
+If the model changes and someone forgets to update, the test fails.
+
+13
+00:00:34,860 --> 00:00:36,481
+Which test catches which error?
+
+14
+00:00:36,726 --> 00:00:39,606
+An identity checks whether the parts add up to the whole.
+
+15
+00:00:39,826 --> 00:00:42,728
+Two routes calculate the same result in different ways.
+
+16
+00:00:42,960 --> 00:00:46,202
+A counterexample prevents a known error from coming back.
+
+17
+00:00:46,426 --> 00:00:50,181
+The boundary checks the extreme cases, where proofs fail the most.
+
+18
+00:00:50,760 --> 00:00:53,298
+And a test that has never failed proves nothing.
+
+19
+00:00:53,526 --> 00:00:56,236
+Break the code on purpose, and watch the test fail.
+
+20
+00:00:58,030 --> 00:01:00,035
+First defect: the tangent root.
+
+21
+00:01:00,263 --> 00:01:04,508
+The program looked for where revenue crosses the target, by the change of sign.
+
+22
+00:01:05,096 --> 00:01:07,720
+But sometimes the curve only touches the target.
+
+23
+00:01:07,963 --> 00:01:11,910
+There is no change of sign, and the program said there was no solution.
+
+24
+00:01:12,130 --> 00:01:16,631
+The fix was to find the minimum of the curve, and look for one root on each side.
+
+25
+00:01:16,863 --> 00:01:20,170
+The lesson: an algorithm has assumptions, like a theorem.
+
+26
+00:01:21,960 --> 00:01:26,802
+Second defect: a stored result was not recalculated when a parameter changed.
+
+27
+00:01:27,026 --> 00:01:29,138
+The number came out plausible, and wrong.
+
+28
+00:01:29,360 --> 00:01:33,114
+Speed that no one measured as necessary is risk without gain.
+
+29
+00:01:33,693 --> 00:01:37,746
+Third: a test skipped the hard points, citing numerical tolerance.
+
+30
+00:01:37,993 --> 00:01:40,297
+That was exactly where a statement was wrong.
+
+31
+00:01:40,526 --> 00:01:44,089
+The point the test avoids is the first one the committee looks at.
+
+32
+00:01:45,860 --> 00:01:48,078
+The computer stores about sixteen digits.
+
+33
+00:01:48,326 --> 00:01:55,964
+When we calculate a derivative with a very small step, we subtract numbers that are almost equal, and the digits that matter disappear.
+
+34
+00:01:56,560 --> 00:01:58,501
+Look at the error as the step shrinks.
+
+35
+00:01:58,726 --> 00:01:59,857
+First, it falls.
+
+36
+00:02:00,826 --> 00:02:04,389
+Near one hundred-thousandth, it stops falling, and goes back up.
+
+37
+00:02:04,626 --> 00:02:07,293
+A smaller step is not a better calculation.
+
+38
+00:02:09,090 --> 00:02:12,674
+A simulated average without a standard error is not a result.
+
+39
+00:02:12,923 --> 00:02:16,955
+And, to gain one digit, it takes one hundred times more replications.
+
+40
+00:02:17,523 --> 00:02:22,046
+There is an honest trick: use the same draws on both sides of the comparison.
+
+41
+00:02:22,290 --> 00:02:26,044
+If a hot month raises both results, the difference does not see it.
+
+42
+00:02:26,290 --> 00:02:32,028
+In the example, the variance falls from twenty-six to two: thirteen times fewer replications.
+
+43
+00:02:33,820 --> 00:02:35,420
+Three things that are not done.
+
+44
+00:02:35,653 --> 00:02:38,192
+Raising the tolerance until the test passes.
+
+45
+00:02:38,420 --> 00:02:42,153
+Choosing a parameter after seeing the result, and not saying so.
+
+46
+00:02:42,386 --> 00:02:45,202
+Changing the seed until the result is pleasing.
+
+47
+00:02:45,786 --> 00:02:52,421
+In lecture ten, the range in the example was chosen after seeing the numbers, and this is written in the text.
+
+48
+00:02:52,653 --> 00:02:55,149
+Saying so costs little, and protects a lot.
+
+49
+00:02:56,920 --> 00:02:58,370
+Three ideas to keep.
+
+50
+00:02:58,620 --> 00:03:00,305
+Every number has a source file.
+
+51
+00:03:00,553 --> 00:03:02,430
+A good test looks at the boundary.
+
+52
+00:03:02,653 --> 00:03:05,298
+And every simulated average comes with its error.
+
+53
+00:03:05,886 --> 00:03:10,110
+Something to think about: which test would catch the error that scares you the most?
+
+54
+00:03:10,353 --> 00:03:13,148
+In the last lecture, the synthesis and the defense.

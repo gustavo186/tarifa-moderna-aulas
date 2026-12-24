@@ -1,0 +1,235 @@
+1
+00:00:00,000 --> 00:00:04,005
+Uma tarifa pode valer a pena e, mesmo assim, quase ninguém aderir.
+
+2
+00:00:04,233 --> 00:00:05,812
+Hoje vamos ver por quê.
+
+3
+00:00:06,400 --> 00:00:09,081
+Primeiro, a regra de decisão de uma pessoa.
+
+4
+00:00:09,300 --> 00:00:11,296
+Depois, o risco da fatura.
+
+5
+00:00:11,533 --> 00:00:14,795
+E, por fim, quem adere primeiro, e quanto isso custa.
+
+6
+00:00:16,570 --> 00:00:18,578
+A pessoa compara duas coisas.
+
+7
+00:00:18,803 --> 00:00:23,342
+De um lado, o ganho médio com a tarifa nova, descontado o risco a mais na fatura.
+
+8
+00:00:23,570 --> 00:00:28,666
+Do outro, o custo de troca: informar-se, pedir a mudança e prestar atenção ao horário.
+
+9
+00:00:28,903 --> 00:00:31,550
+Ela adere se o primeiro lado supera o segundo.
+
+10
+00:00:32,136 --> 00:00:36,014
+Nesse modelo, o custo de troca é um custo por mês, como o desconto.
+
+11
+00:00:36,236 --> 00:00:40,578
+Se fosse pago uma vez só, na entrada, seria preciso convertê-lo em um fluxo.
+
+12
+00:00:42,370 --> 00:00:46,955
+Quem tem aversão ao risco prefere uma conta certa a uma conta incerta com a mesma média.
+
+13
+00:00:47,203 --> 00:00:49,664
+Quanto ele pagaria para trocar uma pela outra?
+
+14
+00:00:50,236 --> 00:00:56,993
+Com renda normal e utilidade exponencial, a resposta é exata: metade da aversão ao risco vezes a variância.
+
+15
+00:00:57,236 --> 00:01:00,034
+Quanto mais espalhada a fatura, maior o desconto.
+
+16
+00:01:00,536 --> 00:01:04,449
+Fora desse caso, a fórmula é uma aproximação para riscos pequenos.
+
+17
+00:01:06,240 --> 00:01:09,072
+Parece óbvio que a Tarifa Branca é mais arriscada.
+
+18
+00:01:09,306 --> 00:01:11,953
+Mas a Convencional também tem fatura incerta.
+
+19
+00:01:12,173 --> 00:01:13,845
+O que conta é a diferença.
+
+20
+00:01:14,440 --> 00:01:18,735
+Suponha que o consumo de cada horário varie vinte por cento, de forma independente.
+
+21
+00:01:18,973 --> 00:01:28,052
+Para uma casa com dez por cento na ponta, a variância da fatura cai de seiscentos e cinquenta e um para quatrocentos e noventa e cinco: a Branca é menos arriscada.
+
+22
+00:01:28,273 --> 00:01:33,300
+Com trinta por cento na ponta, ela sobe de quatrocentos e oito para seiscentos e cinco.
+
+23
+00:01:33,873 --> 00:01:36,520
+O sinal do risco depende do perfil da casa.
+
+24
+00:01:36,740 --> 00:01:42,916
+Mas essa conta tem uma hipótese: o valor que a família dá ao consumo não varia junto com a diferença entre as faturas.
+
+25
+00:01:43,140 --> 00:01:47,203
+Em um mês quente, isso pode falhar, e o sinal pode até se inverter.
+
+26
+00:01:48,970 --> 00:01:50,467
+Agora, muita gente.
+
+27
+00:01:50,703 --> 00:01:53,129
+Cada família tem o seu custo de troca.
+
+28
+00:01:53,370 --> 00:01:56,771
+A fração que adere é a fração com custo abaixo do benefício.
+
+29
+00:01:57,370 --> 00:02:04,661
+Com custos espalhados por igual entre zero e um máximo, essa fração é uma simples divisão: o benefício sobre o custo máximo.
+
+30
+00:02:04,903 --> 00:02:08,142
+É a adesão espontânea, a que ocorre sem repasse nenhum.
+
+31
+00:02:08,370 --> 00:02:12,073
+Se o benefício cresce, a adesão cresce na mesma proporção.
+
+32
+00:02:13,870 --> 00:02:15,588
+Volte aos preços da aula um.
+
+33
+00:02:15,836 --> 00:02:19,969
+Quem não consome nada na ponta ganha cento e vinte reais por megawatt-hora.
+
+34
+00:02:20,203 --> 00:02:22,757
+Cada ponto a mais na ponta reduz esse ganho.
+
+35
+00:02:23,003 --> 00:02:27,589
+Sem custo de troca, adere quem está à esquerda de doze vírgula quatro por cento.
+
+36
+00:02:28,170 --> 00:02:31,687
+Repare em quem são eles: gente que já consumia fora da ponta.
+
+37
+00:02:31,936 --> 00:02:35,024
+Ninguém mudou de hábito, e a rede não ganhou nada.
+
+38
+00:02:35,270 --> 00:02:37,533
+Mesmo assim, a receita caiu.
+
+39
+00:02:37,770 --> 00:02:39,047
+Isso é seleção.
+
+40
+00:02:40,840 --> 00:02:44,299
+Agora inclua um custo de troca de sessenta reais por megawatt-hora.
+
+41
+00:02:44,540 --> 00:02:46,699
+Só adere quem ganha mais do que isso.
+
+42
+00:02:47,273 --> 00:02:52,137
+Neste exemplo, a adesão cai à metade: de trinta e um para dezesseis por cento.
+
+43
+00:02:52,373 --> 00:02:56,936
+Mas a perda de receita cai só um quarto: de dezoito vírgula sete para catorze.
+
+44
+00:02:57,173 --> 00:02:59,727
+O custo de troca afasta quem ganha pouco.
+
+45
+00:02:59,973 --> 00:03:03,224
+Ficam os que mais ganham, e que mais custam por cabeça.
+
+46
+00:03:05,010 --> 00:03:08,574
+Por isso, vale separar a economia da conta em duas partes.
+
+47
+00:03:08,810 --> 00:03:11,457
+Uma é o ganho de tarifa, com o consumo antigo.
+
+48
+00:03:11,676 --> 00:03:14,393
+É transferência pura: alguém paga por ela.
+
+49
+00:03:14,643 --> 00:03:16,849
+A outra vem da mudança de consumo.
+
+50
+00:03:17,076 --> 00:03:19,038
+Só ela pode aliviar a rede.
+
+51
+00:03:19,610 --> 00:03:23,000
+Daí o cuidado: medir o sucesso só pela adesão engana.
+
+52
+00:03:23,243 --> 00:03:25,762
+Pode haver muita adesão e nenhum deslocamento.
+
+53
+00:03:27,540 --> 00:03:29,118
+Ficam três ideias.
+
+54
+00:03:29,340 --> 00:03:33,473
+Adere quem tem ganho, corrigido pelo risco, acima do custo de troca.
+
+55
+00:03:33,706 --> 00:03:37,305
+A adesão espontânea é o benefício dividido pelo custo máximo.
+
+56
+00:03:37,540 --> 00:03:40,419
+E quem adere primeiro é quem ganha sem mudar nada.
+
+57
+00:03:41,006 --> 00:03:46,741
+Daqui em diante, vamos simplificar: todos com o mesmo desconto, e só o custo de troca variando.
+
+58
+00:03:46,973 --> 00:03:49,806
+Para pensar: o que essa simplificação esconde?
+
+59
+00:03:50,040 --> 00:03:53,186
+Na próxima aula, alguém precisa cobrir o déficit.

@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:03,157
+Who should run the pilot: the regulator or the utility?
+
+2
+00:00:03,400 --> 00:00:05,533
+The utility has the data and the grid.
+
+3
+00:00:05,766 --> 00:00:08,284
+But it learns the menu that suits the utility.
+
+4
+00:00:08,866 --> 00:00:12,898
+Today, we will measure, in reais, how much this delegation costs.
+
+5
+00:00:14,670 --> 00:00:17,592
+Here is a hypothetical example, with two menus.
+
+6
+00:00:17,836 --> 00:00:21,378
+Menu A yields one hundred in welfare and ten in profit.
+
+7
+00:00:21,603 --> 00:00:25,528
+Menu B yields ninety-six in welfare and thirteen in profit.
+
+8
+00:00:26,103 --> 00:00:27,660
+The regulator prefers A.
+
+9
+00:00:27,903 --> 00:00:29,482
+The utility prefers B.
+
+10
+00:00:29,703 --> 00:00:33,628
+Each one, as it learns, will concentrate the pilot on its favorite.
+
+11
+00:00:33,870 --> 00:00:37,219
+Society loses four per round with the utility's choice.
+
+12
+00:00:39,000 --> 00:00:45,101
+The price of delegation is the difference between the welfare accumulated with one operator and with the other.
+
+13
+00:00:45,333 --> 00:00:48,533
+Proposition four splits this difference into two parts.
+
+14
+00:00:49,133 --> 00:00:53,314
+The first is misalignment: four per round, times the number of rounds.
+
+15
+00:00:53,533 --> 00:00:57,757
+The second is learning: what each one loses, or gains, while experimenting.
+
+16
+00:00:58,333 --> 00:01:01,746
+It is just accounting: the sum holds for any algorithm.
+
+17
+00:01:03,530 --> 00:01:05,962
+Let's do the calculation with sixty rounds.
+
+18
+00:01:06,196 --> 00:01:09,674
+The regulator uses A in forty-five, and B in fifteen.
+
+19
+00:01:09,896 --> 00:01:13,203
+The utility uses A in eighteen, and B in forty-two.
+
+20
+00:01:13,796 --> 00:01:20,260
+Welfare is five thousand nine hundred and forty with one, and five thousand eight hundred and thirty-two with the other.
+
+21
+00:01:20,496 --> 00:01:23,270
+The price of delegation is one hundred and eight.
+
+22
+00:01:23,496 --> 00:01:26,334
+Misalignment alone would give two hundred and forty.
+
+23
+00:01:26,930 --> 00:01:33,351
+The difference comes from learning: when it tests A, the utility does, unintentionally, what is best for society.
+
+24
+00:01:35,130 --> 00:01:36,708
+Now extend the horizon.
+
+25
+00:01:36,930 --> 00:01:38,956
+Misalignment grows in a straight line.
+
+26
+00:01:39,230 --> 00:01:41,150
+Learning grows like a logarithm.
+
+27
+00:01:41,863 --> 00:01:45,319
+In sixty rounds, learning cuts more than half of the linear term.
+
+28
+00:01:45,563 --> 00:01:47,739
+In three thousand, less than one tenth.
+
+29
+00:01:47,963 --> 00:01:53,211
+The lesson is a hard one: an operator that perfectly learns the wrong thing costs forever.
+
+30
+00:01:55,000 --> 00:01:57,432
+There is a simple protocol: rotation.
+
+31
+00:01:57,666 --> 00:02:00,738
+Half of the rounds for each menu, with no one choosing.
+
+32
+00:02:00,966 --> 00:02:03,889
+During the pilot, the price of delegation is zero.
+
+33
+00:02:04,466 --> 00:02:06,194
+But it does not solve the ending.
+
+34
+00:02:06,433 --> 00:02:10,465
+With the same data, the utility recommends B, and the regulator, A.
+
+35
+00:02:10,700 --> 00:02:14,476
+Rotation aligns what is applied, and not what is recommended.
+
+36
+00:02:16,270 --> 00:02:18,168
+And what if the regulator is captured?
+
+37
+00:02:18,403 --> 00:02:22,456
+With an extra weight on profit above four thirds, it also prefers B.
+
+38
+00:02:22,703 --> 00:02:26,095
+Then the linear term of the price of delegation disappears.
+
+39
+00:02:26,670 --> 00:02:28,014
+This is not good news.
+
+40
+00:02:28,236 --> 00:02:32,759
+Delegating costs nothing because the regulator would make the same bad choice.
+
+41
+00:02:33,003 --> 00:02:35,968
+The loss against the ideal is still four per round.
+
+42
+00:02:37,740 --> 00:02:42,028
+Proposition four is a benchmark, and not a theoretical contribution.
+
+43
+00:02:42,273 --> 00:02:47,414
+The identity is addition and subtraction, and the logarithm comes from lecture nine.
+
+44
+00:02:48,006 --> 00:02:51,100
+It assumes averages that do not depend on the past.
+
+45
+00:02:51,340 --> 00:02:57,185
+And the result in short pilots depends on the algorithm and on the scale used to measure the reward.
+
+46
+00:02:57,406 --> 00:03:00,030
+The four reais in the example are made up.
+
+47
+00:03:01,810 --> 00:03:03,260
+Three ideas to keep.
+
+48
+00:03:03,510 --> 00:03:06,710
+The price of delegation is misalignment plus learning.
+
+49
+00:03:06,943 --> 00:03:09,268
+The first does not go away with more data.
+
+50
+00:03:09,510 --> 00:03:11,835
+And a zero price can be a sign of capture.
+
+51
+00:03:12,410 --> 00:03:18,127
+Something to think about: if rotation brings the price to zero during the pilot, what does it cost?
+
+52
+00:03:18,376 --> 00:03:23,816
+In the next lecture, the regulator tries to align the utility using only the pass-through rule.

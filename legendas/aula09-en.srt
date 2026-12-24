@@ -1,0 +1,203 @@
+1
+00:00:00,000 --> 00:00:03,029
+A pilot tests tariffs without knowing which one is best.
+
+2
+00:00:03,266 --> 00:00:06,957
+How can we learn fast, without spending too much time on the bad ones?
+
+3
+00:00:07,533 --> 00:00:09,176
+First, how to measure the loss.
+
+4
+00:00:09,400 --> 00:00:11,917
+Then, a rule that explores in the right amount.
+
+5
+00:00:12,166 --> 00:00:15,345
+And finally, the assumptions that the tariff case breaks.
+
+6
+00:00:17,130 --> 00:00:19,263
+This problem has a name: the bandit.
+
+7
+00:00:19,496 --> 00:00:21,544
+Imagine a machine with several levers.
+
+8
+00:00:21,763 --> 00:00:24,558
+Each one pays an average amount that no one knows.
+
+9
+00:00:24,796 --> 00:00:28,551
+In each round, you choose one, see the result, and decide the next.
+
+10
+00:00:29,430 --> 00:00:31,926
+In the pilot, each lever is a tariff menu.
+
+11
+00:00:33,700 --> 00:00:36,068
+The loss from not knowing is called regret.
+
+12
+00:00:36,300 --> 00:00:40,438
+It is the difference between what the best lever would have paid and what you got.
+
+13
+00:00:41,033 --> 00:00:47,518
+The calculation is simple: for each bad lever, the distance to the best one times the number of times you used it.
+
+14
+00:00:47,766 --> 00:00:52,161
+So, to control the loss, it is enough to count the uses of the bad levers.
+
+15
+00:00:52,733 --> 00:00:56,786
+If the loss grows in a straight line, the cost per round never goes away.
+
+16
+00:00:57,033 --> 00:01:00,724
+If it grows like a logarithm, the loss per round goes to zero.
+
+17
+00:01:02,500 --> 00:01:05,508
+To learn, we need to know how far off an average can be.
+
+18
+00:01:05,733 --> 00:01:13,029
+Hoeffding's inequality answers: the chance of a large error falls exponentially with the number of observations.
+
+19
+00:01:13,600 --> 00:01:20,896
+To be off by less than one tenth, with ninety-five percent confidence, one hundred and fifty observations are enough.
+
+20
+00:01:21,133 --> 00:01:24,717
+For an error ten times smaller, it takes one hundred times more.
+
+21
+00:01:24,966 --> 00:01:26,758
+Small differences are expensive.
+
+22
+00:01:28,530 --> 00:01:31,751
+The UCB1 rule uses this calculation.
+
+23
+00:01:31,996 --> 00:01:36,242
+For each lever, it adds the observed average and an uncertainty bonus.
+
+24
+00:01:36,463 --> 00:01:40,964
+The bonus is large when the lever has been tested little, and it shrinks with each use.
+
+25
+00:01:41,563 --> 00:01:43,270
+The rule picks the largest sum.
+
+26
+00:01:44,063 --> 00:01:48,756
+You use a lever for two reasons: because it looks good, or because you do not know yet.
+
+27
+00:01:48,996 --> 00:01:52,708
+In both cases, you gain something: a reward, or information.
+
+28
+00:01:54,500 --> 00:02:01,646
+With this, we can prove that each bad lever is used, at most, a number of times that grows like the logarithm of time.
+
+29
+00:02:01,866 --> 00:02:09,845
+The proof uses three events: the best one was underestimated, the bad one was overestimated, or the bonus is still large.
+
+30
+00:02:10,066 --> 00:02:11,965
+The first two are rare, by Hoeffding.
+
+31
+00:02:12,200 --> 00:02:14,120
+The third ends after enough tests.
+
+32
+00:02:14,700 --> 00:02:18,796
+Similar levers take more tests, but each mistake with them costs little.
+
+33
+00:02:20,570 --> 00:02:22,660
+Compare three rules in a simulation.
+
+34
+00:02:22,903 --> 00:02:26,338
+The greedy one tests at random in a fixed fraction of the rounds.
+
+35
+00:02:26,570 --> 00:02:30,196
+It never stops exploring, and its loss grows in a straight line.
+
+36
+00:02:30,436 --> 00:02:33,338
+The Thompson rule draws according to its own doubt.
+
+37
+00:02:33,936 --> 00:02:37,264
+Over three thousand rounds, the greedy rule is still ahead.
+
+38
+00:02:37,503 --> 00:02:39,722
+The best rule depends on the horizon.
+
+39
+00:02:39,970 --> 00:02:43,426
+In the long run, a straight line loses to any logarithm.
+
+40
+00:02:44,003 --> 00:02:53,880
+And the theoretical guarantee is loose: over one thousand rounds, it promises a loss of at most five hundred and fifty-three, and the observed one was twenty-five.
+
+41
+00:02:55,670 --> 00:02:59,894
+The theorem assumes averages that do not change with what you did before.
+
+42
+00:03:00,136 --> 00:03:02,291
+With adoption that has memory, they do.
+
+43
+00:03:02,536 --> 00:03:05,630
+The season of the year also changes the averages.
+
+44
+00:03:06,203 --> 00:03:10,150
+And there is a subtler point: the algorithm learns what it is paid for.
+
+45
+00:03:10,370 --> 00:03:16,087
+If the reward is profit, it learns the most profitable menu, and not the best one for society.
+
+46
+00:03:17,870 --> 00:03:19,320
+Three ideas to keep.
+
+47
+00:03:19,570 --> 00:03:21,938
+Regret counts the uses of the bad options.
+
+48
+00:03:22,170 --> 00:03:27,076
+The uncertainty bonus turns doubt into exploration, with a logarithmic loss.
+
+49
+00:03:27,303 --> 00:03:30,674
+And regret is measured in the operator's own objective.
+
+50
+00:03:31,270 --> 00:03:36,347
+Something to think about: can an operator with almost zero regret be bad for society?
+
+51
+00:03:36,570 --> 00:03:40,132
+That is the question of the next lecture: the price of delegating.

@@ -1,0 +1,259 @@
+1
+00:00:00,000 --> 00:00:03,968
+When the price changes, how much does the consumer gain or lose?
+
+2
+00:00:04,200 --> 00:00:07,080
+The electricity bill is only part of the answer.
+
+3
+00:00:07,666 --> 00:00:10,056
+Today, we will measure this gain in reais.
+
+4
+00:00:10,300 --> 00:00:12,902
+Then, we will split consumption by time of day.
+
+5
+00:00:13,133 --> 00:00:16,418
+And at the end, we will find a floor for the gain from switching.
+
+6
+00:00:18,200 --> 00:00:20,589
+No one wants electricity for its own sake.
+
+7
+00:00:20,833 --> 00:00:25,206
+People want the service it provides: a hot shower, light, a refrigerator.
+
+8
+00:00:25,433 --> 00:00:26,841
+We call this service X.
+
+9
+00:00:27,666 --> 00:00:31,720
+The consumer chooses X to maximize utility minus what they pay.
+
+10
+00:00:31,966 --> 00:00:33,609
+The payment enters linearly.
+
+11
+00:00:33,833 --> 00:00:39,593
+This is the quasi-linear assumption: it lets us measure welfare in reais, and add people up.
+
+12
+00:00:39,833 --> 00:00:45,294
+The price of this convenience is ignoring that one real is worth more to those who have little.
+
+13
+00:00:45,866 --> 00:00:48,149
+The solution is a simple demand curve.
+
+14
+00:00:48,366 --> 00:00:53,444
+If the price of the service rises by one percent, the quantity falls by eta percent.
+
+15
+00:00:53,666 --> 00:00:55,309
+Eta is the elasticity.
+
+16
+00:00:57,100 --> 00:00:59,446
+The consumer's net gain is the surplus.
+
+17
+00:00:59,666 --> 00:01:04,232
+On the chart, it is the area to the left of the demand curve, above the price.
+
+18
+00:01:04,800 --> 00:01:09,536
+If the price rises from one level to another, the loss is the band between the two.
+
+19
+00:01:09,766 --> 00:01:14,054
+For a small increase, the loss is the increase times the quantity consumed.
+
+20
+00:01:14,300 --> 00:01:21,169
+We do not need to know how the person adjusts: at the optimum, the adjustment has only a second-order effect.
+
+21
+00:01:21,766 --> 00:01:26,396
+This result is the envelope theorem, and it will come back many times in the course.
+
+22
+00:01:28,170 --> 00:01:29,727
+Now, the time periods.
+
+23
+00:01:29,970 --> 00:01:35,751
+A kilowatt-hour at the peak and one at dawn are not the same, but one can partly replace the other.
+
+24
+00:01:36,336 --> 00:01:43,654
+The CES aggregator captures this with one number, sigma: how easy it is to trade one period for another.
+
+25
+00:01:43,903 --> 00:01:49,194
+With sigma close to zero, proportions are fixed, and the curve is almost a right angle.
+
+26
+00:01:49,436 --> 00:01:54,108
+With a larger sigma, the curve opens up, and it is easier to shift consumption.
+
+27
+00:01:54,703 --> 00:01:56,196
+The problem splits in two.
+
+28
+00:01:56,436 --> 00:01:58,911
+First, the cheapest combination of periods.
+
+29
+00:01:59,136 --> 00:02:01,419
+Then, how much of the service to consume.
+
+30
+00:02:03,200 --> 00:02:06,634
+When only the peak gets more expensive, there are two forces.
+
+31
+00:02:06,866 --> 00:02:12,840
+The first is substitution: consumption moves to the other periods, and sigma is in charge.
+
+32
+00:02:13,066 --> 00:02:19,018
+The second is scale: the whole service got more expensive, and consumption falls in every period.
+
+33
+00:02:19,266 --> 00:02:20,909
+There, eta is in charge.
+
+34
+00:02:21,500 --> 00:02:25,233
+That is why the peak elasticity is an average of sigma and eta.
+
+35
+00:02:25,466 --> 00:02:28,965
+And the effect on the other periods depends on the difference.
+
+36
+00:02:29,200 --> 00:02:34,490
+If sigma is larger than eta, a more expensive peak raises consumption outside it.
+
+37
+00:02:34,733 --> 00:02:37,848
+If it is smaller, consumption falls in every period.
+
+38
+00:02:39,630 --> 00:02:41,038
+Let's put in some numbers.
+
+39
+00:02:41,263 --> 00:02:49,348
+Suppose sigma equals zero point one, eta equals zero point zero seven five, and the peak is twenty percent of spending.
+
+40
+00:02:49,930 --> 00:02:55,732
+If only the peak gets ten percent more expensive, peak consumption falls by less than one percent.
+
+41
+00:02:55,963 --> 00:02:59,974
+In the other periods, it rises by five hundredths of one percent.
+
+42
+00:03:00,196 --> 00:03:01,540
+The response is small.
+
+43
+00:03:02,130 --> 00:03:09,234
+The elasticity of zero point zero seven five is the average of nine studies cited in a recent paper.
+
+44
+00:03:09,463 --> 00:03:12,940
+The value of sigma, on the other hand, is our own assumption.
+
+45
+00:03:14,730 --> 00:03:16,351
+Now, the adoption question.
+
+46
+00:03:16,596 --> 00:03:20,074
+How much does a household gain by moving to the White tariff?
+
+47
+00:03:20,663 --> 00:03:25,612
+There is a floor that is easy to compute: the savings it would have without changing anything.
+
+48
+00:03:25,830 --> 00:03:30,736
+The reason is simple: under the new tariff, it can always repeat its old consumption.
+
+49
+00:03:30,963 --> 00:03:33,950
+If it changes, it is because it ends up better off.
+
+50
+00:03:34,530 --> 00:03:38,754
+Take a home using two hundred kilowatt-hours, with ten percent at the peak.
+
+51
+00:03:38,996 --> 00:03:41,087
+The floor is eighty-five cents a month.
+
+52
+00:03:41,330 --> 00:03:45,852
+If it substitutes a little, the gain goes to two reais and sixty-six cents.
+
+53
+00:03:46,096 --> 00:03:49,403
+If it substitutes a lot, to seven reais and twenty-one.
+
+54
+00:03:51,200 --> 00:03:52,138
+Two warnings.
+
+55
+00:03:52,366 --> 00:03:55,054
+First: sigma is not the price elasticity.
+
+56
+00:03:55,300 --> 00:03:57,902
+The price elasticity mixes sigma and eta.
+
+57
+00:03:58,500 --> 00:04:01,316
+Second: the drop in the bill does not measure the gain.
+
+58
+00:04:01,533 --> 00:04:08,765
+In our model, those who gain from the new tariff also use more of the service, and the gain is larger than the drop in the bill.
+
+59
+00:04:09,000 --> 00:04:14,738
+The discomfort of someone who starts taking cold showers is outside the model, and enters separately.
+
+60
+00:04:16,530 --> 00:04:17,980
+Three ideas to keep.
+
+61
+00:04:18,230 --> 00:04:21,515
+A small price increase costs the increase times the quantity.
+
+62
+00:04:21,763 --> 00:04:25,944
+Sigma governs the trade between periods, and eta governs the scale.
+
+63
+00:04:26,163 --> 00:04:31,155
+And the gain from switching is, at the very least, the savings with the old consumption.
+
+64
+00:04:31,730 --> 00:04:37,938
+Something to think about: can a household whose bill would rise with its old consumption still gain from switching?
+
+65
+00:04:38,163 --> 00:04:41,960
+In the next lecture, the switching cost and risk enter the decision.

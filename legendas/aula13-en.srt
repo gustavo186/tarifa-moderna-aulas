@@ -1,0 +1,231 @@
+1
+00:00:00,000 --> 00:00:04,224
+So far, testing a menu today did not change what it yields tomorrow.
+
+2
+00:00:04,466 --> 00:00:05,938
+But adoption has memory.
+
+3
+00:00:06,533 --> 00:00:10,778
+A pilot that withdraws the tariff for a few months can leave a permanent mark.
+
+4
+00:00:11,000 --> 00:00:13,240
+First, how to decide while looking ahead.
+
+5
+00:00:13,466 --> 00:00:15,365
+Then, the switch of equilibrium.
+
+6
+00:00:15,600 --> 00:00:17,733
+Finally, what has not been proved yet.
+
+7
+00:00:19,500 --> 00:00:21,996
+Here is a caricature, with made-up numbers.
+
+8
+00:00:22,233 --> 00:00:23,918
+Adoption can be high or low.
+
+9
+00:00:24,166 --> 00:00:30,054
+Offering the tariff yields zero point two in the high state, and zero point five in the low state.
+
+10
+00:00:30,300 --> 00:00:33,222
+Withdrawing yields zero, and leads to the low state.
+
+11
+00:00:33,800 --> 00:00:37,512
+In the high state, there are too many people with large switching costs.
+
+12
+00:00:37,733 --> 00:00:40,250
+With one round to go, the best is to offer.
+
+13
+00:00:40,500 --> 00:00:43,657
+With two or more, the best is to lose one round and withdraw.
+
+14
+00:00:43,900 --> 00:00:46,652
+Those who only look at today's gain never do this.
+
+15
+00:00:48,430 --> 00:00:49,603
+How do we solve it?
+
+16
+00:00:49,830 --> 00:00:50,640
+Backward.
+
+17
+00:00:51,330 --> 00:00:56,108
+Each action is worth today's gain plus the value of the state it leaves behind.
+
+18
+00:00:56,696 --> 00:01:00,195
+With one round left, high adoption is worth zero point two.
+
+19
+00:01:00,430 --> 00:01:05,400
+With two left, staying yields zero point four, and withdrawing, zero point five.
+
+20
+00:01:05,630 --> 00:01:09,854
+With three left, staying yields zero point seven, and withdrawing, one.
+
+21
+00:01:12,130 --> 00:01:14,327
+Lemma four compares two decision rules.
+
+22
+00:01:14,563 --> 00:01:18,872
+In each round, write down how much is lost by not following the best one.
+
+23
+00:01:19,463 --> 00:01:26,396
+In the example, with three rounds, always offering loses zero point three, then zero point one, then nothing.
+
+24
+00:01:26,630 --> 00:01:32,006
+The sum is zero point four: exactly the difference between one and zero point six.
+
+25
+00:01:32,596 --> 00:01:35,263
+It is a sum in which the middle terms cancel out.
+
+26
+00:01:35,496 --> 00:01:38,590
+It holds even for rules that depend on the whole history.
+
+27
+00:01:40,360 --> 00:01:44,370
+Go back to the market of lecture six, with a pass-through of forty percent.
+
+28
+00:01:44,593 --> 00:01:48,710
+There are two stable equilibria: sixteen percent and one hundred percent.
+
+29
+00:01:48,960 --> 00:01:51,861
+Between them, a watershed, at seventy-nine percent.
+
+30
+00:01:52,460 --> 00:01:55,489
+Start with everyone on the tariff, and withdraw the offer.
+
+31
+00:01:55,726 --> 00:01:58,500
+In each round, ten percent of the switchers leave.
+
+32
+00:01:58,726 --> 00:02:03,846
+With two rounds, adoption falls to eighty-one percent, and then returns to one hundred.
+
+33
+00:02:04,093 --> 00:02:07,592
+With three, it falls to seventy-three, and does not come back.
+
+34
+00:02:09,530 --> 00:02:10,682
+What does this teach?
+
+35
+00:02:10,930 --> 00:02:16,071
+The two sides may want the same menu, and still disagree about how much adoption they want.
+
+36
+00:02:16,663 --> 00:02:18,348
+The company wants full adoption.
+
+37
+00:02:18,596 --> 00:02:20,794
+The regulator may prefer the low one.
+
+38
+00:02:21,030 --> 00:02:26,363
+So the cost of delegating grows with the horizon, without any disagreement about the menu.
+
+39
+00:02:28,130 --> 00:02:30,647
+How much is this worth, in three hundred rounds?
+
+40
+00:02:30,896 --> 00:02:35,803
+With a net gain of zero point five four per switcher, always offering yields twelve.
+
+41
+00:02:36,030 --> 00:02:39,614
+Withdrawing for three rounds and coming back yields twenty-five.
+
+42
+00:02:39,863 --> 00:02:41,698
+The optimum yields thirty-two.
+
+43
+00:02:42,296 --> 00:02:46,968
+With zero point seven, the order is reversed: sixty against thirty-five.
+
+44
+00:02:47,196 --> 00:02:51,890
+Withdrawing is good or bad depending on a number that no one knows in advance.
+
+45
+00:02:52,130 --> 00:02:53,346
+That is the dilemma.
+
+46
+00:02:55,160 --> 00:02:56,333
+What is still missing?
+
+47
+00:02:56,560 --> 00:03:01,040
+Proposition seven assumes known parameters, and adoption that starts high.
+
+48
+00:03:01,260 --> 00:03:06,700
+The central problem of the thesis is another one: learning the parameters while adoption moves.
+
+49
+00:03:06,926 --> 00:03:07,929
+That is open.
+
+50
+00:03:08,760 --> 00:03:10,232
+There are two more caveats.
+
+51
+00:03:10,460 --> 00:03:12,913
+The memory of adoption has not been measured.
+
+52
+00:03:13,160 --> 00:03:18,642
+And the switch only happens if there are two destinations, which the current rule probably rules out.
+
+53
+00:03:20,430 --> 00:03:21,880
+Three ideas to keep.
+
+54
+00:03:22,130 --> 00:03:26,290
+Today's action is worth today's gain plus the state it leaves behind.
+
+55
+00:03:26,530 --> 00:03:28,812
+A short test can switch the equilibrium.
+
+56
+00:03:29,030 --> 00:03:32,443
+And wanting the same menu is not wanting the same adoption.
+
+57
+00:03:33,030 --> 00:03:37,382
+Something to think about: in what real situation would adoption start high?
+
+58
+00:03:37,630 --> 00:03:40,382
+In the next lecture, what the data allow us to know.

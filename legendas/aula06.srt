@@ -1,0 +1,239 @@
+1
+00:00:00,000 --> 00:00:05,851
+No vídeo das cento e vinte e cinco famílias, vimos que a mesma regra pode sustentar mais de um resultado.
+
+2
+00:00:06,100 --> 00:00:08,456
+Hoje vamos provar quando isso acontece.
+
+3
+00:00:09,033 --> 00:00:12,086
+Vamos montar o mapa de adesão com parâmetros gerais.
+
+4
+00:00:12,333 --> 00:00:15,084
+Depois, achar os dois limiares do repasse.
+
+5
+00:00:15,333 --> 00:00:18,142
+E, por fim, perguntar se a adesão plena é boa.
+
+6
+00:00:19,930 --> 00:00:23,204
+Aderir vale o benefício base mais o repasse evitado.
+
+7
+00:00:23,430 --> 00:00:27,714
+A fração que adere amanhã é esse valor, dividido pelo maior custo de troca.
+
+8
+00:00:27,963 --> 00:00:29,205
+Esse é o mapa.
+
+9
+00:00:29,796 --> 00:00:37,424
+Cinco números resumem o mercado: a adesão espontânea, a intensidade do déficit, a base cativa, o escape e o repasse, teta.
+
+10
+00:00:37,663 --> 00:00:40,089
+O mapa nunca passa de cem por cento.
+
+11
+00:00:40,663 --> 00:00:43,554
+Um equilíbrio é um ponto em que o mapa encontra a diagonal.
+
+12
+00:00:43,796 --> 00:00:45,294
+Sempre há pelo menos um.
+
+13
+00:00:47,060 --> 00:00:50,101
+Onde a curva está acima da diagonal, a adesão sobe.
+
+14
+00:00:50,326 --> 00:00:52,207
+Onde está abaixo, desce.
+
+15
+00:00:52,426 --> 00:00:55,526
+Então basta saber o sinal da diferença entre as duas.
+
+16
+00:00:56,093 --> 00:01:01,097
+Multiplicando essa diferença pela base que paga, que é positiva, chegamos a uma parábola.
+
+17
+00:01:01,326 --> 00:01:06,771
+O problema de equilíbrio virou um problema de sinal: as raízes da parábola são os equilíbrios internos.
+
+18
+00:01:07,360 --> 00:01:08,230
+Falta um.
+
+19
+00:01:08,460 --> 00:01:12,790
+A adesão plena vem do corte em cem por cento, e a parábola não a enxerga.
+
+20
+00:01:13,026 --> 00:01:15,244
+É preciso conferir o canto à parte.
+
+21
+00:01:17,030 --> 00:01:19,282
+Agora aumente o repasse aos poucos.
+
+22
+00:01:19,530 --> 00:01:23,860
+Com teta baixo, há um único equilíbrio, de adesão baixa, e ele atrai tudo.
+
+23
+00:01:24,430 --> 00:01:28,505
+No primeiro limiar, teta b, um equilíbrio instável entra pelo canto.
+
+24
+00:01:28,730 --> 00:01:33,594
+A partir daí são três: o baixo, o pleno e, entre eles, um divisor de águas.
+
+25
+00:01:34,163 --> 00:01:39,422
+No segundo limiar, teta s, o equilíbrio baixo e o instável se encontram e somem.
+
+26
+00:01:39,663 --> 00:01:42,043
+Depois disso, só resta a adesão plena.
+
+27
+00:01:43,830 --> 00:01:46,233
+Este gráfico resume a Proposição um.
+
+28
+00:01:46,463 --> 00:01:48,622
+No eixo horizontal, o repasse.
+
+29
+00:01:48,863 --> 00:01:51,022
+No vertical, a adesão de equilíbrio.
+
+30
+00:01:51,896 --> 00:01:58,038
+No exemplo da nota, os limiares são zero vírgula duzentos e vinte e cinco e zero vírgula seiscentos e quarenta e três.
+
+31
+00:01:58,263 --> 00:02:00,504
+Entre eles, a história decide.
+
+32
+00:02:00,730 --> 00:02:05,420
+Com teta igual a zero vírgula quatro, quem parte de vinte por cento cai para dezesseis.
+
+33
+00:02:05,663 --> 00:02:08,414
+Quem parte de oitenta e cinco sobe até cem.
+
+34
+00:02:10,200 --> 00:02:11,964
+Há mais uma consequência.
+
+35
+00:02:12,200 --> 00:02:14,742
+Aumente teta devagar, a partir do zero.
+
+36
+00:02:14,966 --> 00:02:19,657
+A adesão sobe pouco, até o segundo limiar, e aí salta para cem por cento.
+
+37
+00:02:20,533 --> 00:02:22,483
+Agora faça o caminho de volta.
+
+38
+00:02:22,733 --> 00:02:26,634
+A adesão continua em cem, mesmo abaixo do ponto em que saltou.
+
+39
+00:02:26,866 --> 00:02:29,467
+Só cai quando teta passa do primeiro limiar.
+
+40
+00:02:29,966 --> 00:02:31,975
+O caminho de volta não é o da ida.
+
+41
+00:02:32,200 --> 00:02:33,871
+Isso se chama histerese.
+
+42
+00:02:35,670 --> 00:02:37,446
+O que muda esses limiares?
+
+43
+00:02:37,670 --> 00:02:40,537
+Um escape menor empurra o primeiro limiar para longe.
+
+44
+00:02:40,770 --> 00:02:44,090
+Se aderir não protege do repasse, não há realimentação.
+
+45
+00:02:44,336 --> 00:02:48,051
+Uma base cativa maior dilui o repasse, e também o afasta.
+
+46
+00:02:48,270 --> 00:02:51,184
+Um déficit mais intenso aproxima os dois.
+
+47
+00:02:51,770 --> 00:02:54,347
+E se nem todos revirem a decisão todo mês?
+
+48
+00:02:54,570 --> 00:02:57,576
+A velocidade muda, mas o destino é o mesmo.
+
+49
+00:02:59,370 --> 00:03:04,629
+Com consumo fixo, desconto e repasse são transferências, e somem da conta do bem-estar.
+
+50
+00:03:04,870 --> 00:03:10,779
+Sobram três coisas reais: o que a rede economiza, o desconforto de quem adere e os custos de troca.
+
+51
+00:03:11,370 --> 00:03:15,967
+O ganho social é uma parábola na adesão, com o máximo num ponto que chamamos de g.
+
+52
+00:03:16,203 --> 00:03:21,718
+Passar do equilíbrio baixo à adesão plena só é bom se g ficar acima do ponto médio entre os dois.
+
+53
+00:03:22,303 --> 00:03:24,753
+O repasse não aparece nessa conta.
+
+54
+00:03:24,970 --> 00:03:27,129
+Ele só escolhe onde o sistema para.
+
+55
+00:03:28,900 --> 00:03:30,467
+Ficam três ideias.
+
+56
+00:03:30,700 --> 00:03:34,786
+Equilíbrio é ponto fixo, e o sinal de uma parábola dá as bacias.
+
+57
+00:03:35,033 --> 00:03:38,272
+Entre os dois limiares, há dois destinos possíveis.
+
+58
+00:03:38,500 --> 00:03:43,039
+E a adesão plena é boa só se o benefício real por aderente for grande o bastante.
+
+59
+00:03:43,633 --> 00:03:47,638
+Para pensar: uma curva com inclinação maior que um garante mais de um equilíbrio?
+
+60
+00:03:47,866 --> 00:03:53,729
+Na próxima aula, vamos medir, com dados da Cosern, dois desses parâmetros: a base e o escape.

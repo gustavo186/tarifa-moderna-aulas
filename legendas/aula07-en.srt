@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:05,397
+In the last lecture, we saw that the pass-through can create two destinations for the same market.
+
+2
+00:00:05,633 --> 00:00:08,022
+Can this happen under today's Brazilian rule?
+
+3
+00:00:08,600 --> 00:00:13,741
+The answer depends on two numbers, which come from the tariff rules, and not from behavior.
+
+4
+00:00:13,966 --> 00:00:15,801
+The incidence base says who pays.
+
+5
+00:00:16,033 --> 00:00:18,550
+The escape says how much those who switch avoid.
+
+6
+00:00:20,330 --> 00:00:26,111
+The base measures how much the groups outside the market under study contribute to covering the increase.
+
+7
+00:00:26,330 --> 00:00:27,695
+It is not a head count.
+
+8
+00:00:27,930 --> 00:00:32,026
+What counts is the revenue each group generates when the tariff rises.
+
+9
+00:00:32,596 --> 00:00:35,946
+A group outside it may pay all of it, part of it, or nothing.
+
+10
+00:00:36,163 --> 00:00:39,747
+Confusing who is eligible with who pays is a common mistake.
+
+11
+00:00:41,530 --> 00:00:43,791
+The best example is the Social Tariff.
+
+12
+00:00:44,030 --> 00:00:48,211
+A low-income household gets a discount, and cannot join the White tariff.
+
+13
+00:00:48,430 --> 00:00:52,035
+When the tariff rises by one real, it pays only part of it.
+
+14
+00:00:52,630 --> 00:00:58,454
+But the discount is reimbursed to the utility by a sector fund, the CDE, at the current tariff.
+
+15
+00:00:58,696 --> 00:01:00,531
+So the reimbursement rises too.
+
+16
+00:01:00,763 --> 00:01:04,091
+Adding the two parts, the utility receives the whole real.
+
+17
+00:01:04,663 --> 00:01:07,842
+For the company's revenue, this household counts in full.
+
+18
+00:01:08,063 --> 00:01:12,692
+The other part is borne by those who finance the fund, across the whole country.
+
+19
+00:01:14,460 --> 00:01:19,516
+Under today's rule, the shortfall enters a single factor, which reaches every subgroup.
+
+20
+00:01:19,760 --> 00:01:21,104
+So the base is wide.
+
+21
+00:01:21,693 --> 00:01:25,810
+At Cosern, in 2025, it depends on who is counted.
+
+22
+00:01:26,060 --> 00:01:29,366
+With only the households that pay the full tariff, it is zero.
+
+23
+00:01:29,593 --> 00:01:32,217
+With the Social Tariff, zero point four two.
+
+24
+00:01:32,460 --> 00:01:35,169
+With all of group B, zero point nine six.
+
+25
+00:01:35,393 --> 00:01:39,190
+With every subgroup, which is the current rule, one point six six.
+
+26
+00:01:41,460 --> 00:01:42,590
+Now, the escape.
+
+27
+00:01:42,826 --> 00:01:47,029
+The White tariff is a multiple of the Conventional one in each period.
+
+28
+00:01:47,260 --> 00:01:54,129
+If the Conventional tariff rises by one real, the White peak rises by three reais and twenty-five cents.
+
+29
+00:01:54,360 --> 00:01:56,962
+The intermediate price, by one ninety-five.
+
+30
+00:01:57,193 --> 00:01:59,156
+Off-peak, by sixty-five cents.
+
+31
+00:01:59,726 --> 00:02:04,846
+With the profile of those who have already switched, the average is ninety-six and a half cents.
+
+32
+00:02:05,093 --> 00:02:07,248
+The escape is three and a half percent.
+
+33
+00:02:07,826 --> 00:02:14,653
+For someone who consumes a lot at the peak, the escape can even be negative: switching increases the share they pay.
+
+34
+00:02:16,430 --> 00:02:17,646
+Put the two together.
+
+35
+00:02:17,863 --> 00:02:27,506
+For the current rule to create two destinations, the shortfall per switcher would have to be seventy-five times larger than the highest switching cost in the population.
+
+36
+00:02:28,096 --> 00:02:29,334
+Here is an example.
+
+37
+00:02:29,563 --> 00:02:35,835
+If each switcher caused a shortfall of ten reais a month, no one could have a switching cost above thirteen cents.
+
+38
+00:02:36,063 --> 00:02:41,439
+We have not measured this intensity, but the order of magnitude makes the case implausible.
+
+39
+00:02:43,230 --> 00:02:45,256
+The practical lesson is a warning.
+
+40
+00:02:45,496 --> 00:02:50,147
+Imagine a pilot project with a new tariff, untied from the Conventional one.
+
+41
+00:02:50,396 --> 00:02:53,468
+Those who switch escape almost the entire pass-through.
+
+42
+00:02:54,063 --> 00:02:57,114
+The number that was seventy-five falls to less than two.
+
+43
+00:02:57,363 --> 00:03:00,968
+The pilot can create a risk that the current rule does not have.
+
+44
+00:03:02,760 --> 00:03:04,594
+We still need to know when it is paid.
+
+45
+00:03:04,826 --> 00:03:12,122
+In our reading of the formulas, between reviews the loss stays with the utility, and from the review onward it goes into tariffs.
+
+46
+00:03:12,693 --> 00:03:19,818
+That is why, within the cycle, the company only wants to offer the tariff if the grid savings it keeps exceed the discount.
+
+47
+00:03:20,060 --> 00:03:22,534
+And adoption close to the review costs it less.
+
+48
+00:03:23,126 --> 00:03:24,577
+The measurement has limits.
+
+49
+00:03:24,826 --> 00:03:31,269
+It uses only Fio B, one concession area, one year, and the profile of those who have already switched.
+
+50
+00:03:33,060 --> 00:03:34,510
+Three ideas to keep.
+
+51
+00:03:34,760 --> 00:03:37,938
+The base adds up contributions to revenue, not people.
+
+52
+00:03:38,160 --> 00:03:42,896
+Under the current rule, the escape is three and a half percent, and the feedback is weak.
+
+53
+00:03:43,126 --> 00:03:45,153
+And untying the tariff changes that.
+
+54
+00:03:45,726 --> 00:03:52,105
+Something to think about: why would it be an overstatement to say that the rules set theta at zero or one?
+
+55
+00:03:52,326 --> 00:03:59,964
+In the next lecture, the question is different: which prices should a regulator choose, and what changes if the regulator is captured?

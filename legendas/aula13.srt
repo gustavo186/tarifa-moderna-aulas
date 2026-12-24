@@ -1,0 +1,231 @@
+1
+00:00:00,000 --> 00:00:03,784
+Até agora, testar um cardápio hoje não mudava o que ele rende amanhã.
+
+2
+00:00:04,033 --> 00:00:05,751
+Mas a adesão tem memória.
+
+3
+00:00:06,333 --> 00:00:10,524
+Um piloto que retira a tarifa por alguns meses pode deixar marca permanente.
+
+4
+00:00:10,766 --> 00:00:13,390
+Primeiro, como decidir olhando para a frente.
+
+5
+00:00:13,633 --> 00:00:15,641
+Depois, a troca de equilíbrio.
+
+6
+00:00:15,866 --> 00:00:18,084
+Por fim, o que ainda não está provado.
+
+7
+00:00:19,870 --> 00:00:22,598
+Veja uma caricatura, com números inventados.
+
+8
+00:00:22,836 --> 00:00:25,170
+A adesão pode estar alta ou baixa.
+
+9
+00:00:25,403 --> 00:00:29,768
+Oferecer a tarifa rende zero vírgula dois na alta, e zero vírgula cinco na baixa.
+
+10
+00:00:30,003 --> 00:00:32,638
+Retirar rende zero, e leva para a baixa.
+
+11
+00:00:33,236 --> 00:00:36,324
+Na alta, há gente demais com custo de troca grande.
+
+12
+00:00:36,570 --> 00:00:39,333
+Com uma rodada pela frente, o melhor é oferecer.
+
+13
+00:00:39,570 --> 00:00:42,948
+Com duas ou mais, o melhor é perder uma rodada e retirar.
+
+14
+00:00:43,170 --> 00:00:45,689
+Quem só olha o ganho de hoje nunca faz isso.
+
+15
+00:00:47,470 --> 00:00:48,712
+Como se resolve?
+
+16
+00:00:48,936 --> 00:00:50,527
+De trás para a frente.
+
+17
+00:00:50,770 --> 00:00:54,287
+Cada ação vale o ganho de hoje mais o valor do estado que ela deixa.
+
+18
+00:00:54,870 --> 00:00:58,538
+Faltando uma rodada, a adesão alta vale zero vírgula dois.
+
+19
+00:00:58,770 --> 00:01:03,541
+Faltando duas, ficar rende zero vírgula quatro, e retirar, zero vírgula cinco.
+
+20
+00:01:03,770 --> 00:01:07,682
+Faltando três, ficar rende zero vírgula sete, e retirar, um.
+
+21
+00:01:09,970 --> 00:01:12,744
+O Lema quatro compara duas regras de decisão.
+
+22
+00:01:12,970 --> 00:01:16,534
+Em cada rodada, anote quanto se perde por não seguir a melhor.
+
+23
+00:01:17,103 --> 00:01:23,279
+No exemplo, com três rodadas, oferecer sempre perde zero vírgula três, depois zero vírgula um, depois nada.
+
+24
+00:01:23,503 --> 00:01:28,228
+A soma é zero vírgula quatro: exatamente a diferença entre um e zero vírgula seis.
+
+25
+00:01:28,803 --> 00:01:31,322
+É uma soma em que os termos do meio se cancelam.
+
+26
+00:01:31,570 --> 00:01:34,797
+Ela vale mesmo para regras que dependem de todo o histórico.
+
+27
+00:01:36,570 --> 00:01:40,285
+Volte ao mercado da aula seis, com quarenta por cento de repasse.
+
+28
+00:01:40,503 --> 00:01:44,740
+Há dois equilíbrios estáveis: dezesseis por cento e cem por cento.
+
+29
+00:01:44,970 --> 00:01:48,615
+Entre eles, um divisor de águas, em setenta e nove por cento.
+
+30
+00:01:49,203 --> 00:01:52,221
+Comece com todos na tarifa, e retire a oferta.
+
+31
+00:01:52,470 --> 00:01:55,395
+A cada rodada, dez por cento dos aderentes saem.
+
+32
+00:01:55,636 --> 00:02:00,257
+Com duas rodadas, a adesão cai a oitenta e um por cento, e depois volta a cem.
+
+33
+00:02:00,503 --> 00:02:03,916
+Com três, cai a setenta e três, e não volta mais.
+
+34
+00:02:05,940 --> 00:02:07,426
+O que isso ensina?
+
+35
+00:02:07,673 --> 00:02:12,944
+Os dois lados podem querer o mesmo cardápio, e ainda assim discordar sobre quanta adesão querem.
+
+36
+00:02:13,540 --> 00:02:15,571
+A empresa quer a adesão cheia.
+
+37
+00:02:15,806 --> 00:02:18,209
+O regulador pode preferir a baixa.
+
+38
+00:02:18,440 --> 00:02:23,025
+Então o custo de delegar cresce com o horizonte, sem nenhuma discordância sobre o cardápio.
+
+39
+00:02:24,810 --> 00:02:27,329
+Quanto isso vale, em trezentas rodadas?
+
+40
+00:02:27,576 --> 00:02:32,801
+Com um ganho líquido de zero vírgula cinquenta e quatro por aderente, oferecer sempre rende doze.
+
+41
+00:02:33,043 --> 00:02:36,433
+Retirar por três rodadas e voltar rende vinte e cinco.
+
+42
+00:02:36,676 --> 00:02:38,708
+O ótimo rende trinta e dois.
+
+43
+00:02:39,276 --> 00:02:44,071
+Com zero vírgula setenta, a ordem se inverte: sessenta contra trinta e cinco.
+
+44
+00:02:44,310 --> 00:02:47,909
+Retirar é bom ou ruim conforme um número que ninguém conhece antes.
+
+45
+00:02:48,143 --> 00:02:49,397
+Esse é o dilema.
+
+46
+00:02:51,180 --> 00:02:52,631
+O que ainda falta?
+
+47
+00:02:52,880 --> 00:02:57,535
+A Proposição sete supõe parâmetros conhecidos, e adesão que começa alta.
+
+48
+00:02:57,780 --> 00:03:02,423
+O problema central da tese é outro: aprender os parâmetros enquanto a adesão se move.
+
+49
+00:03:02,646 --> 00:03:04,097
+Isso está em aberto.
+
+50
+00:03:04,680 --> 00:03:06,363
+Há mais dois cuidados.
+
+51
+00:03:06,613 --> 00:03:08,807
+A memória da adesão não foi medida.
+
+52
+00:03:09,046 --> 00:03:14,189
+E a troca só acontece se houver dois destinos, o que a regra atual provavelmente afasta.
+
+53
+00:03:15,980 --> 00:03:17,582
+Ficam três ideias.
+
+54
+00:03:17,813 --> 00:03:21,365
+A ação de hoje vale o ganho de hoje mais o estado que ela deixa.
+
+55
+00:03:21,613 --> 00:03:24,167
+Um teste curto pode trocar o equilíbrio.
+
+56
+00:03:24,413 --> 00:03:27,315
+E querer o mesmo cardápio não é querer a mesma adesão.
+
+57
+00:03:27,913 --> 00:03:31,373
+Para pensar: em que situação real a adesão começaria alta?
+
+58
+00:03:31,613 --> 00:03:34,620
+Na próxima aula, o que os dados permitem saber.

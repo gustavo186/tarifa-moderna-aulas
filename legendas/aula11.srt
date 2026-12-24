@@ -1,0 +1,235 @@
+1
+00:00:00,000 --> 00:00:02,670
+O repasse decide duas coisas ao mesmo tempo.
+
+2
+00:00:02,900 --> 00:00:05,082
+Será que um só botão resolve as duas?
+
+3
+00:00:05,666 --> 00:00:08,987
+Hoje vamos ver a Proposição seis: quando a resposta é não.
+
+4
+00:00:09,233 --> 00:00:11,323
+Primeiro, o que cada lado quer.
+
+5
+00:00:11,566 --> 00:00:14,318
+Depois, a faixa em que os dois não se encontram.
+
+6
+00:00:14,566 --> 00:00:17,004
+Por fim, o teste com dados da Cosern.
+
+7
+00:00:18,800 --> 00:00:23,223
+Há dois cardápios: só a Convencional, ou a Convencional mais a tarifa nova.
+
+8
+00:00:23,466 --> 00:00:27,890
+A sociedade ganha com a economia de pico, e perde com os custos de quem troca.
+
+9
+00:00:28,133 --> 00:00:33,311
+A distribuidora ganha com a parte da economia que retém, e perde com a parte do déficit que absorve.
+
+10
+00:00:33,900 --> 00:00:36,361
+Estar alinhado é preferir o mesmo cardápio.
+
+11
+00:00:36,600 --> 00:00:41,569
+Se a tarifa nova é ruim para a sociedade, alinhar é fazer a empresa não querer oferecer.
+
+12
+00:00:43,370 --> 00:00:44,763
+Suba o repasse.
+
+13
+00:00:45,003 --> 00:00:50,216
+Mais gente adere, e os últimos a entrar têm custo de troca maior: o ganho da sociedade cai.
+
+14
+00:00:50,436 --> 00:00:54,581
+Ao mesmo tempo, a empresa absorve menos déficit: o ganho dela sobe.
+
+15
+00:00:55,170 --> 00:00:57,317
+Cada curva cruza o zero em um ponto.
+
+16
+00:00:57,536 --> 00:01:00,973
+Só entre esses dois pontos os dois lados querem a mesma coisa.
+
+17
+00:01:01,203 --> 00:01:06,961
+E falta uma exigência: o repasse precisa ficar abaixo do primeiro limiar, onde o equilíbrio é único.
+
+18
+00:01:08,740 --> 00:01:12,524
+Veja um exemplo hipotético, em unidades do maior custo de troca.
+
+19
+00:01:12,773 --> 00:01:17,208
+O déficit por aderente é um, e a economia de pico é zero vírgula oitenta e cinco.
+
+20
+00:01:17,806 --> 00:01:23,971
+A sociedade quer a tarifa nova em toda a região de equilíbrio único, que vai até doze e meio por cento de repasse.
+
+21
+00:01:24,206 --> 00:01:27,236
+Mas a empresa só começa a querer em quinze por cento.
+
+22
+00:01:27,473 --> 00:01:29,644
+Ali já existe mais de um equilíbrio.
+
+23
+00:01:30,240 --> 00:01:33,815
+Agora suba a economia de pico para zero vírgula noventa e cinco.
+
+24
+00:01:34,040 --> 00:01:38,138
+A empresa passa a querer a partir de cinco por cento, e o conflito some.
+
+25
+00:01:39,910 --> 00:01:43,114
+O conflito ocupa uma faixa de valores da economia de pico.
+
+26
+00:01:43,343 --> 00:01:47,337
+No exemplo, ela vai de zero vírgula oitenta e um a zero vírgula oitenta e oito.
+
+27
+00:01:47,910 --> 00:01:50,708
+E se a empresa retém só uma parte dessa economia?
+
+28
+00:01:50,943 --> 00:01:53,137
+Depende de por onde o resto volta.
+
+29
+00:01:53,376 --> 00:02:00,191
+Se volta pela mesma base que paga o repasse, a faixa não muda: o lucro cai, e o incentivo a aderir cai na mesma medida.
+
+30
+00:02:00,776 --> 00:02:05,362
+Se volta sem mexer na diferença entre as tarifas, só o lucro cai, e a faixa cresce.
+
+31
+00:02:05,610 --> 00:02:09,151
+Com oitenta por cento retidos, vai até um vírgula zero nove.
+
+32
+00:02:09,376 --> 00:02:12,035
+Com metade, até um vírgula setenta e cinco.
+
+33
+00:02:13,810 --> 00:02:17,246
+E se o repasse for integral, e a empresa não absorver nada?
+
+34
+00:02:17,476 --> 00:02:19,879
+Ela passa a querer a tarifa nova sempre.
+
+35
+00:02:20,110 --> 00:02:26,553
+A sociedade, com adesão plena, só quer se o ganho líquido por aderente superar metade do maior custo de troca.
+
+36
+00:02:27,143 --> 00:02:31,369
+No exemplo, esse ganho é zero vírgula trinta e cinco: menor que meio.
+
+37
+00:02:31,610 --> 00:02:33,641
+Os dois continuam discordando.
+
+38
+00:02:33,876 --> 00:02:36,512
+O lucro não enxerga o custo de quem troca.
+
+39
+00:02:38,310 --> 00:02:39,517
+E no Brasil?
+
+40
+00:02:39,743 --> 00:02:45,188
+Na Cosern, a maior adesão observada entre os elegíveis é de cerca de zero vírgula quinze por cento.
+
+41
+00:02:45,410 --> 00:02:51,946
+Para haver conflito, a base que paga teria de ser minúscula, e a observada é pelo menos quinhentas e setenta vezes maior.
+
+42
+00:02:52,543 --> 00:02:55,352
+Então não há conflito, sob três condições.
+
+43
+00:02:55,576 --> 00:02:57,736
+O repasse é dirigido a quem fica.
+
+44
+00:02:57,976 --> 00:03:00,391
+A empresa retém toda a economia de pico.
+
+45
+00:03:00,610 --> 00:03:02,862
+E a Tarifa Social está na base.
+
+46
+00:03:03,443 --> 00:03:05,324
+E se a empresa retém menos?
+
+47
+00:03:05,543 --> 00:03:13,252
+Se o resto volta pela mesma base, o conflito exigiria um déficit por aderente mais de quinhentas e setenta vezes maior que o maior custo de troca.
+
+48
+00:03:13,476 --> 00:03:17,865
+Se a devolução não mexe na diferença entre as tarifas, o teste é inconclusivo.
+
+49
+00:03:20,140 --> 00:03:22,218
+Quanto custa exigir equilíbrio único?
+
+50
+00:03:22,440 --> 00:03:28,767
+Se o regulador escolhe também o cardápio, no máximo dois vinte e sete avos do maior custo de troca, por elegível.
+
+51
+00:03:29,006 --> 00:03:32,803
+Parece pouco, mas pode ser mais da metade do ganho possível.
+
+52
+00:03:33,373 --> 00:03:35,904
+Se quem escolhe é a empresa, a conta muda.
+
+53
+00:03:36,140 --> 00:03:39,913
+No exemplo do conflito, a exigência elimina todo o ganho alcançável.
+
+54
+00:03:41,710 --> 00:03:43,254
+Ficam três ideias.
+
+55
+00:03:43,476 --> 00:03:46,599
+Um instrumento só nem sempre resolve dois problemas.
+
+56
+00:03:46,843 --> 00:03:52,509
+Reter menos economia de pico só aumenta o conflito se a devolução não mexe na diferença entre as tarifas.
+
+57
+00:03:52,743 --> 00:03:56,226
+E dizer que a Cosern não tem conflito exige dizer as condições.
+
+58
+00:03:56,810 --> 00:04:01,059
+Para pensar: que segundo instrumento você acrescentaria, e o que ele mudaria?
+
+59
+00:04:01,276 --> 00:04:04,469
+Na próxima aula, quanto vale a informação de um piloto.

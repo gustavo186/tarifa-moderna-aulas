@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:01,600
+We have reached the last lecture.
+
+2
+00:00:01,833 --> 00:00:06,462
+The goal now is to tell the story of the thesis, and to know where each claim ends.
+
+3
+00:00:07,033 --> 00:00:08,676
+Let's put everything together.
+
+4
+00:00:08,900 --> 00:00:10,862
+First, the thesis in one minute.
+
+5
+00:00:11,100 --> 00:00:13,148
+Then, what is proved and what is not.
+
+6
+00:00:13,366 --> 00:00:15,350
+Finally, how to answer the committee.
+
+7
+00:00:17,130 --> 00:00:23,018
+Tariffs that vary by the hour can reduce the cost of the grid, but adoption is voluntary and low.
+
+8
+00:00:23,263 --> 00:00:28,746
+When someone joins, the utility loses revenue, and a rule decides who covers the loss.
+
+9
+00:00:29,330 --> 00:00:38,610
+This rule does two things at the same time: it decides whether the utility wants to offer the tariff, and it decides how many adoption equilibria exist.
+
+10
+00:00:38,830 --> 00:00:42,115
+There are cases in which no value of the rule serves both.
+
+11
+00:00:42,696 --> 00:00:47,240
+And, if adoption has memory, a short pilot can change the long-run outcome.
+
+12
+00:00:47,463 --> 00:00:50,962
+What remains is the case in which we learn while adoption moves.
+
+13
+00:00:51,196 --> 00:00:52,860
+That is the proposed research.
+
+14
+00:00:54,630 --> 00:00:57,446
+Two results are our own, proved in a small model.
+
+15
+00:00:57,663 --> 00:01:04,660
+Proposition six: there are cases in which no pass-through aligns the company and guarantees a single destination.
+
+16
+00:01:04,896 --> 00:01:08,715
+Proposition seven: a short pilot can switch the equilibrium.
+
+17
+00:01:09,296 --> 00:01:12,944
+Propositions one and four are benchmarks, and not novelties.
+
+18
+00:01:13,163 --> 00:01:15,915
+Our own, here, means with no source known to us.
+
+19
+00:01:16,163 --> 00:01:18,979
+The systematic literature search has yet to be done.
+
+20
+00:01:20,760 --> 00:01:22,786
+This work speaks to four literatures.
+
+21
+00:01:23,026 --> 00:01:26,354
+The one on tariff feedback, with the so-called death spiral.
+
+22
+00:01:26,593 --> 00:01:30,220
+The one on optional tariffs, with the weight of the default option.
+
+23
+00:01:30,460 --> 00:01:36,220
+The one on delegated experimentation, with contracts for those who test on behalf of someone else.
+
+24
+00:01:36,460 --> 00:01:38,550
+And the one on learning and information.
+
+25
+00:01:39,126 --> 00:01:43,990
+The difference, in one sentence: here, what is tested changes the state of the world.
+
+26
+00:01:45,760 --> 00:01:47,658
+The limits, in order of severity.
+
+27
+00:01:47,893 --> 00:01:51,626
+The central result, learning while adoption moves, is not proved.
+
+28
+00:01:51,860 --> 00:01:54,569
+Four important parameters have not been measured.
+
+29
+00:01:54,793 --> 00:01:58,740
+In the model behind the propositions, everyone consumes the same.
+
+30
+00:01:58,960 --> 00:02:02,010
+And welfare depends on a model: no one observes it.
+
+31
+00:02:02,593 --> 00:02:05,772
+Saying this before anyone asks is part of the defense.
+
+32
+00:02:07,560 --> 00:02:09,032
+To answer, four steps.
+
+33
+00:02:09,260 --> 00:02:11,329
+Repeat the question in your own words.
+
+34
+00:02:11,560 --> 00:02:13,032
+Answer in one sentence.
+
+35
+00:02:13,260 --> 00:02:16,545
+Give the reason: an assumption, a number or an example.
+
+36
+00:02:16,793 --> 00:02:18,329
+State the limit, and stop.
+
+37
+00:02:20,130 --> 00:02:24,162
+Here is the same question, with two answers: does this happen in Brazil?
+
+38
+00:02:24,730 --> 00:02:29,594
+The weak one: our model is general, and can be adapted to the Brazilian context.
+
+39
+00:02:29,830 --> 00:02:32,667
+The good one: under the current rule, probably not.
+
+40
+00:02:32,896 --> 00:02:38,827
+Those who join avoid only three and a half percent of the distribution charge passed through, at Cosern.
+
+41
+00:02:39,063 --> 00:02:43,244
+The risk appears in a pilot that unties the new tariff from the old one.
+
+42
+00:02:43,830 --> 00:02:48,096
+And I don't know is also an answer, if it comes with what is missing to find out.
+
+43
+00:02:49,900 --> 00:02:51,820
+And what if the committee finds an error?
+
+44
+00:02:52,066 --> 00:02:53,709
+Do not defend by reflex.
+
+45
+00:02:53,933 --> 00:02:55,725
+Go through the step again out loud.
+
+46
+00:02:55,966 --> 00:02:59,273
+If the error is real, say so, and say what survives.
+
+47
+00:02:59,866 --> 00:03:05,562
+That is what happened here: a review found real errors in Proposition six and in a corollary.
+
+48
+00:03:05,800 --> 00:03:07,570
+The corrected version is stronger.
+
+49
+00:03:09,370 --> 00:03:11,674
+Three ideas to keep from the whole course.
+
+50
+00:03:11,903 --> 00:03:14,698
+Who pays the difference is part of the tariff design.
+
+51
+00:03:14,936 --> 00:03:17,304
+A test can change the very thing it measures.
+
+52
+00:03:17,536 --> 00:03:19,904
+And a good defense knows where each claim ends.
+
+53
+00:03:20,503 --> 00:03:25,218
+To finish, record your own one-minute version, and cut everything that needs a symbol.
+
+54
+00:03:25,436 --> 00:03:27,036
+Thank you for coming this far.

@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:01,718
+Um piloto custa dinheiro.
+
+2
+00:00:01,966 --> 00:00:03,174
+O que ele compra?
+
+3
+00:00:03,800 --> 00:00:07,712
+Ele compra informação, e informação só vale se puder mudar a decisão.
+
+4
+00:00:07,933 --> 00:00:09,883
+Hoje vamos calcular esse valor.
+
+5
+00:00:10,133 --> 00:00:12,629
+Depois, o tamanho certo de um piloto.
+
+6
+00:00:12,866 --> 00:00:15,711
+Por fim, um caso em que informar piora a política.
+
+7
+00:00:17,500 --> 00:00:19,148
+Veja um exemplo inventado.
+
+8
+00:00:19,366 --> 00:00:25,125
+A tarifa nova vale mais quatro, com trinta por cento de chance, e menos dois, com setenta por cento.
+
+9
+00:00:25,366 --> 00:00:29,871
+Em média, ela vale menos zero vírgula dois: sem dados, não se adota.
+
+10
+00:00:30,466 --> 00:00:33,589
+Com informação perfeita, adota-se só no estado bom.
+
+11
+00:00:33,833 --> 00:00:36,097
+O ganho esperado é de um vírgula dois.
+
+12
+00:00:36,333 --> 00:00:39,444
+Esse é o teto: nenhum piloto vale mais que isso.
+
+13
+00:00:41,230 --> 00:00:44,956
+Agora um piloto real, que acerta em oitenta por cento das vezes.
+
+14
+00:00:45,196 --> 00:00:51,036
+Em cem casos, ele dá sinal positivo em trinta e oito: vinte e quatro bons e catorze ruins.
+
+15
+00:00:51,630 --> 00:00:56,134
+Adotar com sinal positivo rende, em média, zero vírgula sessenta e oito.
+
+16
+00:00:56,363 --> 00:00:58,627
+Com sinal negativo, não se adota.
+
+17
+00:00:58,863 --> 00:01:01,800
+O valor do piloto fica entre zero e o teto.
+
+18
+00:01:03,600 --> 00:01:06,165
+Com valores contínuos, a ideia é a mesma.
+
+19
+00:01:06,400 --> 00:01:08,652
+Antes do piloto, a crença é larga.
+
+20
+00:01:08,900 --> 00:01:13,195
+Os dados a puxam para a média observada, com um peso que cresce com a amostra.
+
+21
+00:01:13,766 --> 00:01:16,320
+O que importa é quanto a crença pode se mover.
+
+22
+00:01:16,566 --> 00:01:20,293
+Se ela não se move, a decisão não muda, e o piloto não vale nada.
+
+23
+00:01:22,070 --> 00:01:25,552
+Veja o valor por família, por mês, em um caso ilustrativo.
+
+24
+00:01:25,770 --> 00:01:29,612
+Com cinco famílias em cada braço, trinta e cinco centavos.
+
+25
+00:01:29,836 --> 00:01:32,390
+Com vinte, sessenta e sete centavos.
+
+26
+00:01:32,636 --> 00:01:34,807
+Com cem, noventa centavos.
+
+27
+00:01:35,403 --> 00:01:37,980
+O teto é de noventa e nove centavos.
+
+28
+00:01:38,203 --> 00:01:42,150
+A partir de certo ponto, cada família a mais ensina menos que a anterior.
+
+29
+00:01:43,940 --> 00:01:45,565
+Agora compare com o custo.
+
+30
+00:01:45,806 --> 00:01:51,785
+A decisão vale para dez mil famílias, por doze meses, e cada família do piloto custa trezentos reais.
+
+31
+00:01:52,373 --> 00:01:56,216
+Com cinco por braço, o ganho líquido é de trinta e nove mil reais.
+
+32
+00:01:56,440 --> 00:01:58,529
+Com vinte, sessenta e oito mil.
+
+33
+00:01:58,773 --> 00:02:01,304
+Com cem, cai para quarenta e oito mil.
+
+34
+00:02:01,540 --> 00:02:03,815
+O melhor é trinta e três por braço.
+
+35
+00:02:04,406 --> 00:02:06,148
+O maior piloto não é o melhor.
+
+36
+00:02:07,940 --> 00:02:10,378
+Até aqui, quem decide quer o bem-estar.
+
+37
+00:02:10,606 --> 00:02:14,020
+E se o regulador for capturado, e somar o lucro à conta?
+
+38
+00:02:14,606 --> 00:02:17,764
+O cardápio B tira um de bem-estar em qualquer caso.
+
+39
+00:02:18,006 --> 00:02:21,756
+O lucro dele é mais três ou menos quatro, com chances iguais.
+
+40
+00:02:22,006 --> 00:02:25,478
+Sem informação, o regulador não arrisca, e fica com A.
+
+41
+00:02:25,706 --> 00:02:28,713
+Com informação, ele escolhe B quando o lucro é alto.
+
+42
+00:02:29,306 --> 00:02:32,151
+O bem-estar esperado cai de zero para menos meio.
+
+43
+00:02:32,373 --> 00:02:34,474
+A dúvida protegia a sociedade.
+
+44
+00:02:36,270 --> 00:02:40,229
+Quando a distribuidora conduz o piloto, há duas perdas diferentes.
+
+45
+00:02:40,470 --> 00:02:44,161
+A primeira é de autoridade: quem escolhe, com os mesmos dados.
+
+46
+00:02:44,403 --> 00:02:47,607
+A segunda é de filtro: o que o regulador consegue ver.
+
+47
+00:02:48,203 --> 00:02:50,211
+Abrir os dados ataca o filtro.
+
+48
+00:02:50,436 --> 00:02:53,048
+Mas um medidor mede energia, e não bem-estar.
+
+49
+00:02:53,270 --> 00:02:58,366
+Dados abertos garantem que outra pessoa possa refazer a conta, e não que a conta esteja certa.
+
+50
+00:03:00,140 --> 00:03:01,742
+Ficam três ideias.
+
+51
+00:03:01,973 --> 00:03:04,353
+Informação vale porque muda decisões.
+
+52
+00:03:04,573 --> 00:03:06,314
+O maior piloto não é o melhor.
+
+53
+00:03:06,540 --> 00:03:09,895
+E, para quem decide com outro objetivo, informar pode piorar.
+
+54
+00:03:10,473 --> 00:03:15,198
+Para pensar: um bairro inteiro na mesma onda de calor conta como quantas observações?
+
+55
+00:03:15,440 --> 00:03:18,841
+Na próxima aula, o teste deixa marca na própria adesão.
