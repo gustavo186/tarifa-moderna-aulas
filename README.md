@@ -86,3 +86,9 @@ Os laboratórios das aulas 1 e 4 rodam com Python, por exemplo `python aulas/aul
 - **As vozes dos vídeos são sintéticas**: Faber (Piper) em português e af_heart (Kokoro) em inglês.
 
 Achou um erro ou tem uma dúvida? Abra uma [issue](https://github.com/gustavo186/tarifa-moderna-aulas/issues).
+
+## Licença
+
+O material deste repositório está sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Você pode usar, adaptar e redistribuir, inclusive em aula, desde que cite a autoria e indique o que mudou.
+
+Citação sugerida: *Tarifa Moderna: do zero à defesa*, de [gustavo186](https://github.com/gustavo186), 2026, https://github.com/gustavo186/tarifa-moderna-aulas.
